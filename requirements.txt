@@ -1,0 +1,7 @@
+# Core (runs offline, no GPU, no API key)
+streamlit>=1.40
+pandas
+numpy
+scikit-learn
+Pillow
+python-dotenv

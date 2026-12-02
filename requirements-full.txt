@@ -1,0 +1,13 @@
+-r requirements.txt
+# Better text matching and photo search
+sentence-transformers
+torch
+# Voice input and spoken answers
+faster-whisper
+gTTS
+# Optional: LLM extraction and polishing
+anthropic
+# Optional: dataset download helpers
+huggingface_hub
+datasets
+requests

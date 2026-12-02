@@ -1,0 +1,43 @@
+product_id,name,product_type,price_aed,avg_rating,rating_count,description,image_path,url,updated
+P001,TuffLink Braided Cable 2m,braided charging cable,35,4.57,14,TuffLink Braided Cable 2m. braided charging cable. reinforced cable nylon cable.,,,2026-12-03
+P002,NyloCharge Braid 1m,braided charging cable,28,3.93,14,NyloCharge Braid 1m. braided charging cable. reinforced cable nylon cable.,,,2026-12-03
+P003,ArmorWire Heavy Cable,braided charging cable,49,4.57,14,ArmorWire Heavy Cable. braided charging cable. reinforced cable nylon cable.,,,2026-12-03
+P004,SpringGuard 6-pack,cable protector,12,4.0,14,SpringGuard 6-pack. cable protector. spring protector cable guard.,,,2026-12-03
+P005,FlexSleeve Set,cable protector,9,4.18,17,FlexSleeve Set. cable protector. spring protector cable guard.,,,2026-12-03
+P006,BendSafe Protectors,cable protector,15,4.14,14,BendSafe Protectors. cable protector. spring protector cable guard.,,,2026-12-03
+P007,ErgoPro 400,ergonomic chair,650,4.86,14,ErgoPro 400. ergonomic chair. office chair lumbar support chair.,,,2026-12-03
+P008,DeskComfort Mesh,ergonomic chair,480,4.5,14,DeskComfort Mesh. ergonomic chair. office chair lumbar support chair.,,,2026-12-03
+P009,PostureMax Plus,ergonomic chair,890,4.93,14,PostureMax Plus. ergonomic chair. office chair lumbar support chair.,,,2026-12-03
+P010,LumbarLux Foam,lumbar cushion,75,4.41,17,LumbarLux Foam. lumbar cushion. back support pillow.,,,2026-12-03
+P011,BackBuddy Mesh,lumbar cushion,55,4.43,14,BackBuddy Mesh. lumbar cushion. back support pillow.,,,2026-12-03
+P012,CloudSpine Pillow,lumbar cushion,95,4.0,14,CloudSpine Pillow. lumbar cushion. back support pillow.,,,2026-12-03
+P013,FootNest Adjustable,footrest,70,4.21,14,FootNest Adjustable. footrest. under desk foot stool.,,,2026-12-03
+P014,LegRest Pro,footrest,90,4.86,14,LegRest Pro. footrest. under desk foot stool.,,,2026-12-03
+P015,SimpleStep Footrest,footrest,45,3.82,17,SimpleStep Footrest. footrest. under desk foot stool.,,,2026-12-03
+P016,PowerPulse 10000,power bank,90,4.86,14,PowerPulse 10000. power bank. portable charger external battery.,,,2026-12-03
+P017,VoltGo 20000,power bank,140,4.21,14,VoltGo 20000. power bank. portable charger external battery.,,,2026-12-03
+P018,SlimCharge 5000,power bank,60,3.79,14,SlimCharge 5000. power bank. portable charger external battery.,,,2026-12-03
+P019,JuiceShell Case,phone battery case,150,3.86,14,JuiceShell Case. phone battery case. charging case.,,,2026-12-03
+P020,PowerSkin Case,phone battery case,180,4.53,17,PowerSkin Case. phone battery case. charging case.,,,2026-12-03
+P021,BatteryHug Case,phone battery case,120,3.79,14,BatteryHug Case. phone battery case. charging case.,,,2026-12-03
+P022,BrightStudy LED,desk lamp,85,4.14,14,BrightStudy LED. desk lamp. led lamp study light.,,,2026-12-03
+P023,EyeCare Lamp,desk lamp,120,4.93,14,EyeCare Lamp. desk lamp. led lamp study light.,,,2026-12-03
+P024,BasicDesk Light,desk lamp,40,4.07,14,BasicDesk Light. desk lamp. led lamp study light.,,,2026-12-03
+P025,QuietZone ANC,noise cancelling headphones,450,4.88,17,QuietZone ANC. noise cancelling headphones. anc headphones.,,,2026-12-03
+P026,FocusPods Over-Ear,noise cancelling headphones,320,3.64,14,FocusPods Over-Ear. noise cancelling headphones. anc headphones.,,,2026-12-03
+P027,SilentMax Pro,noise cancelling headphones,780,4.29,14,SilentMax Pro. noise cancelling headphones. anc headphones.,,,2026-12-03
+P028,RiserLite Aluminium,laptop stand,110,4.64,14,RiserLite Aluminium. laptop stand. notebook riser.,,,2026-12-03
+P029,FoldStand Portable,laptop stand,80,4.29,14,FoldStand Portable. laptop stand. notebook riser.,,,2026-12-03
+P030,HeightPro Stand,laptop stand,150,4.76,17,HeightPro Stand. laptop stand. notebook riser.,,,2026-12-03
+P031,ColdKeep 750ml,insulated water bottle,65,4.14,14,ColdKeep 750ml. insulated water bottle. thermos bottle.,,,2026-12-03
+P032,ThermoSip 500ml,insulated water bottle,45,4.14,14,ThermoSip 500ml. insulated water bottle. thermos bottle.,,,2026-12-03
+P033,IceVault 1L,insulated water bottle,95,4.36,14,IceVault 1L. insulated water bottle. thermos bottle.,,,2026-12-03
+P034,SpineSafe Backpack,school backpack,160,4.57,14,SpineSafe Backpack. school backpack. ergonomic backpack.,,,2026-12-03
+P035,CampusCarry 25L,school backpack,130,3.76,17,CampusCarry 25L. school backpack. ergonomic backpack.,,,2026-12-03
+P036,LightLoad Pack,school backpack,95,3.57,14,LightLoad Pack. school backpack. ergonomic backpack.,,,2026-12-03
+P037,SlimBook 14 16GB,slim laptop,2900,4.71,14,SlimBook 14 16GB. slim laptop. ultrabook.,,,2026-12-03
+P038,LiteBook 8GB,slim laptop,2100,3.57,14,LiteBook 8GB. slim laptop. ultrabook.,,,2026-12-03
+P039,AirCode 15 16GB,slim laptop,3300,4.64,14,AirCode 15 16GB. slim laptop. ultrabook.,,,2026-12-03
+P040,PortMax 7-in-1,usb hub,120,4.65,17,PortMax 7-in-1. usb hub. multiport adapter.,,,2026-12-03
+P041,HubLite 4-port,usb hub,55,3.5,14,HubLite 4-port. usb hub. multiport adapter.,,,2026-12-03
+P042,DockPro 10-in-1,usb hub,210,4.14,14,DockPro 10-in-1. usb hub. multiport adapter.,,,2026-12-03

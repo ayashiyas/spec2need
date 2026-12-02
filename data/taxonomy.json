@@ -1,0 +1,150 @@
+[
+ {
+  "type": "braided charging cable",
+  "aliases": [
+   "reinforced cable",
+   "nylon cable"
+  ],
+  "problems": [
+   "my phone cable keeps breaking",
+   "charging wire frays where it bends",
+   "cable stopped working"
+  ]
+ },
+ {
+  "type": "cable protector",
+  "aliases": [
+   "spring protector",
+   "cable guard"
+  ],
+  "problems": [
+   "wire cracks near the plug",
+   "protect my cable from bending"
+  ]
+ },
+ {
+  "type": "ergonomic chair",
+  "aliases": [
+   "office chair",
+   "lumbar support chair"
+  ],
+  "problems": [
+   "my back hurts when I sit at my desk",
+   "sitting all day causes pain",
+   "bad posture while working"
+  ]
+ },
+ {
+  "type": "lumbar cushion",
+  "aliases": [
+   "back support pillow"
+  ],
+  "problems": [
+   "lower back aches in my chair",
+   "need support for my back"
+  ]
+ },
+ {
+  "type": "footrest",
+  "aliases": [
+   "under desk foot stool"
+  ],
+  "problems": [
+   "my feet dangle under the desk",
+   "legs get tired while sitting"
+  ]
+ },
+ {
+  "type": "power bank",
+  "aliases": [
+   "portable charger",
+   "external battery"
+  ],
+  "problems": [
+   "my phone battery dies by evening",
+   "phone runs out of charge when I travel"
+  ]
+ },
+ {
+  "type": "phone battery case",
+  "aliases": [
+   "charging case"
+  ],
+  "problems": [
+   "I want my phone to last all day without carrying a charger"
+  ]
+ },
+ {
+  "type": "desk lamp",
+  "aliases": [
+   "led lamp",
+   "study light"
+  ],
+  "problems": [
+   "my eyes hurt when studying at night",
+   "the room is too dark to read",
+   "glare on my screen"
+  ]
+ },
+ {
+  "type": "noise cancelling headphones",
+  "aliases": [
+   "anc headphones"
+  ],
+  "problems": [
+   "noisy dorm makes it hard to focus",
+   "cannot concentrate with background noise"
+  ]
+ },
+ {
+  "type": "laptop stand",
+  "aliases": [
+   "notebook riser"
+  ],
+  "problems": [
+   "my neck hurts looking down at my laptop",
+   "laptop gets hot on my lap"
+  ]
+ },
+ {
+  "type": "insulated water bottle",
+  "aliases": [
+   "thermos bottle"
+  ],
+  "problems": [
+   "my drink gets warm in the heat",
+   "water is not cold by afternoon"
+  ]
+ },
+ {
+  "type": "school backpack",
+  "aliases": [
+   "ergonomic backpack"
+  ],
+  "problems": [
+   "my child's school bag hurts their shoulders",
+   "heavy bag causes back pain",
+   "need a bag to carry a laptop around campus"
+  ]
+ },
+ {
+  "type": "slim laptop",
+  "aliases": [
+   "ultrabook"
+  ],
+  "problems": [
+   "I need a laptop for coding and carrying around campus",
+   "portable computer for studies and light gaming"
+  ]
+ },
+ {
+  "type": "usb hub",
+  "aliases": [
+   "multiport adapter"
+  ],
+  "problems": [
+   "my laptop has too few ports",
+   "cannot plug in my mouse and drive at once"
+  ]
+ }
+]

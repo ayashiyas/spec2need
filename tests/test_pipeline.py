@@ -47,3 +47,10 @@ def test_suspicious_reviews():
 def test_aspects_negation():
     a = aspect_scores(["It is not comfortable at all."])
     assert a["comfort"]["score"] < 0
+
+
+def test_ui_escapes_html():
+    from s2n import ui
+    r = dict(name="<script>x</script>", type="t", rating=4.2, price=10.0, score=.5, why=["a"], bad=["b"], warn=[], aspects={}, url="")
+    out = ui.card(1, r)
+    assert "<script>" not in out and "&lt;script&gt;" in out

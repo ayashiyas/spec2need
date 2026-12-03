@@ -22,10 +22,19 @@ pick, including what is not so good. Nothing is invented: every product shown co
    [7 explain]     reasons + drawbacks from facts only   s2n/explain.py   -> app.py (Streamlit), s2n/voice.py
 ```
 
+## The look (v2)
+`s2n/ui.py` holds all the styling and animation (CSS, price tags, score rings, animated bars, the "thinking" steps,
+confetti, the scrolling tape, the pulsing mic). `.streamlit/config.toml` sets the theme. `app.py` only calls them, so you
+can restyle without touching the logic. Fonts load from Google Fonts, so they need internet (falls back to system fonts
+offline). Animations switch off automatically for people who set "reduce motion" in their system. The sidebar has
+**presets** (Cheapest, Top rated, Best reviews, Best fit) plus sliders that re-rank results live. All text from your data is
+HTML-escaped before it is shown (there is a test for it).
+
 ## What was tested (and what was not)
 Tested by the author, offline, Python 3.12: the whole text pipeline (TF-IDF matcher + rule extraction + lexicon review
 analysis + ranking + explanations), 7 unit tests, the evaluation script, and the Streamlit app loading and answering a
-query using Streamlit's headless test runner.
+query using Streamlit's headless test runner, and screenshots of the running app in Chromium (layout, animations
+starting, tabs, cards).
 
 **NOT tested** (they need downloads, a GPU-free but internet-connected machine, or API keys): sentence-transformers
 embeddings, CLIP photo mode, Whisper voice input, gTTS spoken answers, the Claude API calls, the Amazon data download

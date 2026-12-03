@@ -4,7 +4,8 @@ import os
 
 def build(row, req, aspects, susp, type_score):
     why, bad, warn = [], [], []
-    why.append(f"Matches your need as a {row.product_type} ({type_score:.0%} match).")
+    art = "an" if row.product_type[:1].lower() in "aeiou" else "a"
+    why.append(f"Matches your need as {art} {row.product_type} ({type_score:.0%} match).")
     if req.budget_max:
         why.append(f"AED {row.price_aed:.0f} is within your AED {req.budget_max:.0f} limit.")
     else:

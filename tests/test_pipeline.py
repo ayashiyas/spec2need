@@ -52,5 +52,5 @@ def test_aspects_negation():
 def test_ui_escapes_html():
     from s2n import ui
     r = dict(name="<script>x</script>", type="t", rating=4.2, price=10.0, score=.5, why=["a"], bad=["b"], warn=[], aspects={}, url="")
-    out = ui.card(1, r)
+    out = ui.product_card(1, r)
     assert "<script>" not in out and "&lt;script&gt;" in out

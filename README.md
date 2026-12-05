@@ -22,13 +22,27 @@ pick, including what is not so good. Nothing is invented: every product shown co
    [7 explain]     reasons + drawbacks from facts only   s2n/explain.py   -> app.py (Streamlit), s2n/voice.py
 ```
 
-## The look (v2)
-`s2n/ui.py` holds all the styling and animation (CSS, price tags, score rings, animated bars, the "thinking" steps,
-confetti, the scrolling tape, the pulsing mic). `.streamlit/config.toml` sets the theme. `app.py` only calls them, so you
-can restyle without touching the logic. Fonts load from Google Fonts, so they need internet (falls back to system fonts
-offline). Animations switch off automatically for people who set "reduce motion" in their system. The sidebar has
-**presets** (Cheapest, Top rated, Best reviews, Best fit) plus sliders that re-rank results live. All text from your data is
-HTML-escaped before it is shown (there is a test for it).
+## The look
+Editorial e-commerce with Memphis accents: white page, pastel sky blue (#A8D8EA), near-black (#121212) bars, buttons and
+type, sharp edges, hollow plus solid display headings, triangles, hatching and dot grids. Sections: split header (black
+menu and logo on the left, nav and cart counter on the right), asymmetric hero, how it works, the recommender (type /
+photo / voice, quick budget, use and style tags, What-If ranking), shopping cart (demo, no payments), categories,
+contact, footer.
+
+Where to change things (each file does one job):
+| To change | Edit |
+|---|---|
+| Colours, fonts, spacing, animations | `assets/style.css` (colours are variables at the top) |
+| Hero picture | `assets/hero.svg`, or drop a real photo named `assets/hero.jpg` (or .png) and it is used instead |
+| Brand, URL, email, team, nav, quick tags, example problems | `s2n/site.py` |
+| HTML of header, cards, footer | `s2n/ui.py` |
+| Page layout and flow | `app.py` |
+| Cart behaviour | `s2n/cart.py` |
+| Recommendation logic and data | `s2n/` (pipeline, rank, reviews, extract) and `data/` |
+Budget tags set a hard limit. Use and style tags add the words in `site.py` to the need text before matching, so edit
+those words to tune results. Change the footer URL and email in `site.py` before you submit. Fonts load from Google
+Fonts and need internet. Animations switch off for people who set "reduce motion". Product names and review text are
+HTML-escaped before display (there is a test).
 
 ## What was tested (and what was not)
 Tested by the author, offline, Python 3.12: the whole text pipeline (TF-IDF matcher + rule extraction + lexicon review
@@ -59,7 +73,7 @@ python scripts/evaluate.py             # baseline vs matcher accuracy
 streamlit run app.py                   # opens http://localhost:8501
 ```
 Try: "my phone cable keeps breaking where it bends", "my back hurts when I sit at my desk, under AED 700".
-Move the sidebar sliders and watch the ranking change (that is the What-If feature).
+Move the Fine-tune sliders and watch the ranking change (that is the What-If feature).
 
 ## Step 3. Know the code (read before you edit)
 | File | Job |

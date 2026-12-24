@@ -1,6 +1,7 @@
 __pycache__/
 .pytest_cache/
 .env
+user_data/
 .venv/
 data/images/
 eval/results.csv

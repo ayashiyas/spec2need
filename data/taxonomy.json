@@ -9,6 +9,9 @@
    "my phone cable keeps breaking",
    "charging wire frays where it bends",
    "cable stopped working"
+  ],
+  "related": [
+   "cable protector"
   ]
  },
  {
@@ -20,7 +23,8 @@
   "problems": [
    "wire cracks near the plug",
    "protect my cable from bending"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "ergonomic chair",
@@ -32,6 +36,9 @@
    "my back hurts when I sit at my desk",
    "sitting all day causes pain",
    "bad posture while working"
+  ],
+  "related": [
+   "lumbar cushion"
   ]
  },
  {
@@ -42,7 +49,8 @@
   "problems": [
    "lower back aches in my chair",
    "need support for my back"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "footrest",
@@ -52,7 +60,8 @@
   "problems": [
    "my feet dangle under the desk",
    "legs get tired while sitting"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "power bank",
@@ -63,7 +72,8 @@
   "problems": [
    "my phone battery dies by evening",
    "phone runs out of charge when I travel"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "phone battery case",
@@ -72,6 +82,9 @@
   ],
   "problems": [
    "I want my phone to last all day without carrying a charger"
+  ],
+  "related": [
+   "power bank"
   ]
  },
  {
@@ -84,7 +97,8 @@
    "my eyes hurt when studying at night",
    "the room is too dark to read",
    "glare on my screen"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "noise cancelling headphones",
@@ -94,7 +108,8 @@
   "problems": [
    "noisy dorm makes it hard to focus",
    "cannot concentrate with background noise"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "laptop stand",
@@ -104,7 +119,8 @@
   "problems": [
    "my neck hurts looking down at my laptop",
    "laptop gets hot on my lap"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "insulated water bottle",
@@ -114,7 +130,8 @@
   "problems": [
    "my drink gets warm in the heat",
    "water is not cold by afternoon"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "school backpack",
@@ -125,7 +142,8 @@
    "my child's school bag hurts their shoulders",
    "heavy bag causes back pain",
    "need a bag to carry a laptop around campus"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "slim laptop",
@@ -135,7 +153,8 @@
   "problems": [
    "I need a laptop for coding and carrying around campus",
    "portable computer for studies and light gaming"
-  ]
+  ],
+  "related": []
  },
  {
   "type": "usb hub",
@@ -145,6 +164,89 @@
   "problems": [
    "my laptop has too few ports",
    "cannot plug in my mouse and drive at once"
-  ]
+  ],
+  "related": []
+ },
+ {
+  "type": "study desk",
+  "aliases": [
+   "computer desk",
+   "writing table"
+  ],
+  "problems": [
+   "I need a table to study and work on",
+   "no proper desk for my computer"
+  ],
+  "related": []
+ },
+ {
+  "type": "gaming monitor",
+  "aliases": [
+   "144hz screen"
+  ],
+  "problems": [
+   "games look laggy on my screen",
+   "I need a bigger screen for gaming"
+  ],
+  "related": []
+ },
+ {
+  "type": "mechanical keyboard",
+  "aliases": [
+   "gaming keyboard"
+  ],
+  "problems": [
+   "my keys feel mushy when gaming",
+   "I want a clicky keyboard"
+  ],
+  "related": []
+ },
+ {
+  "type": "gaming mouse",
+  "aliases": [
+   "high dpi mouse"
+  ],
+  "problems": [
+   "my mouse is too slow for games",
+   "my mouse aim feels inaccurate"
+  ],
+  "related": []
+ },
+ {
+  "type": "gaming headset",
+  "aliases": [
+   "headset with mic"
+  ],
+  "problems": [
+   "my teammates cannot hear me in games",
+   "I need headphones with a mic for gaming"
+  ],
+  "related": []
+ },
+ {
+  "type": "wall charger",
+  "aliases": [
+   "phone charger",
+   "power adapter"
+  ],
+  "problems": [
+   "I need a charger for my phone",
+   "my phone charges very slowly"
+  ],
+  "related": []
+ },
+ {
+  "type": "hair styler",
+  "aliases": [
+   "multi styler",
+   "airwrap",
+   "dyson airwrap",
+   "hot air brush"
+  ],
+  "problems": [
+   "I want to curl and dry my hair with one tool",
+   "my hair takes too long to style"
+  ],
+  "related": []
  }
 ]

@@ -5,7 +5,7 @@ EMAIL = "team@spec2need.example.com"    # CHANGE ME
 TEAM = ["Hisana", "Angel", "Ayash"]
 GITHUB = "https://github.com/"           # CHANGE ME
 
-NAV = [("Home", "home"), ("Recommender", "recommender"), ("Categories", "categories"), ("Contact", "contact")]
+NAV = [("Home", "home"), ("Recommender", "recommender"), ("Smart tools", "tools"), ("Categories", "categories"), ("Contact", "contact")]
 
 # Quick tags in the intake form. Budget tags set a hard limit. Use and style tags add these words to the need text,
 # which the matcher and the rule-based extractor then pick up. Edit the words to tune behaviour.

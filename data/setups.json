@@ -1,0 +1,92 @@
+{
+ "gaming setup": {
+  "words": [
+   "gaming",
+   "game"
+  ],
+  "parts": [
+   {
+    "type": "gaming monitor",
+    "importance": 5
+   },
+   {
+    "type": "mechanical keyboard",
+    "importance": 3
+   },
+   {
+    "type": "gaming mouse",
+    "importance": 3
+   },
+   {
+    "type": "gaming headset",
+    "importance": 2
+   },
+   {
+    "type": "study desk",
+    "importance": 2
+   },
+   {
+    "type": "ergonomic chair",
+    "importance": 2
+   }
+  ]
+ },
+ "study desk setup": {
+  "words": [
+   "study",
+   "desk setup",
+   "work from home"
+  ],
+  "parts": [
+   {
+    "type": "study desk",
+    "importance": 5
+   },
+   {
+    "type": "ergonomic chair",
+    "importance": 4
+   },
+   {
+    "type": "desk lamp",
+    "importance": 3
+   },
+   {
+    "type": "laptop stand",
+    "importance": 2
+   },
+   {
+    "type": "usb hub",
+    "importance": 1
+   },
+   {
+    "type": "footrest",
+    "importance": 1
+   }
+  ]
+ },
+ "campus kit": {
+  "words": [
+   "campus",
+   "college",
+   "university"
+  ],
+  "parts": [
+   {
+    "type": "slim laptop",
+    "importance": 5
+   },
+   {
+    "type": "school backpack",
+    "importance": 3
+   },
+   {
+    "type": "power bank",
+    "importance": 2
+   },
+   {
+    "type": "insulated water bottle",
+    "importance": 1
+   }
+  ]
+ }
+}

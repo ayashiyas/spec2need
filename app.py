@@ -2,7 +2,8 @@
 Layout lives here, looks live in assets/style.css + s2n/ui.py, text/tags live in s2n/site.py, logic lives in s2n/."""
 import time
 import streamlit as st
-from s2n import cart, site, ui
+from s2n import cart, site, tools_ui, ui
+from s2n.config import DATA
 from s2n.pipeline import Spec2Need
 
 st.set_page_config(page_title="Spec2Need", page_icon="▲", layout="wide", initial_sidebar_state="collapsed")
@@ -10,7 +11,7 @@ st.markdown(ui.css(), unsafe_allow_html=True)
 
 
 @st.cache_resource(show_spinner="Loading catalogue and models...")
-def load():
+def load(stamp):  # stamp changes when a data file changes, so new prices show up
     return Spec2Need()
 
 
@@ -20,7 +21,8 @@ def load_vision(_app):
     return VisionIdentifier(_app.types, _app.cat.products)
 
 
-app = load()
+app = load(tuple(p.stat().st_mtime for p in sorted(DATA.glob("*.[cj]s*"))))
+prof = tools_ui.profile()
 PRESETS = {"Balanced": (3, 3, 4, 3), "Cheapest": (9, 2, 2, 3), "Top rated": (2, 8, 3, 3), "Best reviews": (2, 3, 9, 3), "Best fit": (2, 2, 3, 9)}
 KEYS = ("w_price", "w_quality", "w_reviews", "w_match")
 for k, v in zip(KEYS, PRESETS["Balanced"]):
@@ -63,12 +65,15 @@ def grid(results, ctx):
             with col, st.container(border=True, key=f"card_{ctx}_{r['product_id']}"):
                 st.markdown(ui.product_card(i, r), unsafe_allow_html=True)
                 st.button("Add to cart", key=f"add_{ctx}_{r['product_id']}", type="primary", on_click=cart.add, args=(r,), use_container_width=True)
+                tools_ui.actions(r, ctx)
 
 
 def show(out, ctx):
     st.markdown(ui.understood(out["req"], out["types"]), unsafe_allow_html=True)
     if out["removed"]:
         st.warning("Removed because they break your budget limit: " + ", ".join(out["removed"]))
+    if out.get("unfit"):
+        st.info("Hidden because they do not fit your devices: " + ", ".join(out["unfit"]))
     if not out["results"]:
         st.markdown(ui.empty("Nothing fits. Try a higher budget or describe it differently."), unsafe_allow_html=True)
         return
@@ -89,6 +94,7 @@ st.markdown(ui.header(cart.count()), unsafe_allow_html=True)
 if msg := st.session_state.pop("toast", None):
     st.toast(msg, icon="🛒")
 st.markdown(ui.hero(), unsafe_allow_html=True)
+tools_ui.show_alerts(app)
 st.markdown(ui.how(), unsafe_allow_html=True)
 st.markdown(ui.section_head("The recommender", "Tell us", "what you need", "recommender"), unsafe_allow_html=True)
 
@@ -124,7 +130,7 @@ with t1:
         new = is_new(("text", query, budget))
         if new:
             thinking()
-        out = app.recommend(query, weights, top_k, budget=budget)
+        out = app.recommend(query, weights, top_k, budget=budget, profile=prof)
         show(out, "text")
         say(out)
     else:
@@ -146,7 +152,7 @@ with t2:
             if pick == "something else":
                 pick = st.selectbox("Pick the closest type", app.types)
             st.subheader(f"Buy more: {pick}")
-            show(app.recommend("", weights, top_k, type_override=pick, budget=manual_budget or None), "photo")
+            show(app.recommend("", weights, top_k, type_override=pick, budget=manual_budget or None, profile=prof), "photo")
             sim = load_vision(app).similar_products(pic, 3)
             if sim:
                 st.caption("Closest catalogue photos: " + ", ".join(f"{pid} ({s:.2f})" for pid, s in sim))
@@ -167,13 +173,16 @@ with t3:
             if heard:
                 if is_new(("voice", heard, manual_budget)):
                     thinking()
-                out = app.recommend(heard, weights, top_k, budget=manual_budget or None)
+                out = app.recommend(heard, weights, top_k, budget=manual_budget or None, profile=prof)
                 show(out, "voice")
                 say(out)
         except ImportError:
             st.error("Voice mode needs: pip install faster-whisper gTTS  (see README, step 8)")
     else:
         st.caption("Tip: say what is going wrong, not the product name.")
+
+# ---------------------------------------------------------------- smart tools
+tools_ui.section(app)
 
 # ---------------------------------------------------------------- cart
 st.markdown(ui.section_head("Your picks", "Shopping", "cart", "cart"), unsafe_allow_html=True)
@@ -200,7 +209,7 @@ for start in range(0, len(app.types), 4):
 if st.session_state["browse"]:
     sel = st.session_state["browse"]
     st.subheader(sel)
-    grid(app.recommend("", weights, 6, type_override=sel)["results"], "browse")
+    grid(app.recommend("", weights, 6, type_override=sel, profile=prof)["results"], "browse")
     st.button("Close category", on_click=lambda: st.session_state.update(browse=None))
 
 st.markdown(ui.contact(), unsafe_allow_html=True)

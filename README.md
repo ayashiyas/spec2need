@@ -44,11 +44,37 @@ those words to tune results. Change the footer URL and email in `site.py` before
 Fonts and need internet. Animations switch off for people who set "reduce motion". Product names and review text are
 HTML-escaped before display (there is a test).
 
+## Five shopping tools (see PLAN.md for the 10-day plan, which replaces the weekly plan below)
+| Tool | What it does | Code | Data |
+|---|---|---|---|
+| Price Drop Intelligence | Track a product, optional target price, alert in the app | `watch.py` | `products.csv` |
+| Best Time to Buy | Today's price against recorded prices: buy / usual / wait / not enough history | `timing.py`, `history.py` | `price_history.csv` |
+| AI Alternative Finder | Cheaper product of the same type, what you keep and give up | `alternatives.py` | `features` column, `related` in taxonomy |
+| AI Shopping Memory | Devices, owned things, priorities, purchases. Saved only with permission | `memory.py`, `compat.py` | `devices.json`, `connector` column |
+| AI Budget Optimiser | Best set within one budget (knapsack, never over) | `budget.py` | `setups.json` |
+
+Screens for these are in `s2n/tools_ui.py`.
+
+**Limits to state in your report**
+- The price history in the sample is **made up**. Real advice needs at least 8 records over 30 days, per product.
+- Past prices never guarantee future prices.
+- Alerts show only inside the app (or with `python scripts/check_alerts.py`). No email or push.
+- Prices are typed in by hand (`scripts/update_price.py`). Nothing is scraped.
+- Memory is one local file for one user. Set `S2N_MEMORY=session` if you host the app online.
+- "AI" here means text matching, review analysis and optimisation. The budget step is a classic algorithm, not an LLM.
+- A brand we do not stock (such as Dyson) is matched to a product TYPE, and compared with our top-priced item of that type.
+- Device fit uses only the `connector` column. A blank means not checked.
+
+**Demo a price drop:** turn on My memory > Remember me, press Track price on a product, then run
+`python scripts/update_price.py P048 950` and refresh the page.
+
 ## What was tested (and what was not)
 Tested by the author, offline, Python 3.12: the whole text pipeline (TF-IDF matcher + rule extraction + lexicon review
 analysis + ranking + explanations), 7 unit tests, the evaluation script, and the Streamlit app loading and answering a
 query using Streamlit's headless test runner, and screenshots of the running app in Chromium (layout, animations
 starting, tabs, cards).
+
+The five shopping tools have 9 more tests (17 in total) and were driven with Streamlit's test runner.
 
 **NOT tested** (they need downloads, a GPU-free but internet-connected machine, or API keys): sentence-transformers
 embeddings, CLIP photo mode, Whisper voice input, gTTS spoken answers, the Claude API calls, the Amazon data download
@@ -67,8 +93,8 @@ cd spec2need
 python -m venv .venv
 # Windows: .venv\Scripts\activate      Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/make_sample_data.py     # creates MADE-UP data so everything runs now
-python -m pytest -q tests              # should say 7 passed
+python scripts/make_sample_data.py     # creates MADE-UP data. WARNING: overwrites everything in data/
+python -m pytest -q tests              # should say 17 passed
 python scripts/evaluate.py             # baseline vs matcher accuracy
 streamlit run app.py                   # opens http://localhost:8501
 ```

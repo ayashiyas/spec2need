@@ -1,102 +1,213 @@
 [
  {
+  "type": "gaming mouse",
+  "aliases": [
+   "gaming mouse"
+  ],
+  "problems": [
+   "my mouse lags while gaming",
+   "my hand hurts after long gaming",
+   "my cursor is slow to aim"
+  ],
+  "related": [
+   "mechanical keyboard"
+  ]
+ },
+ {
+  "type": "mechanical keyboard",
+  "aliases": [
+   "gaming keyboard"
+  ],
+  "problems": [
+   "my keyboard misses key presses",
+   "I want clicky keys for gaming",
+   "my old keyboard feels mushy"
+  ],
+  "related": [
+   "gaming mouse"
+  ]
+ },
+ {
+  "type": "gaming headset",
+  "aliases": [
+   "headset with mic"
+  ],
+  "problems": [
+   "my teammates cannot hear me in games",
+   "I cannot hear footsteps while gaming",
+   "I need a headset with a microphone"
+  ],
+  "related": []
+ },
+ {
+  "type": "gaming earbuds",
+  "aliases": [
+   "gaming earphones"
+  ],
+  "problems": [
+   "big headsets feel heavy while gaming",
+   "I need small earphones with a mic for games",
+   "I game on my phone and need earphones"
+  ],
+  "related": [
+   "gaming headset"
+  ]
+ },
+ {
+  "type": "gaming monitor",
+  "aliases": [
+   "165hz monitor"
+  ],
+  "problems": [
+   "my screen stutters in fast games",
+   "my laptop screen is too small",
+   "I want a smoother display"
+  ],
+  "related": []
+ },
+ {
+  "type": "bluetooth speaker",
+  "aliases": [
+   "portable speaker"
+  ],
+  "problems": [
+   "my laptop sound is too quiet",
+   "I want music outdoors",
+   "my phone speaker sounds weak"
+  ],
+  "related": []
+ },
+ {
   "type": "braided charging cable",
   "aliases": [
-   "reinforced cable",
-   "nylon cable"
+   "usb c cable"
   ],
   "problems": [
-   "my phone cable keeps breaking",
-   "charging wire frays where it bends",
-   "cable stopped working"
+   "my charging cable keeps breaking",
+   "my cable is too short",
+   "my laptop charges slowly with this cable"
   ],
   "related": [
-   "cable protector"
+   "wall charger"
   ]
  },
  {
-  "type": "cable protector",
+  "type": "wall charger",
   "aliases": [
-   "spring protector",
-   "cable guard"
+   "fast charger",
+   "adapter"
   ],
   "problems": [
-   "wire cracks near the plug",
-   "protect my cable from bending"
-  ],
-  "related": []
- },
- {
-  "type": "ergonomic chair",
-  "aliases": [
-   "office chair",
-   "lumbar support chair"
-  ],
-  "problems": [
-   "my back hurts when I sit at my desk",
-   "sitting all day causes pain",
-   "bad posture while working"
+   "my phone charges slowly",
+   "I have too many chargers on my desk",
+   "I need to charge my laptop and phone together"
   ],
   "related": [
-   "lumbar cushion"
+   "braided charging cable"
   ]
- },
- {
-  "type": "lumbar cushion",
-  "aliases": [
-   "back support pillow"
-  ],
-  "problems": [
-   "lower back aches in my chair",
-   "need support for my back"
-  ],
-  "related": []
- },
- {
-  "type": "footrest",
-  "aliases": [
-   "under desk foot stool"
-  ],
-  "problems": [
-   "my feet dangle under the desk",
-   "legs get tired while sitting"
-  ],
-  "related": []
  },
  {
   "type": "power bank",
   "aliases": [
-   "portable charger",
-   "external battery"
+   "portable charger"
   ],
   "problems": [
-   "my phone battery dies by evening",
-   "phone runs out of charge when I travel"
+   "my battery dies while I am outside",
+   "I need to charge while travelling",
+   "my phone does not last the whole day"
   ],
   "related": []
  },
  {
-  "type": "phone battery case",
+  "type": "usb hub",
   "aliases": [
-   "charging case"
+   "docking station",
+   "multiport adapter"
   ],
   "problems": [
-   "I want my phone to last all day without carrying a charger"
+   "my laptop does not have enough ports",
+   "I need HDMI from my laptop",
+   "I cannot plug in my pen drive and mouse together"
+  ],
+  "related": []
+ },
+ {
+  "type": "keyboard mouse combo",
+  "aliases": [
+   "wireless keyboard and mouse"
+  ],
+  "problems": [
+   "I need a keyboard and mouse for my desk",
+   "typing on my laptop is uncomfortable",
+   "too many wires on my table"
   ],
   "related": [
-   "power bank"
+   "laptop stand"
+  ]
+ },
+ {
+  "type": "laptop stand",
+  "aliases": [
+   "notebook riser"
+  ],
+  "problems": [
+   "my neck hurts when I use my laptop",
+   "my laptop gets hot on the table",
+   "my screen is too low"
+  ],
+  "related": [
+   "keyboard mouse combo"
   ]
  },
  {
   "type": "desk lamp",
   "aliases": [
-   "led lamp",
-   "study light"
+   "study lamp",
+   "table lamp"
   ],
   "problems": [
-   "my eyes hurt when studying at night",
-   "the room is too dark to read",
-   "glare on my screen"
+   "my eyes hurt when I study at night",
+   "my desk is too dark",
+   "the room light disturbs others while I read"
+  ],
+  "related": []
+ },
+ {
+  "type": "video call light",
+  "aliases": [
+   "ring light",
+   "webcam light"
+  ],
+  "problems": [
+   "my face looks dark on video calls",
+   "I need light for online meetings",
+   "my recordings look dull"
+  ],
+  "related": [
+   "desk lamp"
+  ]
+ },
+ {
+  "type": "car charger",
+  "aliases": [
+   "car adapter"
+  ],
+  "problems": [
+   "my phone dies while I am driving",
+   "I need to charge in the car",
+   "navigation drains my battery"
+  ],
+  "related": []
+ },
+ {
+  "type": "wireless charger",
+  "aliases": [
+   "magsafe stand"
+  ],
+  "problems": [
+   "I hate plugging in cables every night",
+   "my charging port is loose",
+   "I want my phone upright while charging"
   ],
   "related": []
  },
@@ -106,146 +217,45 @@
    "anc headphones"
   ],
   "problems": [
-   "noisy dorm makes it hard to focus",
-   "cannot concentrate with background noise"
+   "my room is noisy when I study",
+   "I cannot concentrate because of noise",
+   "traffic noise disturbs my music"
   ],
   "related": []
  },
  {
-  "type": "laptop stand",
+  "type": "wireless earbuds",
   "aliases": [
-   "notebook riser"
+   "bluetooth earphones"
   ],
   "problems": [
-   "my neck hurts looking down at my laptop",
-   "laptop gets hot on my lap"
+   "my earphone wires get tangled",
+   "I want to listen while travelling",
+   "I need small earphones for calls"
   ],
   "related": []
  },
  {
-  "type": "insulated water bottle",
+  "type": "webcam",
   "aliases": [
-   "thermos bottle"
+   "web camera"
   ],
   "problems": [
-   "my drink gets warm in the heat",
-   "water is not cold by afternoon"
+   "my laptop camera is blurry",
+   "I look unclear in online classes",
+   "my computer has no camera"
   ],
   "related": []
  },
  {
-  "type": "school backpack",
+  "type": "wireless keyboard",
   "aliases": [
-   "ergonomic backpack"
+   "bluetooth keyboard"
   ],
   "problems": [
-   "my child's school bag hurts their shoulders",
-   "heavy bag causes back pain",
-   "need a bag to carry a laptop around campus"
-  ],
-  "related": []
- },
- {
-  "type": "slim laptop",
-  "aliases": [
-   "ultrabook"
-  ],
-  "problems": [
-   "I need a laptop for coding and carrying around campus",
-   "portable computer for studies and light gaming"
-  ],
-  "related": []
- },
- {
-  "type": "usb hub",
-  "aliases": [
-   "multiport adapter"
-  ],
-  "problems": [
-   "my laptop has too few ports",
-   "cannot plug in my mouse and drive at once"
-  ],
-  "related": []
- },
- {
-  "type": "study desk",
-  "aliases": [
-   "computer desk",
-   "writing table"
-  ],
-  "problems": [
-   "I need a table to study and work on",
-   "no proper desk for my computer"
-  ],
-  "related": []
- },
- {
-  "type": "gaming monitor",
-  "aliases": [
-   "144hz screen"
-  ],
-  "problems": [
-   "games look laggy on my screen",
-   "I need a bigger screen for gaming"
-  ],
-  "related": []
- },
- {
-  "type": "mechanical keyboard",
-  "aliases": [
-   "gaming keyboard"
-  ],
-  "problems": [
-   "my keys feel mushy when gaming",
-   "I want a clicky keyboard"
-  ],
-  "related": []
- },
- {
-  "type": "gaming mouse",
-  "aliases": [
-   "high dpi mouse"
-  ],
-  "problems": [
-   "my mouse is too slow for games",
-   "my mouse aim feels inaccurate"
-  ],
-  "related": []
- },
- {
-  "type": "gaming headset",
-  "aliases": [
-   "headset with mic"
-  ],
-  "problems": [
-   "my teammates cannot hear me in games",
-   "I need headphones with a mic for gaming"
-  ],
-  "related": []
- },
- {
-  "type": "wall charger",
-  "aliases": [
-   "phone charger",
-   "power adapter"
-  ],
-  "problems": [
-   "I need a charger for my phone",
-   "my phone charges very slowly"
-  ],
-  "related": []
- },
- {
-  "type": "hair styler",
-  "aliases": [
-   "multi styler",
-   "airwrap",
-   "dyson airwrap",
-   "hot air brush"
-  ],
-  "problems": [
-   "I want to curl and dry my hair with one tool",
-   "my hair takes too long to style"
+   "I want to type on my tablet",
+   "my laptop keyboard is uncomfortable",
+   "I need a quiet keyboard without wires"
   ],
   "related": []
  }

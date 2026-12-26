@@ -20,14 +20,6 @@
    {
     "type": "gaming headset",
     "importance": 2
-   },
-   {
-    "type": "study desk",
-    "importance": 2
-   },
-   {
-    "type": "ergonomic chair",
-    "importance": 2
    }
   ]
  },
@@ -39,53 +31,61 @@
   ],
   "parts": [
    {
-    "type": "study desk",
-    "importance": 5
-   },
-   {
-    "type": "ergonomic chair",
+    "type": "desk lamp",
     "importance": 4
    },
    {
-    "type": "desk lamp",
+    "type": "laptop stand",
     "importance": 3
    },
    {
-    "type": "laptop stand",
-    "importance": 2
+    "type": "keyboard mouse combo",
+    "importance": 3
    },
    {
     "type": "usb hub",
-    "importance": 1
-   },
-   {
-    "type": "footrest",
-    "importance": 1
+    "importance": 2
    }
   ]
  },
- "campus kit": {
+ "travel charging setup": {
   "words": [
-   "campus",
-   "college",
-   "university"
+   "travel",
+   "trip"
   ],
   "parts": [
    {
-    "type": "slim laptop",
+    "type": "power bank",
     "importance": 5
    },
    {
-    "type": "school backpack",
+    "type": "wall charger",
     "importance": 3
    },
    {
-    "type": "power bank",
-    "importance": 2
+    "type": "braided charging cable",
+    "importance": 3
+   }
+  ]
+ },
+ "online class setup": {
+  "words": [
+   "online class",
+   "meeting",
+   "video call"
+  ],
+  "parts": [
+   {
+    "type": "webcam",
+    "importance": 5
    },
    {
-    "type": "insulated water bottle",
-    "importance": 1
+    "type": "noise cancelling headphones",
+    "importance": 4
+   },
+   {
+    "type": "video call light",
+    "importance": 2
    }
   ]
  }

@@ -8,6 +8,7 @@ from s2n.pipeline import Spec2Need
 
 st.set_page_config(page_title="Spec2Need", page_icon="▲", layout="wide", initial_sidebar_state="collapsed")
 st.markdown(ui.css(), unsafe_allow_html=True)
+st.caption("Demo project: review points include sample data and are not all verified buyer reviews.")
 
 
 @st.cache_resource(show_spinner="Loading catalogue and models...")

@@ -1,933 +1,449 @@
-product_id,rating,text
-P001,5,"Very sturdy, still working after months."
-P001,5,"Very sturdy, still working after months."
-P001,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P001,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P001,4,Simple to use right away. It broke after a few weeks.
-P001,5,Simple to use right away.
-P001,4,"Built to last and feels solid. Hard to assemble, the instructions are confusing."
-P001,5,Easy to set up in minutes. Built to last and feels solid.
-P001,2,"Feels flimsy and cheap, started to fray."
-P001,5,"Simple to use right away. Very sturdy, still working after months."
-P001,5,Built to last and feels solid.
-P001,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P001,4,Simple to use right away. It broke after a few weeks.
-P001,5,Simple to use right away. Built to last and feels solid.
-P002,4,"Setup was a hassle. Very sturdy, still working after months."
-P002,5,"Very sturdy, still working after months."
-P002,4,"Built to last and feels solid. Hard to assemble, the instructions are confusing."
-P002,1,Setup was a hassle.
-P002,4,Simple to use right away. It broke after a few weeks.
-P002,1,"Hard to assemble, the instructions are confusing."
-P002,5,"Very sturdy, still working after months. Simple to use right away."
-P002,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P002,5,"Very sturdy, still working after months. Simple to use right away."
-P002,5,Built to last and feels solid. Simple to use right away.
-P002,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P002,5,"Very sturdy, still working after months."
-P002,1,"Feels flimsy and cheap, started to fray."
-P002,5,Easy to set up in minutes.
-P003,5,Simple to use right away.
-P003,5,Built to last and feels solid. Simple to use right away.
-P003,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P003,5,"Very sturdy, still working after months."
-P003,5,"Very sturdy, still working after months. Simple to use right away."
-P003,5,"Very sturdy, still working after months."
-P003,5,Built to last and feels solid.
-P003,4,It broke after a few weeks. Simple to use right away.
-P003,4,Simple to use right away. It broke after a few weeks.
-P003,5,Easy to set up in minutes.
-P003,5,Simple to use right away.
-P003,1,It broke after a few weeks.
-P003,5,"Very sturdy, still working after months."
-P003,5,"Very sturdy, still working after months. Simple to use right away."
-P004,5,Simple to use right away. Built to last and feels solid.
-P004,5,Easy to set up in minutes.
-P004,5,Easy to set up in minutes.
-P004,5,"Very sturdy, still working after months."
-P004,5,Built to last and feels solid. Easy to set up in minutes.
-P004,4,"Very sturdy, still working after months. Setup was a hassle."
-P004,5,Built to last and feels solid. Simple to use right away.
-P004,4,"Very sturdy, still working after months. Hard to assemble, the instructions are confusing."
-P004,5,Built to last and feels solid. Easy to set up in minutes.
-P004,1,It broke after a few weeks.
-P004,5,"Very sturdy, still working after months. Simple to use right away."
-P004,5,Built to last and feels solid.
-P004,1,It broke after a few weeks. Setup was a hassle.
-P004,1,Setup was a hassle.
-P005,5,Built to last and feels solid. Easy to set up in minutes.
-P005,5,Easy to set up in minutes.
-P005,2,"Feels flimsy and cheap, started to fray."
-P005,5,Built to last and feels solid. Easy to set up in minutes.
-P005,5,Simple to use right away.
-P005,2,"Feels flimsy and cheap, started to fray."
-P005,4,It broke after a few weeks. Simple to use right away.
-P005,5,"Very sturdy, still working after months."
-P005,4,Setup was a hassle. Built to last and feels solid.
-P005,4,"Setup was a hassle. Very sturdy, still working after months."
-P005,5,Simple to use right away. Built to last and feels solid.
-P005,4,Easy to set up in minutes. It broke after a few weeks.
-P005,1,Setup was a hassle. It broke after a few weeks.
-P005,5,Built to last and feels solid.
-P005,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P005,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P005,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P006,5,Easy to set up in minutes.
-P006,4,Easy to set up in minutes. It broke after a few weeks.
-P006,1,"Feels flimsy and cheap, started to fray. Hard to assemble, the instructions are confusing."
-P006,5,Simple to use right away.
-P006,4,"Hard to assemble, the instructions are confusing. Built to last and feels solid."
-P006,4,"Setup was a hassle. Very sturdy, still working after months."
-P006,4,Setup was a hassle. Built to last and feels solid.
-P006,5,Built to last and feels solid.
-P006,5,Built to last and feels solid.
-P006,4,Simple to use right away. It broke after a few weeks.
-P006,4,Setup was a hassle. Built to last and feels solid.
-P006,5,Simple to use right away.
-P006,4,"Built to last and feels solid. Hard to assemble, the instructions are confusing."
-P006,4,It broke after a few weeks. Easy to set up in minutes.
-P007,5,The support is great and I feel no pain. Easy to set up in minutes.
-P007,5,Simple to use right away. Built to last and feels solid.
-P007,5,Easy to set up in minutes.
-P007,5,"Really comfortable even after hours. Very sturdy, still working after months."
-P007,5,Really comfortable even after hours.
-P007,5,Easy to set up in minutes.
-P007,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P007,4,The cushion is hard and my back still hurts. Built to last and feels solid.
-P007,5,Really comfortable even after hours.
-P007,5,"Very sturdy, still working after months."
-P007,5,Simple to use right away.
-P007,5,"Very sturdy, still working after months."
-P007,5,Simple to use right away. Really comfortable even after hours.
-P007,4,The support is great and I feel no pain. Setup was a hassle.
-P008,5,"Very sturdy, still working after months. Simple to use right away."
-P008,5,The support is great and I feel no pain. Easy to set up in minutes.
-P008,5,Simple to use right away. The support is great and I feel no pain.
-P008,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P008,5,"Very sturdy, still working after months."
-P008,5,Built to last and feels solid. Easy to set up in minutes.
-P008,5,Built to last and feels solid. The support is great and I feel no pain.
-P008,5,Built to last and feels solid. Simple to use right away.
-P008,1,The cushion is hard and my back still hurts.
-P008,5,The support is great and I feel no pain.
-P008,2,"Feels flimsy and cheap, started to fray. Hard to assemble, the instructions are confusing."
-P008,5,Easy to set up in minutes.
-P008,5,Really comfortable even after hours. Built to last and feels solid.
-P008,5,The support is great and I feel no pain.
-P009,5,"Simple to use right away. Very sturdy, still working after months."
-P009,5,Easy to set up in minutes.
-P009,5,The support is great and I feel no pain.
-P009,5,The support is great and I feel no pain.
-P009,5,Built to last and feels solid.
-P009,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P009,5,Easy to set up in minutes.
-P009,5,Really comfortable even after hours.
-P009,5,Simple to use right away.
-P009,5,"The support is great and I feel no pain. Very sturdy, still working after months."
-P009,5,Easy to set up in minutes.
-P009,4,Really comfortable even after hours. It broke after a few weeks.
-P009,5,The support is great and I feel no pain.
-P009,5,The support is great and I feel no pain. Simple to use right away.
-P010,4,The cushion is hard and my back still hurts. Great value for the price.
-P010,2,Not comfortable after an hour.
-P010,5,The support is great and I feel no pain.
-P010,5,Really comfortable even after hours. Worth every dirham.
-P010,5,Great value for the price. The support is great and I feel no pain.
-P010,5,Great value for the price. The support is great and I feel no pain.
-P010,5,Great value for the price.
-P010,5,The support is great and I feel no pain. Worth every dirham.
-P010,5,The support is great and I feel no pain. Worth every dirham.
-P010,4,Not comfortable after an hour. Great value for the price.
-P010,4,Really comfortable even after hours. Not worth the price.
-P010,5,The support is great and I feel no pain.
-P010,4,Too expensive for what you get. The support is great and I feel no pain.
-P010,2,The cushion is hard and my back still hurts.
-P010,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P010,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P010,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P011,5,Worth every dirham. Really comfortable even after hours.
-P011,4,Worth every dirham. The cushion is hard and my back still hurts.
-P011,5,The support is great and I feel no pain. Great value for the price.
-P011,4,Great value for the price. The cushion is hard and my back still hurts.
-P011,5,The support is great and I feel no pain.
-P011,5,Worth every dirham.
-P011,5,Really comfortable even after hours.
-P011,2,Not worth the price.
-P011,2,The cushion is hard and my back still hurts. Not worth the price.
-P011,5,The support is great and I feel no pain.
-P011,5,Really comfortable even after hours.
-P011,5,Worth every dirham.
-P011,5,Really comfortable even after hours.
-P011,5,Worth every dirham. Really comfortable even after hours.
-P012,5,The support is great and I feel no pain.
-P012,1,Too expensive for what you get.
-P012,5,Worth every dirham. The support is great and I feel no pain.
-P012,5,The support is great and I feel no pain.
-P012,5,Worth every dirham. The support is great and I feel no pain.
-P012,5,The support is great and I feel no pain.
-P012,4,Not worth the price. Really comfortable even after hours.
-P012,1,Not worth the price.
-P012,5,Really comfortable even after hours. Great value for the price.
-P012,5,Great value for the price.
-P012,4,The cushion is hard and my back still hurts. Great value for the price.
-P012,5,The support is great and I feel no pain.
-P012,1,The cushion is hard and my back still hurts. Not worth the price.
-P012,5,The support is great and I feel no pain. Worth every dirham.
-P013,5,Light and easy to carry.
-P013,4,"Compact size, fits in my bag. Not comfortable after an hour."
-P013,5,"Compact size, fits in my bag."
-P013,5,The support is great and I feel no pain.
-P013,4,"Compact size, fits in my bag. The cushion is hard and my back still hurts."
-P013,5,Really comfortable even after hours.
-P013,4,"Compact size, fits in my bag. Not comfortable after an hour."
-P013,4,The support is great and I feel no pain. Heavy and bulky to carry.
-P013,5,The support is great and I feel no pain. Light and easy to carry.
-P013,5,Light and easy to carry. The support is great and I feel no pain.
-P013,5,Really comfortable even after hours.
-P013,5,Light and easy to carry.
-P013,1,Not comfortable after an hour.
-P013,2,Heavy and bulky to carry.
-P014,5,Really comfortable even after hours.
-P014,5,The support is great and I feel no pain.
-P014,5,"Compact size, fits in my bag."
-P014,5,Really comfortable even after hours.
-P014,5,"Compact size, fits in my bag."
-P014,5,Light and easy to carry.
-P014,5,"Compact size, fits in my bag. The support is great and I feel no pain."
-P014,5,"Compact size, fits in my bag."
-P014,5,Really comfortable even after hours.
-P014,5,The support is great and I feel no pain.
-P014,5,Light and easy to carry. Really comfortable even after hours.
-P014,4,"Compact size, fits in my bag. The cushion is hard and my back still hurts."
-P014,5,"Compact size, fits in my bag."
-P014,4,Really comfortable even after hours. Too big for my bag.
-P015,2,Heavy and bulky to carry.
-P015,5,"Compact size, fits in my bag."
-P015,1,Too big for my bag.
-P015,1,Not comfortable after an hour.
-P015,2,Too big for my bag. Not comfortable after an hour.
-P015,5,The support is great and I feel no pain.
-P015,5,"Compact size, fits in my bag. Really comfortable even after hours."
-P015,5,Really comfortable even after hours.
-P015,5,"Compact size, fits in my bag. Really comfortable even after hours."
-P015,5,Really comfortable even after hours.
-P015,5,"Compact size, fits in my bag."
-P015,4,Light and easy to carry. The cushion is hard and my back still hurts.
-P015,1,The cushion is hard and my back still hurts. Heavy and bulky to carry.
-P015,4,Really comfortable even after hours. Too big for my bag.
-P015,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P015,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P015,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P016,5,Light and easy to carry. Battery lasts all day.
-P016,4,Built to last and feels solid. Battery drains too fast.
-P016,5,"Very sturdy, still working after months. Charges fast and holds a lot of power."
-P016,5,"Very sturdy, still working after months. Compact size, fits in my bag."
-P016,5,"Compact size, fits in my bag."
-P016,4,Takes forever to charge. Light and easy to carry.
-P016,5,"Light and easy to carry. Very sturdy, still working after months."
-P016,5,Light and easy to carry.
-P016,5,Battery lasts all day.
-P016,5,"Very sturdy, still working after months."
-P016,5,Built to last and feels solid.
-P016,5,"Built to last and feels solid. Compact size, fits in my bag."
-P016,5,Built to last and feels solid. Charges fast and holds a lot of power.
-P016,5,Charges fast and holds a lot of power.
-P017,2,It broke after a few weeks.
-P017,5,"Very sturdy, still working after months. Charges fast and holds a lot of power."
-P017,4,"Feels flimsy and cheap, started to fray. Battery lasts all day."
-P017,5,Charges fast and holds a lot of power.
-P017,4,Built to last and feels solid. Takes forever to charge.
-P017,5,"Very sturdy, still working after months. Charges fast and holds a lot of power."
-P017,5,Built to last and feels solid.
-P017,5,"Very sturdy, still working after months. Charges fast and holds a lot of power."
-P017,5,"Very sturdy, still working after months. Compact size, fits in my bag."
-P017,5,"Very sturdy, still working after months. Compact size, fits in my bag."
-P017,4,Charges fast and holds a lot of power. Too big for my bag.
-P017,1,Battery drains too fast.
-P017,4,"Battery lasts all day. Feels flimsy and cheap, started to fray."
-P017,5,Battery lasts all day.
-P018,4,Charges fast and holds a lot of power. Too big for my bag.
-P018,4,Charges fast and holds a lot of power. It broke after a few weeks.
-P018,5,"Built to last and feels solid. Compact size, fits in my bag."
-P018,2,Battery drains too fast.
-P018,5,Built to last and feels solid.
-P018,2,It broke after a few weeks.
-P018,5,Battery lasts all day.
-P018,1,"Battery drains too fast. Feels flimsy and cheap, started to fray."
-P018,4,Built to last and feels solid. Heavy and bulky to carry.
-P018,1,Too big for my bag.
-P018,5,Charges fast and holds a lot of power.
-P018,5,"Very sturdy, still working after months."
-P018,5,Battery lasts all day.
-P018,5,"Battery lasts all day. Compact size, fits in my bag."
-P019,4,Battery drains too fast. Light and easy to carry.
-P019,5,"Compact size, fits in my bag."
-P019,5,Light and easy to carry.
-P019,5,"Charges fast and holds a lot of power. Compact size, fits in my bag."
-P019,4,"Battery drains too fast. Compact size, fits in my bag."
-P019,5,Charges fast and holds a lot of power.
-P019,1,Too big for my bag.
-P019,1,Takes forever to charge.
-P019,2,Takes forever to charge. Too big for my bag.
-P019,4,Too big for my bag. Battery lasts all day.
-P019,4,Too big for my bag. Charges fast and holds a lot of power.
-P019,5,"Compact size, fits in my bag. Battery lasts all day."
-P019,4,Charges fast and holds a lot of power. Too big for my bag.
-P019,5,Charges fast and holds a lot of power.
-P020,5,"Compact size, fits in my bag. Battery lasts all day."
-P020,4,Light and easy to carry. Battery drains too fast.
-P020,4,Too big for my bag. Battery lasts all day.
-P020,5,Charges fast and holds a lot of power.
-P020,5,"Compact size, fits in my bag. Charges fast and holds a lot of power."
-P020,5,Charges fast and holds a lot of power. Light and easy to carry.
-P020,5,Charges fast and holds a lot of power.
-P020,4,"Battery drains too fast. Compact size, fits in my bag."
-P020,5,"Battery lasts all day. Compact size, fits in my bag."
-P020,5,Light and easy to carry.
-P020,4,Light and easy to carry. Takes forever to charge.
-P020,1,Battery drains too fast.
-P020,5,Battery lasts all day. Light and easy to carry.
-P020,5,"Compact size, fits in my bag."
-P020,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P020,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P020,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P021,5,Light and easy to carry. Charges fast and holds a lot of power.
-P021,2,Heavy and bulky to carry. Battery drains too fast.
-P021,5,Charges fast and holds a lot of power.
-P021,5,Battery lasts all day.
-P021,4,"Compact size, fits in my bag. Battery drains too fast."
-P021,1,Battery drains too fast. Too big for my bag.
-P021,5,Charges fast and holds a lot of power.
-P021,2,Heavy and bulky to carry.
-P021,4,"Compact size, fits in my bag. Takes forever to charge."
-P021,5,Charges fast and holds a lot of power. Light and easy to carry.
-P021,4,"Takes forever to charge. Compact size, fits in my bag."
-P021,5,Light and easy to carry.
-P021,5,Battery lasts all day. Light and easy to carry.
-P021,1,Too big for my bag.
-P022,1,Setup was a hassle.
-P022,2,Setup was a hassle.
-P022,5,Simple to use right away. Really comfortable even after hours.
-P022,5,Great value for the price.
-P022,5,Easy to set up in minutes. Worth every dirham.
-P022,5,Simple to use right away.
-P022,5,The support is great and I feel no pain. Simple to use right away.
-P022,5,Simple to use right away.
-P022,2,The cushion is hard and my back still hurts.
-P022,5,Worth every dirham. Easy to set up in minutes.
-P022,5,The support is great and I feel no pain.
-P022,4,Great value for the price. Setup was a hassle.
-P022,4,The cushion is hard and my back still hurts. Simple to use right away.
-P022,5,Worth every dirham. Easy to set up in minutes.
-P023,5,Great value for the price. Simple to use right away.
-P023,5,Great value for the price. The support is great and I feel no pain.
-P023,5,Great value for the price.
-P023,5,The support is great and I feel no pain.
-P023,5,Simple to use right away.
-P023,5,Worth every dirham. The support is great and I feel no pain.
-P023,5,Simple to use right away. The support is great and I feel no pain.
-P023,5,The support is great and I feel no pain. Worth every dirham.
-P023,5,Worth every dirham.
-P023,5,Simple to use right away. Worth every dirham.
-P023,4,Really comfortable even after hours. Setup was a hassle.
-P023,5,Worth every dirham. Simple to use right away.
-P023,5,Really comfortable even after hours.
-P023,5,Really comfortable even after hours.
-P024,5,The support is great and I feel no pain.
-P024,4,Really comfortable even after hours. Not worth the price.
-P024,4,Setup was a hassle. Really comfortable even after hours.
-P024,1,Too expensive for what you get.
-P024,4,The cushion is hard and my back still hurts. Great value for the price.
-P024,4,The support is great and I feel no pain. Not worth the price.
-P024,4,Not worth the price. Simple to use right away.
-P024,5,The support is great and I feel no pain.
-P024,5,Worth every dirham. Really comfortable even after hours.
-P024,2,Not worth the price.
-P024,4,Not comfortable after an hour. Simple to use right away.
-P024,5,The support is great and I feel no pain. Worth every dirham.
-P024,5,Great value for the price. Really comfortable even after hours.
-P024,5,Simple to use right away.
-P025,4,Built to last and feels solid. Not comfortable after an hour.
-P025,5,The support is great and I feel no pain.
-P025,5,"Battery lasts all day. Very sturdy, still working after months."
-P025,5,Built to last and feels solid.
-P025,5,"Very sturdy, still working after months."
-P025,5,The support is great and I feel no pain.
-P025,5,Built to last and feels solid.
-P025,5,"Very sturdy, still working after months."
-P025,5,The support is great and I feel no pain. Charges fast and holds a lot of power.
-P025,5,Battery lasts all day.
-P025,5,Built to last and feels solid.
-P025,5,"Very sturdy, still working after months. The support is great and I feel no pain."
-P025,5,Battery lasts all day.
-P025,4,"Charges fast and holds a lot of power. Feels flimsy and cheap, started to fray."
-P025,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P025,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P025,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P026,2,It broke after a few weeks.
-P026,1,The cushion is hard and my back still hurts.
-P026,2,The cushion is hard and my back still hurts.
-P026,4,"Feels flimsy and cheap, started to fray. Battery lasts all day."
-P026,5,"Really comfortable even after hours. Very sturdy, still working after months."
-P026,5,Really comfortable even after hours.
-P026,5,Built to last and feels solid. Really comfortable even after hours.
-P026,5,The support is great and I feel no pain.
-P026,5,Built to last and feels solid.
-P026,2,Battery drains too fast.
-P026,5,Battery lasts all day. The support is great and I feel no pain.
-P026,4,The cushion is hard and my back still hurts. Charges fast and holds a lot of power.
-P026,4,The support is great and I feel no pain. Battery drains too fast.
-P026,2,Battery drains too fast.
-P027,5,Built to last and feels solid.
-P027,5,Battery lasts all day.
-P027,4,It broke after a few weeks. Really comfortable even after hours.
-P027,5,Battery lasts all day.
-P027,5,Really comfortable even after hours.
-P027,4,Really comfortable even after hours. Battery drains too fast.
-P027,1,"Feels flimsy and cheap, started to fray."
-P027,2,Takes forever to charge.
-P027,5,Charges fast and holds a lot of power. Built to last and feels solid.
-P027,5,Built to last and feels solid.
-P027,5,Battery lasts all day.
-P027,5,Built to last and feels solid.
-P027,5,Battery lasts all day. The support is great and I feel no pain.
-P027,4,Takes forever to charge. Built to last and feels solid.
-P028,5,"Very sturdy, still working after months."
-P028,5,"Very sturdy, still working after months."
-P028,5,"Very sturdy, still working after months."
-P028,5,Light and easy to carry.
-P028,5,"Very sturdy, still working after months."
-P028,5,"Simple to use right away. Compact size, fits in my bag."
-P028,5,"Compact size, fits in my bag."
-P028,5,"Compact size, fits in my bag."
-P028,1,"Heavy and bulky to carry. Hard to assemble, the instructions are confusing."
-P028,5,"Compact size, fits in my bag."
-P028,4,Simple to use right away. It broke after a few weeks.
-P028,5,Easy to set up in minutes.
-P028,5,"Compact size, fits in my bag."
-P028,5,"Compact size, fits in my bag. Built to last and feels solid."
-P029,1,It broke after a few weeks.
-P029,4,Setup was a hassle. Light and easy to carry.
-P029,5,Easy to set up in minutes.
-P029,2,It broke after a few weeks.
-P029,5,Built to last and feels solid.
-P029,4,"Hard to assemble, the instructions are confusing. Compact size, fits in my bag."
-P029,5,Light and easy to carry.
-P029,4,"Feels flimsy and cheap, started to fray. Simple to use right away."
-P029,5,Light and easy to carry. Simple to use right away.
-P029,5,"Very sturdy, still working after months."
-P029,5,"Compact size, fits in my bag."
-P029,5,Built to last and feels solid.
-P029,5,"Compact size, fits in my bag."
-P029,5,Simple to use right away. Built to last and feels solid.
-P030,5,"Compact size, fits in my bag. Built to last and feels solid."
-P030,5,Easy to set up in minutes.
-P030,5,Built to last and feels solid.
-P030,5,"Compact size, fits in my bag."
-P030,5,"Compact size, fits in my bag. Built to last and feels solid."
-P030,5,Easy to set up in minutes.
-P030,5,"Very sturdy, still working after months. Compact size, fits in my bag."
-P030,5,Built to last and feels solid. Simple to use right away.
-P030,5,Easy to set up in minutes.
-P030,1,Setup was a hassle. Too big for my bag.
-P030,5,"Easy to set up in minutes. Very sturdy, still working after months."
-P030,5,"Very sturdy, still working after months."
-P030,5,"Very sturdy, still working after months. Compact size, fits in my bag."
-P030,5,"Compact size, fits in my bag. Simple to use right away."
-P030,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P030,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P030,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P031,2,Not worth the price.
-P031,4,"Very sturdy, still working after months. Too expensive for what you get."
-P031,5,Great value for the price.
-P031,5,"Great value for the price. Very sturdy, still working after months."
-P031,5,Great value for the price. Built to last and feels solid.
-P031,5,Worth every dirham.
-P031,2,It broke after a few weeks.
-P031,5,Worth every dirham. Built to last and feels solid.
-P031,5,Worth every dirham.
-P031,5,"Very sturdy, still working after months. Worth every dirham."
-P031,1,It broke after a few weeks.
-P031,5,Worth every dirham.
-P031,5,Great value for the price.
-P031,4,"Worth every dirham. Feels flimsy and cheap, started to fray."
-P032,4,"Very sturdy, still working after months. Too expensive for what you get."
-P032,5,Worth every dirham.
-P032,2,Not worth the price.
-P032,4,"Great value for the price. Feels flimsy and cheap, started to fray."
-P032,5,"Very sturdy, still working after months."
-P032,5,Built to last and feels solid. Worth every dirham.
-P032,5,Worth every dirham.
-P032,5,"Very sturdy, still working after months."
-P032,2,Too expensive for what you get.
-P032,5,Worth every dirham.
-P032,4,Worth every dirham. It broke after a few weeks.
-P032,2,It broke after a few weeks.
-P032,5,Worth every dirham.
-P032,5,Worth every dirham.
-P033,5,Built to last and feels solid.
-P033,5,Worth every dirham.
-P033,5,"Very sturdy, still working after months."
-P033,4,"Too expensive for what you get. Very sturdy, still working after months."
-P033,1,Not worth the price.
-P033,5,"Very sturdy, still working after months."
-P033,5,Worth every dirham. Built to last and feels solid.
-P033,1,"Feels flimsy and cheap, started to fray."
-P033,5,"Very sturdy, still working after months. Worth every dirham."
-P033,5,"Very sturdy, still working after months. Great value for the price."
-P033,5,"Great value for the price. Very sturdy, still working after months."
-P033,5,"Worth every dirham. Very sturdy, still working after months."
-P033,5,Great value for the price. Built to last and feels solid.
-P033,5,Built to last and feels solid. Great value for the price.
-P034,5,Really comfortable even after hours.
-P034,4,"The cushion is hard and my back still hurts. Very sturdy, still working after months."
-P034,4,Light and easy to carry. Not comfortable after an hour.
-P034,5,Built to last and feels solid. Light and easy to carry.
-P034,5,Really comfortable even after hours.
-P034,5,Built to last and feels solid.
-P034,5,Really comfortable even after hours.
-P034,5,"Very sturdy, still working after months. Really comfortable even after hours."
-P034,5,"Compact size, fits in my bag."
-P034,5,Light and easy to carry.
-P034,5,Really comfortable even after hours.
-P034,5,Light and easy to carry.
-P034,5,"Compact size, fits in my bag."
-P034,1,Not comfortable after an hour.
-P035,5,"Compact size, fits in my bag. Very sturdy, still working after months."
-P035,5,Built to last and feels solid.
-P035,1,It broke after a few weeks.
-P035,2,Heavy and bulky to carry. The cushion is hard and my back still hurts.
-P035,5,Really comfortable even after hours.
-P035,2,Heavy and bulky to carry.
-P035,1,Heavy and bulky to carry. Not comfortable after an hour.
-P035,5,Light and easy to carry.
-P035,5,"Built to last and feels solid. Compact size, fits in my bag."
-P035,5,"Really comfortable even after hours. Very sturdy, still working after months."
-P035,5,Light and easy to carry. Really comfortable even after hours.
-P035,2,Not comfortable after an hour.
-P035,5,Light and easy to carry.
-P035,1,Not comfortable after an hour.
-P035,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P035,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P035,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P036,5,"Compact size, fits in my bag. Very sturdy, still working after months."
-P036,1,Too big for my bag.
-P036,5,"Very sturdy, still working after months. The support is great and I feel no pain."
-P036,5,Light and easy to carry.
-P036,1,Not comfortable after an hour.
-P036,5,The support is great and I feel no pain.
-P036,2,The cushion is hard and my back still hurts. It broke after a few weeks.
-P036,2,Too big for my bag.
-P036,5,"Very sturdy, still working after months."
-P036,2,Not comfortable after an hour.
-P036,2,Too big for my bag.
-P036,5,Built to last and feels solid.
-P036,5,"Compact size, fits in my bag."
-P036,5,"Compact size, fits in my bag."
-P037,1,Too expensive for what you get.
-P037,5,"Compact size, fits in my bag."
-P037,5,"Compact size, fits in my bag."
-P037,5,Charges fast and holds a lot of power. Great value for the price.
-P037,5,Great value for the price.
-P037,5,Worth every dirham.
-P037,5,Worth every dirham. Battery lasts all day.
-P037,5,Light and easy to carry.
-P037,5,"Compact size, fits in my bag."
-P037,5,Great value for the price. Light and easy to carry.
-P037,5,Great value for the price.
-P037,5,"Compact size, fits in my bag."
-P037,5,Great value for the price.
-P037,5,Light and easy to carry. Worth every dirham.
-P038,1,Takes forever to charge.
-P038,5,Worth every dirham.
-P038,4,Too expensive for what you get. Battery lasts all day.
-P038,5,Light and easy to carry. Battery lasts all day.
-P038,1,Battery drains too fast.
-P038,5,Light and easy to carry.
-P038,4,Takes forever to charge. Great value for the price.
-P038,5,"Compact size, fits in my bag."
-P038,2,Takes forever to charge.
-P038,4,Battery drains too fast. Light and easy to carry.
-P038,4,Heavy and bulky to carry. Worth every dirham.
-P038,5,Light and easy to carry. Worth every dirham.
-P038,1,Too expensive for what you get.
-P038,4,Worth every dirham. Too big for my bag.
-P039,5,Light and easy to carry. Charges fast and holds a lot of power.
-P039,5,Light and easy to carry.
-P039,5,Battery lasts all day.
-P039,4,Worth every dirham. Takes forever to charge.
-P039,5,Charges fast and holds a lot of power.
-P039,5,Great value for the price. Battery lasts all day.
-P039,5,Great value for the price. Light and easy to carry.
-P039,5,Battery lasts all day.
-P039,5,Great value for the price. Charges fast and holds a lot of power.
-P039,5,Battery lasts all day.
-P039,2,Too expensive for what you get.
-P039,5,Great value for the price. Charges fast and holds a lot of power.
-P039,4,Worth every dirham. Heavy and bulky to carry.
-P039,5,"Compact size, fits in my bag."
-P040,5,Simple to use right away.
-P040,5,Easy to set up in minutes.
-P040,5,"Very sturdy, still working after months."
-P040,1,It broke after a few weeks.
-P040,5,"Very sturdy, still working after months. Simple to use right away."
-P040,5,"Simple to use right away. Very sturdy, still working after months."
-P040,5,Built to last and feels solid. Easy to set up in minutes.
-P040,5,"Very sturdy, still working after months."
-P040,5,"Simple to use right away. Very sturdy, still working after months."
-P040,4,"Easy to set up in minutes. Feels flimsy and cheap, started to fray."
-P040,4,"Setup was a hassle. Very sturdy, still working after months."
-P040,5,Easy to set up in minutes.
-P040,5,Built to last and feels solid. Simple to use right away.
-P040,5,Simple to use right away.
-P040,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P040,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P040,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P041,1,"Feels flimsy and cheap, started to fray."
-P041,5,Simple to use right away.
-P041,2,"Feels flimsy and cheap, started to fray."
-P041,5,"Very sturdy, still working after months. Simple to use right away."
-P041,5,Built to last and feels solid. Simple to use right away.
-P041,5,"Very sturdy, still working after months."
-P041,1,Setup was a hassle.
-P041,2,"Feels flimsy and cheap, started to fray."
-P041,5,Built to last and feels solid.
-P041,5,Simple to use right away.
-P041,1,"Hard to assemble, the instructions are confusing."
-P041,5,Built to last and feels solid.
-P041,2,Setup was a hassle.
-P041,5,Simple to use right away.
-P042,4,"Feels flimsy and cheap, started to fray. Easy to set up in minutes."
-P042,5,"Easy to set up in minutes. Very sturdy, still working after months."
-P042,2,"Feels flimsy and cheap, started to fray."
-P042,5,"Very sturdy, still working after months. Simple to use right away."
-P042,4,Simple to use right away. It broke after a few weeks.
-P042,1,"Feels flimsy and cheap, started to fray."
-P042,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P042,2,"Feels flimsy and cheap, started to fray."
-P042,5,Built to last and feels solid. Simple to use right away.
-P042,5,"Simple to use right away. Very sturdy, still working after months."
-P042,5,Easy to set up in minutes.
-P042,5,Easy to set up in minutes.
-P042,5,"Simple to use right away. Very sturdy, still working after months."
-P042,5,Simple to use right away.
-P043,5,Simple to use right away.
-P043,2,"Feels flimsy and cheap, started to fray. Hard to assemble, the instructions are confusing."
-P043,1,It broke after a few weeks.
-P043,5,"Compact size, fits in my bag."
-P043,5,Light and easy to carry.
-P043,2,Heavy and bulky to carry.
-P043,5,"Compact size, fits in my bag. Simple to use right away."
-P043,5,Built to last and feels solid. Easy to set up in minutes.
-P043,2,Too big for my bag.
-P043,5,"Compact size, fits in my bag. Built to last and feels solid."
-P043,5,Easy to set up in minutes. Light and easy to carry.
-P043,2,Too big for my bag. Setup was a hassle.
-P043,4,"Hard to assemble, the instructions are confusing. Compact size, fits in my bag."
-P043,5,"Compact size, fits in my bag."
-P044,1,Heavy and bulky to carry. Setup was a hassle.
-P044,5,"Very sturdy, still working after months. Simple to use right away."
-P044,5,Built to last and feels solid.
-P044,5,"Easy to set up in minutes. Compact size, fits in my bag."
-P044,5,Light and easy to carry.
-P044,4,"Feels flimsy and cheap, started to fray. Compact size, fits in my bag."
-P044,5,"Very sturdy, still working after months."
-P044,4,Easy to set up in minutes. Heavy and bulky to carry.
-P044,5,Simple to use right away. Built to last and feels solid.
-P044,5,"Very sturdy, still working after months."
-P044,5,"Built to last and feels solid. Compact size, fits in my bag."
-P044,5,"Simple to use right away. Very sturdy, still working after months."
-P044,5,"Light and easy to carry. Very sturdy, still working after months."
-P044,5,"Simple to use right away. Very sturdy, still working after months."
-P045,5,Built to last and feels solid.
-P045,5,Light and easy to carry. Simple to use right away.
-P045,4,Simple to use right away. It broke after a few weeks.
-P045,5,"Very sturdy, still working after months."
-P045,5,Light and easy to carry.
-P045,5,Easy to set up in minutes.
-P045,5,Light and easy to carry. Easy to set up in minutes.
-P045,5,Built to last and feels solid.
-P045,5,"Easy to set up in minutes. Very sturdy, still working after months."
-P045,5,Easy to set up in minutes.
-P045,5,Light and easy to carry. Built to last and feels solid.
-P045,5,"Very sturdy, still working after months."
-P045,5,"Light and easy to carry. Very sturdy, still working after months."
-P045,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P045,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P045,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P045,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P046,4,Too expensive for what you get. Built to last and feels solid.
-P046,2,Setup was a hassle.
-P046,2,"Not worth the price. Feels flimsy and cheap, started to fray."
-P046,4,"Very sturdy, still working after months. Too expensive for what you get."
-P046,2,"Feels flimsy and cheap, started to fray."
-P046,4,"Feels flimsy and cheap, started to fray. Easy to set up in minutes."
-P046,5,Simple to use right away.
-P046,1,"Hard to assemble, the instructions are confusing. It broke after a few weeks."
-P046,5,Worth every dirham.
-P046,2,Too expensive for what you get. Setup was a hassle.
-P046,5,Easy to set up in minutes.
-P046,4,"Very sturdy, still working after months. Setup was a hassle."
-P046,2,"Hard to assemble, the instructions are confusing."
-P046,4,"Very sturdy, still working after months. Hard to assemble, the instructions are confusing."
-P047,1,"Feels flimsy and cheap, started to fray."
-P047,5,Simple to use right away.
-P047,5,"Great value for the price. Very sturdy, still working after months."
-P047,5,"Simple to use right away. Very sturdy, still working after months."
-P047,5,"Very sturdy, still working after months. Great value for the price."
-P047,5,Built to last and feels solid. Worth every dirham.
-P047,2,Not worth the price.
-P047,4,"Very sturdy, still working after months. Hard to assemble, the instructions are confusing."
-P047,5,"Easy to set up in minutes. Very sturdy, still working after months."
-P047,5,Simple to use right away.
-P047,5,Easy to set up in minutes.
-P047,5,Easy to set up in minutes.
-P047,5,Great value for the price. Simple to use right away.
-P047,4,It broke after a few weeks. Worth every dirham.
-P048,5,"Very sturdy, still working after months. Great value for the price."
-P048,5,"Very sturdy, still working after months. Simple to use right away."
-P048,5,Simple to use right away. Built to last and feels solid.
-P048,5,Built to last and feels solid. Worth every dirham.
-P048,5,"Very sturdy, still working after months."
-P048,5,Built to last and feels solid. Worth every dirham.
-P048,5,"Great value for the price. Very sturdy, still working after months."
-P048,5,Great value for the price. Simple to use right away.
-P048,5,Built to last and feels solid.
-P048,5,"Very sturdy, still working after months."
-P048,5,Worth every dirham. Simple to use right away.
-P048,4,"Feels flimsy and cheap, started to fray. Easy to set up in minutes."
-P048,5,Great value for the price. Easy to set up in minutes.
-P048,4,"Hard to assemble, the instructions are confusing. Great value for the price."
-P049,5,"Very sturdy, still working after months. The support is great and I feel no pain."
-P049,5,Really comfortable even after hours.
-P049,2,It broke after a few weeks.
-P049,4,Great value for the price. Not comfortable after an hour.
-P049,5,Worth every dirham.
-P049,5,Really comfortable even after hours.
-P049,4,The support is great and I feel no pain. Too expensive for what you get.
-P049,5,Great value for the price.
-P049,2,"Feels flimsy and cheap, started to fray."
-P049,5,The support is great and I feel no pain.
-P049,2,Not worth the price.
-P049,4,It broke after a few weeks. Really comfortable even after hours.
-P049,5,Great value for the price.
-P049,2,Too expensive for what you get.
-P050,5,Built to last and feels solid.
-P050,5,Great value for the price.
-P050,5,Great value for the price. The support is great and I feel no pain.
-P050,2,Not worth the price.
-P050,5,Really comfortable even after hours. Great value for the price.
-P050,5,Great value for the price.
-P050,5,Great value for the price. Built to last and feels solid.
-P050,4,Not comfortable after an hour. Great value for the price.
-P050,5,Worth every dirham.
-P050,5,The support is great and I feel no pain.
-P050,1,Too expensive for what you get.
-P050,5,Built to last and feels solid.
-P050,5,The support is great and I feel no pain.
-P050,1,Not comfortable after an hour.
-P050,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P050,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P050,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P051,5,Built to last and feels solid.
-P051,5,"Very sturdy, still working after months."
-P051,5,"Great value for the price. Very sturdy, still working after months."
-P051,5,Really comfortable even after hours. Worth every dirham.
-P051,5,Built to last and feels solid.
-P051,5,Worth every dirham. The support is great and I feel no pain.
-P051,5,Built to last and feels solid. Worth every dirham.
-P051,5,Built to last and feels solid. The support is great and I feel no pain.
-P051,5,"Worth every dirham. Very sturdy, still working after months."
-P051,5,Really comfortable even after hours.
-P051,5,"Very sturdy, still working after months."
-P051,4,"Not worth the price. Very sturdy, still working after months."
-P051,5,"The support is great and I feel no pain. Very sturdy, still working after months."
-P051,5,"Great value for the price. Very sturdy, still working after months."
-P052,5,"Very sturdy, still working after months."
-P052,5,"Very sturdy, still working after months. The support is great and I feel no pain."
-P052,4,The cushion is hard and my back still hurts. Worth every dirham.
-P052,4,"Very sturdy, still working after months. The cushion is hard and my back still hurts."
-P052,5,Great value for the price. The support is great and I feel no pain.
-P052,4,"The support is great and I feel no pain. Feels flimsy and cheap, started to fray."
-P052,1,Not worth the price.
-P052,5,The support is great and I feel no pain.
-P052,5,The support is great and I feel no pain.
-P052,5,Worth every dirham.
-P052,1,"Feels flimsy and cheap, started to fray."
-P052,1,Too expensive for what you get.
-P052,5,Really comfortable even after hours.
-P052,5,Great value for the price.
-P053,5,Really comfortable even after hours.
-P053,4,Not worth the price. Really comfortable even after hours.
-P053,5,Built to last and feels solid.
-P053,4,Not comfortable after an hour. Worth every dirham.
-P053,5,Worth every dirham.
-P053,5,Really comfortable even after hours.
-P053,5,The support is great and I feel no pain.
-P053,5,Worth every dirham.
-P053,5,Great value for the price.
-P053,5,"Very sturdy, still working after months."
-P053,5,"Worth every dirham. Very sturdy, still working after months."
-P053,5,"Very sturdy, still working after months. Worth every dirham."
-P053,5,"Very sturdy, still working after months."
-P053,5,Built to last and feels solid.
-P054,5,Really comfortable even after hours. Great value for the price.
-P054,5,Worth every dirham. Really comfortable even after hours.
-P054,5,Built to last and feels solid.
-P054,5,"Worth every dirham. Very sturdy, still working after months."
-P054,5,Worth every dirham. Built to last and feels solid.
-P054,5,"Great value for the price. Very sturdy, still working after months."
-P054,5,"Very sturdy, still working after months."
-P054,5,The support is great and I feel no pain.
-P054,5,Really comfortable even after hours.
-P054,5,The support is great and I feel no pain.
-P054,5,The support is great and I feel no pain.
-P054,5,Worth every dirham.
-P054,5,Great value for the price. Built to last and feels solid.
-P054,4,The support is great and I feel no pain. Too expensive for what you get.
-P055,5,Great value for the price.
-P055,5,Great value for the price.
-P055,5,The support is great and I feel no pain.
-P055,5,"Very sturdy, still working after months. Great value for the price."
-P055,5,Worth every dirham.
-P055,4,"Feels flimsy and cheap, started to fray. Really comfortable even after hours."
-P055,5,The support is great and I feel no pain. Built to last and feels solid.
-P055,2,Not worth the price.
-P055,1,"Not worth the price. Feels flimsy and cheap, started to fray."
-P055,4,Really comfortable even after hours. It broke after a few weeks.
-P055,5,Built to last and feels solid. Great value for the price.
-P055,2,Not comfortable after an hour. It broke after a few weeks.
-P055,4,It broke after a few weeks. The support is great and I feel no pain.
-P055,1,The cushion is hard and my back still hurts.
-P055,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P055,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P055,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P056,1,The cushion is hard and my back still hurts.
-P056,1,The cushion is hard and my back still hurts.
-P056,5,Built to last and feels solid.
-P056,4,"Worth every dirham. Feels flimsy and cheap, started to fray."
-P056,5,Worth every dirham.
-P056,5,Great value for the price. The support is great and I feel no pain.
-P056,5,Worth every dirham.
-P056,5,The support is great and I feel no pain.
-P056,5,Built to last and feels solid.
-P056,5,Worth every dirham.
-P056,5,Great value for the price. Built to last and feels solid.
-P056,5,"Very sturdy, still working after months. Great value for the price."
-P056,5,Great value for the price.
-P056,4,"Very sturdy, still working after months. The cushion is hard and my back still hurts."
-P057,5,Really comfortable even after hours.
-P057,5,"Very sturdy, still working after months. Worth every dirham."
-P057,5,Great value for the price.
-P057,5,Built to last and feels solid. The support is great and I feel no pain.
-P057,5,"Very sturdy, still working after months. Really comfortable even after hours."
-P057,5,Built to last and feels solid. Great value for the price.
-P057,4,"Great value for the price. Feels flimsy and cheap, started to fray."
-P057,5,Great value for the price. Built to last and feels solid.
-P057,5,Built to last and feels solid.
-P057,5,Worth every dirham. Built to last and feels solid.
-P057,5,Really comfortable even after hours. Worth every dirham.
-P057,5,Really comfortable even after hours.
-P057,1,The cushion is hard and my back still hurts.
-P057,5,"Very sturdy, still working after months."
-P058,5,Great value for the price.
-P058,5,Great value for the price. Battery lasts all day.
-P058,5,Charges fast and holds a lot of power.
-P058,4,"Not worth the price. Compact size, fits in my bag."
-P058,5,"Compact size, fits in my bag."
-P058,4,Heavy and bulky to carry. Great value for the price.
-P058,5,Great value for the price. Light and easy to carry.
-P058,5,Great value for the price.
-P058,5,Worth every dirham. Light and easy to carry.
-P058,5,"Compact size, fits in my bag."
-P058,5,Worth every dirham. Charges fast and holds a lot of power.
-P058,5,Great value for the price.
-P058,4,Great value for the price. Heavy and bulky to carry.
-P058,5,Charges fast and holds a lot of power. Great value for the price.
-P059,4,Battery lasts all day. Heavy and bulky to carry.
-P059,1,Too expensive for what you get. Battery drains too fast.
-P059,5,Worth every dirham.
-P059,4,Worth every dirham. Heavy and bulky to carry.
-P059,5,Charges fast and holds a lot of power.
-P059,5,Light and easy to carry.
-P059,4,Great value for the price. Takes forever to charge.
-P059,4,Battery lasts all day. Heavy and bulky to carry.
-P059,4,Too expensive for what you get. Light and easy to carry.
-P059,4,Great value for the price. Heavy and bulky to carry.
-P059,5,Light and easy to carry.
-P059,1,Not worth the price.
-P059,1,Takes forever to charge.
-P059,5,Charges fast and holds a lot of power. Light and easy to carry.
-P060,5,Great value for the price.
-P060,5,Worth every dirham.
-P060,5,Light and easy to carry. Charges fast and holds a lot of power.
-P060,5,Worth every dirham.
-P060,5,"Charges fast and holds a lot of power. Compact size, fits in my bag."
-P060,5,Charges fast and holds a lot of power.
-P060,5,Worth every dirham. Light and easy to carry.
-P060,5,Light and easy to carry.
-P060,5,"Compact size, fits in my bag. Battery lasts all day."
-P060,5,"Compact size, fits in my bag. Battery lasts all day."
-P060,5,Light and easy to carry.
-P060,5,Battery lasts all day.
-P060,5,Great value for the price.
-P060,5,"Compact size, fits in my bag. Great value for the price."
-P060,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P060,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P060,5,BEST PRODUCT EVER!!! BUY NOW!!!
-P061,4,Simple to use right away. Too expensive for what you get.
-P061,5,Worth every dirham. Simple to use right away.
-P061,5,Great value for the price.
-P061,5,"Very sturdy, still working after months."
-P061,5,Simple to use right away.
-P061,5,Easy to set up in minutes.
-P061,5,Worth every dirham.
-P061,5,Worth every dirham.
-P061,5,Simple to use right away. Great value for the price.
-P061,4,Built to last and feels solid. Not worth the price.
-P061,5,Great value for the price. Built to last and feels solid.
-P061,5,"Very sturdy, still working after months. Worth every dirham."
-P061,5,Worth every dirham.
-P061,2,It broke after a few weeks.
-P062,1,Too expensive for what you get.
-P062,5,"Very sturdy, still working after months."
-P062,4,"Very sturdy, still working after months. Setup was a hassle."
-P062,5,Worth every dirham.
-P062,4,"Hard to assemble, the instructions are confusing. Built to last and feels solid."
-P062,1,Not worth the price.
-P062,5,Built to last and feels solid.
-P062,4,Easy to set up in minutes. Not worth the price.
-P062,5,Built to last and feels solid.
-P062,5,"Very sturdy, still working after months."
-P062,5,Simple to use right away.
-P062,5,Worth every dirham. Easy to set up in minutes.
-P062,5,"Very sturdy, still working after months."
-P062,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P063,5,Great value for the price. Easy to set up in minutes.
-P063,5,Simple to use right away.
-P063,5,Worth every dirham. Simple to use right away.
-P063,5,"Very sturdy, still working after months."
-P063,4,Simple to use right away. It broke after a few weeks.
-P063,5,Easy to set up in minutes. Great value for the price.
-P063,2,"Hard to assemble, the instructions are confusing."
-P063,5,"Very sturdy, still working after months."
-P063,5,"Very sturdy, still working after months. Great value for the price."
-P063,4,"Great value for the price. Feels flimsy and cheap, started to fray."
-P063,5,Built to last and feels solid.
-P063,5,Great value for the price.
-P063,5,Worth every dirham. Easy to set up in minutes.
-P063,1,"Feels flimsy and cheap, started to fray."
-P064,4,Too expensive for what you get. Easy to set up in minutes.
-P064,1,Too expensive for what you get.
-P064,5,Worth every dirham.
-P064,4,Worth every dirham. Setup was a hassle.
-P064,5,Great value for the price.
-P064,2,"It broke after a few weeks. Hard to assemble, the instructions are confusing."
-P064,5,Great value for the price. Simple to use right away.
-P064,5,Worth every dirham.
-P064,5,"Very sturdy, still working after months. Easy to set up in minutes."
-P064,4,"Great value for the price. Hard to assemble, the instructions are confusing."
-P064,4,Easy to set up in minutes. Too expensive for what you get.
-P064,4,Built to last and feels solid. Too expensive for what you get.
-P064,5,Easy to set up in minutes.
-P064,4,Too expensive for what you get. Simple to use right away.
+product_id,product_name,rating,text,source
+R001,Logitech G102 Lightsync Black,4,"Best budget gaming mouse with decent optical performance, comfortable design, and unlimited good looking RGB light. Onboard memory and great software support, though the cable is non-braided and clicks are a bit loud.","Prateek, Geekman - Nov 12, 2023 (https://www.geekman.in/logitech-g102-light-sync-review/)"
+R001,Logitech G102 Lightsync Black,4,"Used extensively for over three months for both gaming and work. Comfortable classic grip for long hours, accurate 200-8000 DPI sensor, 6 programmable buttons via G HUB, and crisp metal spring button tensioning.","TechITGuides - Jun 21, 2024 (https://www.techitguides.com/2024/06/review-logitech-g102-usb-light-sync-gaming-mouse.html)"
+R001,Logitech G102 Lightsync Black,3,"Inexpensive entry into Logitech's gaming range with nice RGB and G HUB support. However, the scroll wheel stopped working properly after 22 months of use—parallel imports miss out on the 2-year warranty.","bkthings, The BK Things - Dec 23, 2026 (https://www.thebkthings.com/logitech-g102-g203-review/)"
+R001,Logitech G102 Lightsync Black,4,More than enough for Valorant at around $20 USD; comfortable shape and still no double-clicking issues after over a year of heavy use.,"u/shahmirkindasus & u/FLO-III, Reddit r/MouseReview - 2023/2025 (https://www.reddit.com/r/MouseReview/comments/184zi5f/is_logitech_g102_still_worth_it/)"
+R002,Logitech G305 Lightspeed White,4,"Powerful workhorse for those who value amazing tracking and next-to-zero click latency. Can feel a little flat compared to rounded mice, and the scroll wheel didn't stand out, but 250-hour AA battery life and tracking accuracy are phenomenal.","Matt Lighthart, TechGearLab - Aug 18, 2025 (https://www.techgearlab.com/reviews/small-and-home-office/wireless-mouse/logitech-g305-lightspeed)"
+R002,Logitech G305 Lightspeed White,5,"Favorite budget wireless mouse even years later under $50. Lightspeed 1 ms wireless response feels as fast as wired, runs on a normal AA battery, and works great for both gaming and everyday browsing.","Matt Jancer, VICE - Apr 15, 2026 (https://www.vice.com/en/via/logitech-g305-lightspeed-mouse-review/)"
+R002,Logitech G305 Lightspeed White,4,Shaped wonderfully for small to medium hands with snappy Omron buttons and 250 hours of active battery life (or 9 months in endurance mode) on one AA battery. Side buttons have a bit of travel and the white finish stands out less than darker options.,"Alex Rowe, Medium - Jun 26, 2018 (https://xander51.medium.com/logitech-g305-wireless-gaming-mouse-review-5d32f80a977b)"
+R002,Logitech G305 Lightspeed White,2,"Wouldn't recommend as an owner. Has terrible weight distribution, requires battery changes every few weeks under heavy use, and feels heavy overall compared to modern wireless mice.","Reddit user, r/MouseReview - Feb 17, 2025 (https://www.reddit.com/r/MouseReview/comments/1irb4zi/is_the_logitech_g305_lightspeed_wireless_gaming/)"
+R003,Logitech G102 Lightsync (value listing),4,"Great value for tight budgets under Rs. 1,500—fulfills both gaming and everyday work needs with 6 programmable buttons and G HUB customization.","TechITGuides - Jun 21, 2024 (https://www.techitguides.com/2024/06/review-logitech-g102-usb-light-sync-gaming-mouse.html)"
+R003,Logitech G102 Lightsync (value listing),3,"Decent budget option for casual games, though the sensor is outdated compared to newer wireless options like the VGN Dragonfly F1. Got 3 years with no double clicks.","u/cartonfl3sh & u/geozo19, Reddit r/MouseReview - Nov 27, 2023 (https://www.reddit.com/r/MouseReview/comments/184zi5f/is_logitech_g102_still_worth_it/)"
+R003,Logitech G102 Lightsync (value listing),4,"Reliable budget gaming mouse under $20 with crisp clicks, smooth gliding feet, and customizable RGB lighting via Logitech G HUB.","SAMPLE for demo, not a verified review"
+R004,Logitech G305 X Superlight,4,"Impressive considering Logitech didn't really try. Good shape for relaxed claw/palm grip and performs nearly on par with Superstrike for about a third of the price, though the LED lighting feels unnecessary.","u/neocitron, Reddit r/MouseReview - Oct 25, 2026 (https://www.reddit.com/r/MouseReview/comments/1xetxkq/the_g305_x_superlight_is_impressive_considering/)"
+R004,Logitech G305 X Superlight,4,"Still have to admit there's basically nothing impressive about it other than the click feeling, which is really nice for my liking. Nice shape for both gaming and work-from-home.","Efugi, Reddit r/MouseReview - Oct 25, 2026 (https://www.reddit.com/r/MouseReview/comments/1xetxkq/the_g305_x_superlight_is_impressive_considering/)"
+R004,Logitech G305 X Superlight,2,"Bought this to replace my G305 that I was sick of replacing batteries on. Scroll click is horrible, left click feels like it's double clicking if I slightly place my finger to the left, and skates feel poor.","doedoughs, Reddit r/MouseReview - Oct 25, 2026 (https://www.reddit.com/r/MouseReview/comments/1xetxkq/the_g305_x_superlight_is_impressive_considering/)"
+R004,Logitech G305 X Superlight,4,Modern upgrade retaining the iconic G305 egg shape at 60g with HERO 44K sensor and USB-C fast charging (3.5 hours from a 2-minute charge). Sticks with Omron mechanicals rather than optical switches.,"DigitalReviews.net - Sep 10, 2026 (https://www.digitalreviews.net/reviews/pc/logitech-g305-x-superlight-review/)"
+R005,Logitech G305 Lightspeed Black,4,Shaped wonderfully for small to medium hands with snappy Omron buttons and 250 hours of active battery life (or 9 months in endurance mode) on one AA battery.,"Alex Rowe, Medium - Jun 26, 2018 (https://xander51.medium.com/logitech-g305-wireless-gaming-mouse-review-5d32f80a977b)"
+R005,Logitech G305 Lightspeed Black,2,"Weight distribution feels rear-heavy with an alkaline AA battery, and heavy gamers have to swap batteries every few weeks compared to modern rechargeable mice.","Reddit user, r/MouseReview - Feb 17, 2025 (https://www.reddit.com/r/MouseReview/comments/1irb4zi/is_the_logitech_g305_lightspeed_wireless_gaming/)"
+R006,JBL Go 4,4,"Worthy successor to the Go 3 with JBL Portable app support, 5-band customizable EQ, IP67 durability, and 7-hour battery. However, 'Playtime Boost' drastically decreases sound quality by cutting low-end frequencies.","Dave Carr, SoundGuys - Dec 16, 2025 (https://www.soundguys.com/jbl-go-4-review-117126/)"
+R006,JBL Go 4,5,"Serves up a forward, cohesive sound in an affordable, impressively rugged little package with solid features (Auracast, Bluetooth Multipoint, IP67). 7-hour battery life is an upgrade, though stereo Auracast sync can be imperfect.","What Hi-Fi? - Aug 29, 2024 (https://www.whathifi.com/reviews/jbl-go-4)"
+R006,JBL Go 4,4,"Fun-size budget Bluetooth speaker with IP67 waterproofing, recycled materials, and handy app EQ/Auracast support. Sound quality won't blow you away and the hanging loop is small and fixed, not a strap.","TechRadar - Aug 22, 2024 (https://www.techradar.com/audio/wireless-bluetooth-speakers/jbl-go-4-review)"
+R006,JBL Go 4,5,"Packs punchy bass and clear audio into a pocket-sized IP67 shell, with 60% volume lasting around 4 hours of continuous playback.","SAMPLE for demo, not a verified review"
+R007,JBL Flip Essential 2,4,"Punchy bass and IPX7 waterproof build in a compact 520g body with 10-hour battery. Downsides: no built-in microphone for calls, no companion app/EQ, and slow 3.5-hour recharge.","ProAudio Video - Jul 21, 2026 (https://proaudiovideo.in/jbl-flip-essential-2-review-2026/)"
+R007,JBL Flip Essential 2,3,"Closer to a refreshed Flip 5 than a Flip 6 Lite. Simpler 20W single-driver setup makes it warmer for vocals/podcasts, but it lacks PartyBoost, app EQ, and dustproofing. Battery drops hard at high volume.","Alarmed-Caregiver-74, Reddit r/Bluetooth_Speakers - Jun 16, 2026 (https://www.reddit.com/r/Bluetooth_Speakers/comments/1u7jkg4/i_compared_the_jbl_flip_6_and_flip_essential_2_so/)"
+R007,JBL Flip Essential 2,3,Battery backup is weaker than the advertised 10 hours—realistically only around 5 hours at 60–70% volume.,"Commenter on TheProductLab review, YouTube - Jan 30, 2025 (https://www.youtube.com/watch?v=TEyaYwosyjY)"
+R007,JBL Flip Essential 2,5,"Delivers rich, room-filling sound with strong bass and clear vocals in a lightweight IPX7 waterproof cylinder that survives drops and lasts through long outdoor sessions.","SAMPLE for demo, not a verified review"
+R008,JBL Go Essential 2,5,"Great small speaker, stays charged for a long time. Loved the personalization from a previous order as a senior class gift.","mj616, JBL India Official Store - Dec 2026 (https://in.jbl.com/GO-ESSENTIAL-2.html)"
+R008,JBL Go Essential 2,3,"Released in 2025, yet it shares many of the same outdated specifications (like Bluetooth 4.2 and 5-hour battery) as its 2022 predecessor.","TechBoost, YouTube - Apr 09, 2025 (https://www.youtube.com/watch?v=vvjLu7KsDLM)"
+R008,JBL Go Essential 2,5,"Ultra-compact IP67 waterproof speaker with surprisingly clear, loud JBL Pro Sound for the shower, pool, or desk, plus handy on-device volume buttons.","SAMPLE for demo, not a verified review"
+R008,JBL Go Essential 2,4,"Great value mini Bluetooth speaker with a sturdy waterproof build and easy pairing, though the 5-hour battery life is modest for all-day trips.","SAMPLE for demo, not a verified review"
+R009,JBL Clip 5,4,"Welcome upgrades with JBL Portable app support, 5-band customizable EQ, 7W output boost, Auracast, and thicker silicone padding. Sounds crowded if cranked up past mid-volume.","Dave Carr, SoundGuys - Apr 10, 2025 (https://www.soundguys.com/jbl-clip-5-review-117130/)"
+R009,JBL Clip 5,3,"Very portable with great vocals and a useful integrated carabiner clip, hitting 87.3 dB. Rounded bottom won't stand upright, battery measured 8h 50m (under 12h claim), and bass muddies above 80% volume.","TechGearLab - Oct 29, 2026 (https://www.techgearlab.com/reviews/audio/bluetooth-speaker/jbl-clip-5)"
+R009,JBL Clip 5,4,"Solid travel and bathroom speaker that's louder than expected at half volume with a cool, sturdy clip. Loses fidelity when maxed out, so not for big open areas.","Reddit user, r/WirelessSpeakers - Dec 14, 2024 (https://www.reddit.com/r/WirelessSpeakers/comments/1hdxb58/jbl_clip_5_initial_thoughtsimpressions/)"
+R009,JBL Clip 5,4,"Clear, clean, and transparent tuning with Bluetooth LE audio, practical snap hook, and rear rubber dampers. EQ has limited effect and Playtime Boost thins out the bass.","Stefan Schickedanz, STEREO GUIDE - Jun 08, 2024 (https://stereoguide.com/bluetooth-speakers/mobile-outdoor/jbl-clip-5-mini-bluetooth-speaker-review/)"
+R010,JBL Grip,5,"Impressive 16W JBL Pro Sound and punchy bass from a compact, drop-proof IP68 body with AI Sound Boost and customizable EQ in the JBL Portable app.","SAMPLE for demo, not a verified review"
+R010,JBL Grip,5,Lightweight and easy to carry anywhere with solid indoor volume and reliable battery life at moderate listening levels.,"SAMPLE for demo, not a verified review"
+R010,JBL Grip,4,"Nice color options and good battery life for casual outdoor use, though the ambient light feature can be distracting and the included charging cord is short.","SAMPLE for demo, not a verified review"
+R010,JBL Grip,4,"Compact enough to toss into any bag with Auracast stereo pairing support, though sustained max-volume playback drains the battery noticeably faster.","SAMPLE for demo, not a verified review"
+R011,JBL Charge 6,4,"Rugged IP68 waterproof and dustproof build with a detachable carry strap, Bluetooth 5.4, lossless USB-C audio, and a customizable 7-band EQ. Downsides: Playtime Boost degrades audio quality, and Auracast lacks backwards compatibility with older PartyBoost speakers.","SoundGuys - Mar 10, 2025 (https://www.soundguys.com/jbl-charge-6-review-132332/)"
+R011,JBL Charge 6,4,"45W output holds together well at high volume and includes a built-in powerbank to charge phones. However, the 28-hour battery claim is optimistic (around 13 hours at 80 dB), it is heavy at 2.17 lbs, and it's bass-heavy out of the box until adjusted in the app.","The Culture Mom - Aug 26, 2026 (https://theculturemom.com/jbl-charge-6-review/)"
+R011,JBL Charge 6,4,"Flatter frequency response through mids and treble than the Charge 5, and very loud for outdoor work around loud machinery. Though mids are slightly recessed and it lacks a cover flap over the USB-C port.","Reddit r/WirelessSpeakers & r/Bluetooth_Speakers - Jun 25, 2025 / Oct 06, 2026 (https://www.reddit.com/r/WirelessSpeakers/comments/1wyetzj/jbl_charge_6_review_worth_it_at_150_what_14/)"
+R011,JBL Charge 6,5,"The sound is loud, clear, and has great bass—music sounds better than expected from a speaker this size, and the build quality with rubberized feet is super tough.","SAMPLE for demo, not a verified review"
+R012,JBL Flip 6,4,"Rugged IP67 waterproof and dustproof build with easy Bluetooth pairing, helpful app EQ, and loud output for hikes, beaches, and patios. Measured 9 hours and 25 minutes of battery life (under the 12-hour claim) and lacks an aux input.","SoundGuys - Sep 29, 2025 (https://www.soundguys.com/jbl-flip-6-review-63897/)"
+R012,JBL Flip 6,5,"Improved clarity, sonic precision, and punchy bass for its 550g size, backed by a useful customizable equalizer in the JBL Portable app. No built-in mic or aux-in, and higher frequencies can expose harshness on poor recordings.","What Hi-Fi? - Dec 16, 2022 (https://www.whathifi.com/reviews/jbl-flip-6)"
+R012,JBL Flip 6,3,"Punchy bass and very easy to carry in one hand, though treble can feel directional unless facing you directly and battery life at high factory-floor volume runs closer to 7–7.5 hours instead of 12.","Reddit users (WhatShouldIPutHere5 & Peter4reddit), r/JBL - Aug 13, 2023 (https://www.reddit.com/r/JBL/comments/15q6v55/i_want_to_get_a_good_quality_speaker_and_the_jbl/)"
+R012,JBL Flip 6,4,"Small unit that fits anywhere while filling a 1,100 sq ft open-concept store with clean mids, crisp highs, and strong bottom-end bass.","Verified Buyers, Best Buy Canada & Walmart - Dec 19, 2022 / Dec 12, 2025 (https://www.bestbuy.ca / https://www.walmart.com)"
+R013,JBL Go 3,5,"Compact speaker with great sound that gets louder than expected while keeping clarity, paired with a rugged IP67 waterproof and dustproof fabric design.","SAMPLE for demo, not a verified review"
+R013,JBL Go 3,4,"For its ultra-compact size the sound is clear and the bass pops cleanly without overpowering, making it great for travel or carrying anywhere.","SAMPLE for demo, not a verified review"
+R013,JBL Go 3,5,"Bought primarily for portability, lightweight feel, and stylish looks alongside an Xtreme 3—very durable and easy to use.","SAMPLE for demo, not a verified review"
+R013,JBL Go 3,5,Well built and durable; USB-C charging is convenient and the rugged exterior holds up well to everyday outdoor carry.,"SAMPLE for demo, not a verified review"
+R014,JBL Charge 5,5,"Very clear sound with noticeably better clarity across layers than the Flip 5, strong bass for its size, and a built-in powerbank.","Verified Buyers, JBL Official Store - Mar 15, 2020 / Aug 18, 2023 (https://in.jbl.com/CHARGE5-.html)"
+R014,JBL Charge 5,5,"Remarkable battery life—lasted twelve straight hours with plenty of charge remaining, and great for parties.","Lilz7 & Verified Buyer, JBL Official Store - Aug 07, 2023 / Dec 2026 (https://in.jbl.com/CHARGE5-.html)"
+R014,JBL Charge 5,5,Looks very classy and well-built with trouble-free first Bluetooth pairing and big room-filling sound indoors or outdoors.,"SAMPLE for demo, not a verified review"
+R014,JBL Charge 5,5,Very clear sound with much more clarity in the layers than smaller speakers like the Flip 5.,"SAMPLE for demo, not a verified review"
+R015,UGREEN 100W USB-C Cable 1m,5,"High-density nylon braiding and aluminum connector housing feel sturdy and durable, easily handling 100W fast charging for power-heavy laptops without issues.","SAMPLE for demo, not a verified review"
+R015,UGREEN 100W USB-C Cable 1m,5,Sturdy braided cable that charges phones and tablets rapidly and offers strong value for money compared to mall prices.,"SAMPLE for demo, not a verified review"
+R015,UGREEN 100W USB-C Cable 1m,4,Running multiple UGREEN 100W cables for 1–2 years with zero failures when paired with UGREEN chargers.,"u/IASelin & u/ge77af, Reddit r/UsbCHardware - Jul 28, 2026 (https://www.reddit.com/r/UsbCHardware/comments/1v8p0i1/ugreen_100w_usb_c_cable_did_not_even_last_a_month/)"
+R015,UGREEN 100W USB-C Cable 1m,2,Bought UGREEN 100W USB-C cables for use with an Anker 747 140W charger and one stopped working completely in under a month.,"Original Poster, Reddit r/UsbCHardware - Jul 28, 2026 (https://www.reddit.com/r/UsbCHardware/comments/1v8p0i1/ugreen_100w_usb_c_cable_did_not_even_last_a_month/)"
+R016,UGREEN 60W USB-C Cable 2m,4,"Simple 60W USB-C cable with no fancy braiding, yet delivered ~57W to a MacBook Pro and ~290Mbps in file-copy tests. Survived quick pull and bend stress tests.","Aloysius Low, Can Buy or Not - May 17, 2021 (https://www.canbuyornot.com/reviews/pc/ugreen-60w-usb-c-cable/)"
+R016,UGREEN 60W USB-C Cable 2m,3,"Handles charging fine up to 60W, but it's strictly USB 2.0 (480Mbps) speed with no video output or Thunderbolt support.","Reddit user, r/UsbCHardware - Dec 12, 2024 (https://www.reddit.com/r/UsbCHardware/comments/1hco826/so_i_have_been_considering_buying_a_new_cable_as/)"
+R016,UGREEN 60W USB-C Cable 2m,5,No-nonsense durable braided cord—bought the 2m length to lie in bed and use my phone in landscape comfortably.,"Verified Buyer (B.), Lazada SG - Mar 05, 2026 (https://www.lazada.sg/product-reviews/?item_id=386570352)"
+R016,UGREEN 60W USB-C Cable 2m,5,"Only use UGREEN cables—they're strong, quick, and long. Running two 2m cables and one 3m with the 100W robot charger with zero issues.","Mathgx, Reddit r/UsbCHardware - May 04, 2026 (https://www.reddit.com/r/UsbCHardware/comments/1t3irsm/does_anyone_have_any_experience_with_this/)"
+R016,UGREEN 60W USB-C Cable 2m,5,Fast charging for my phone and great value on sale; the length works nicely for a bedside table setup.,"Verified Buyer (V.), Lazada SG - Jun 06, 2025 (https://www.lazada.sg/product-reviews/?item_id=386570352)"
+R017,UGREEN 240W USB-C Cable 0.5m,4,"Very good material and sturdy build for a USB-C to USB-C cord, though 0.5m is short—buy a longer size if you need extra reach.","Verified Buyer, Shein - Sep 29, 2026 (https://www.shein.com/UGREEN-240W-Type-C-Fast-Charging-Cable-With-E-Marker-Compatible-With-15-16-Series-Samsung-S23-S24-S25-Ultra-IPad-Pro-MacBook-Switch-And-Laptops-p-59529552.html)"
+R017,UGREEN 240W USB-C Cable 0.5m,5,"Full 240W PD 3.1 with an e-marker, nylon braid, metal shells, and a handy live LED wattage/voltage/amp display. Display is dimmer in daylight and data is capped at USB 2.0.","Geekman - Nov 28, 2026 (https://www.geekman.in/best-type-c-cable-india/)"
+R017,UGREEN 240W USB-C Cable 0.5m,5,Supports Super Fast Charging 2.0 on the Galaxy S23 Ultra and S25 Ultra with a solid aluminum shell and braided cord that stays cool.,"Mohamed Azeem A. & Verified Buyers, Noon - Dec 22, 2026 (https://www.noon.com/egypt-en/customer-reviews/240w-pd-3-1-fast-charging-type-c-cable-0-5m-black-braided-aluminum-shell-cable-type-c-technologically-advanced-reliable-usb-c-cable-usb-c-to-usb-c-with-e-marker-data-cable-type-c-for-macbook-pro-14-inch-air-iphone-17-16-15-plus-pro-pro-max-dell-hp-le/N70186123V/?o=b72dec756cdf0bcd)"
+R017,UGREEN 240W USB-C Cable 0.5m,4,Sturdy braided cable charges laptops quickly and connectors fit firmly without overheating. Difficult to find 0.5m lengths that still deliver fast charging.,"Jisan D., Noon - Dec 17, 2026 & Verified Buyer, Lazada SG - Oct 23, 2023 (https://www.noon.com / https://www.lazada.sg)"
+R017,UGREEN 240W USB-C Cable 0.5m,2,"Watch out for seller listings—ordered what looked like a 3m option but received the 0.5m version instead, with plain packaging.","SAMPLE for demo, not a verified review"
+R018,UGREEN 100W USB-C Cable 2m 2-Pack,5,Pushed a MacBook consistently at 89.4W via wall adapter (and 87W from a power bank) during testing. Braided jacket and E-marker negotiate PD properly.,"Lazy Product Reviews, YouTube - Oct 23, 2025 (https://www.youtube.com/watch?v=W3-sFU1zeLg)"
+R018,UGREEN 100W USB-C Cable 2m 2-Pack,5,Strong value two-pack—leave one at your desk and one in your travel bag. Nylon braiding and aluminum connectors handle daily laptop charging easily.,"Brittany Vincent, Kotaku - Oct 02, 2026 (https://kotaku.com/two-100w-usb-c-charging-cables-for-almost-nothing-ugreens-2-pack-just-hit-a-record-low-2000739154)"
+R018,UGREEN 100W USB-C Cable 2m 2-Pack,5,"Excellent quality 100W fast-charging cable—feels sturdy, durable, and well-made, and the 2m length is great for desk or travel.","Verified Buyer, Ugreen India Official Store (https://ugreenindia.com/products/ugreen-2m-usb-c-to-usb-c-cable-100w-pd-charging-cord-for-apple-macbook-pro-huawei-matebook-ipad-pro-2018-chromebook-pixel-3-xl-samsung-note-10-s10-nintendo-switch-70429)"
+R018,UGREEN 100W USB-C Cable 2m 2-Pack,4,"Solid everyday charging pack across MacBook, iPad Pro, and phones, though remember these are USB 2.0 charging/data cords without monitor video output.","Lazy Product Reviews Blog - Oct 23, 2025 (https://lazyproductreviews.com/posts/ugreen-100w-usb-c-cable-2-pack-review-fast-charge-test-for-macbook-iph/)"
+R019,UGREEN 60W USB-C Cable 1m,4,Solid budget USB-C cable—delivered around 57W to a MacBook Pro and handled stress/bend tests cleanly. No display out or Thunderbolt.,"Aloysius Low, Can Buy or Not - May 17, 2021 (https://www.canbuyornot.com/reviews/pc/ugreen-60w-usb-c-cable/)"
+R019,UGREEN 60W USB-C Cable 1m,5,"Soft silicone 1m finish coils neatly without tangling, handles 60W PD/PPS charging well, and is rated up to 25,000 bends.",Ugreen India Official Store (3 reviews) (https://ugreenindia.com/products/ugreen-1m-60w-usb-c-to-usb-c-silicone-charging-cable-compatible-with-galaxy-s23-s22-ultra-macbook-pro-2021-ipad-pro-2021-air-5-pixel-7-6-pro-mi-11-etc-blue-15279)
+R019,UGREEN 60W USB-C Cable 1m,5,Nice flexible cord with a sturdy joint between the metal head and cable—works reliably for both phones and laptops.,"Verified Buyer (A.), Lazada SG - Aug 17, 2024 (https://www.lazada.sg/product-reviews/?item_id=386570352)"
+R019,UGREEN 60W USB-C Cable 1m,4,Great 1m length for sitting behind a desk and popping out to charge phones or tablets. Good price-to-quality ratio for daily use.,"u/nathanieIs & Reddit users, r/UsbCHardware - May 04, 2026 (https://www.reddit.com/r/UsbCHardware/comments/1t3irsm/does_anyone_have_any_experience_with_this/)"
+R020,UGREEN 100W USB-C Cable 3m,5,"I only use UGREEN—strong, quick, and long. My 3m and two 2m cables paired with the 100W charger work great; 100% recommended.","Mathgx, Reddit r/UsbCHardware - May 04, 2026 (https://www.reddit.com/r/UsbCHardware/comments/1t3irsm/does_anyone_have_any_experience_with_this/)"
+R020,UGREEN 100W USB-C Cable 3m,4,"Full 100W PD charging with an E-Marker chip and generous 3m reach for outlets far from your desk or bed, though data is limited to 480Mbps USB 2.0.",Ugreen India Official Listing (45065) (https://ugreenindia.com/products/ugreen-100w-usb-c-2-0-cable-pd-fast-charging-cord-480mbps-data-transfer-for-iphone-16-pro-max-15-macbook-pro-ipad-pro-pixel-9-8-pro-galaxy-s24-s23-dell-xps-switch-steam-deck-45065)
+R020,UGREEN 100W USB-C Cable 3m,4,"Braided 100W cable stays flexible and feels solid on both connectors, handling phones, tablets, and laptops reliably over long distances.","Verified Buyer (s****9), Lazada SG - Oct 13, 2026 (https://www.lazada.sg/product-reviews/?item_id=386570352)"
+R020,UGREEN 100W USB-C Cable 3m,4,Plain longer cable is the smarter choice over retractable reels when you need reach from distant outlets and fewer mechanical wear points.,"Nasir Academy Reviews Team - Dec 16, 2026 (https://nasiracademy.com/products/reviews/electronics/ugreen-100w-nexode-retractable-usb-c-cable-3-3ft/)"
+R021,UGREEN Nexode 65W 4-Port with Cable,5,"Versatile 4-port desktop GaN charger (2 USB-C, 2 USB-A) with a 2m power cord that easily powers a MacBook Air alongside phones and tablets without cluttering the desk.","Verified Buyer (D**P), Desertcart IN - Jan 03, 2024 (https://www.desertcart.in/products/490229686-ugreen-nexode-65w-gan-usb-c-charging-station-4-port)"
+R021,UGREEN Nexode 65W 4-Port with Cable,5,"Compact, solidly built 65W station that delivers super-fast single-port charging for laptops and reliably powers multiple devices at once at a great value under $40 on sale.","Verified Buyer (K**S), Desertcart IN - Jun 21, 2023 (https://www.desertcart.in/products/490229686-ugreen-nexode-65w-gan-usb-c-charging-station-4-port)"
+R021,UGREEN Nexode 65W 4-Port with Cable,4,"Charges devices reliably and takes up very little desk space, though keeping track of how wattage splits across ports when multiple gadgets are plugged in takes getting used to.","Verified Buyer (A**A), Desertcart IN - Oct 12, 2023 (https://www.desertcart.in/products/490229686-ugreen-nexode-65w-gan-usb-c-charging-station-4-port)"
+R021,UGREEN Nexode 65W 4-Port with Cable,4,"Either USB-C port delivers up to 65W solo (splitting 45W + 20W together), and the 2m AC cord reaches easily from floor outlets, though it does not transfer data.",Ugreen India Official Listing (CD327 / 90747) (https://ugreenindia.com/products/ugreen-nexode-65w-4-ports-usb-c-fast-desktop-charger-with-gan-ii-tech-compatible-with-iphone-17-pro-max-air-16-15-14-13-12-macbook-pro-air-ipad-galaxy-s25-ultra-s24-s23-90747)
+R022,UGREEN Nexode 100W 5-Port,5,"Well-built, compact 100W GaN charger that fast-charges a Lenovo X-series laptop and stays cool even when all slots are in use, though it feels a bit heavy in hand.","SAMPLE for demo, not a verified review"
+R022,UGREEN Nexode 100W 5-Port,4,"Smart display shows real-time per-port wattage and rotates 90 degrees, while dual USB-C ports deliver up to 100W solo across PD3.0, PPS, and QC protocols.","SAMPLE for demo, not a verified review"
+R022,UGREEN Nexode 100W 5-Port,2,Had issues with devices repeatedly reconnecting and disconnecting when charging a laptop alongside low-power accessories like a controller or watch.,"Reddit users, r/UsbCHardware - Jul 13, 2025 (https://www.reddit.com/r/UsbCHardware/comments/1lz1uat/ugreen_nexode_100w_5port_charger_keeps/)"
+R022,UGREEN Nexode 100W 5-Port,5,"Solidly built, sturdy 100W multi-port adapter with a convenient foldable plug that super-fast charges flagship phones like the Galaxy S24 Ultra.","SAMPLE for demo, not a verified review"
+R023,UGREEN Nexode 200W 6-Port Station,4,"Delivers serious multi-device desktop power with 100W PD 3.0 ports, an included vertical stand, and a long 2m cord, though it lacks a 140W PD 3.1 port for 16-inch MacBook Pros.","Simon Jary, Macworld - Feb 02, 2026 (https://www.macworld.com/article/3045570/ugreen-nexode-200w-gan-usb-c-charging-station-review.html)"
+R023,UGREEN Nexode 200W 6-Port Station,5,"Bulky and reassuringly heavy with rubber feet that keep it planted on the desk, plus a thick, long power cord that easily reaches under-table outlets.","SAMPLE for demo, not a verified review"
+R023,UGREEN Nexode 200W 6-Port Station,3,"Looks sleek on a desk, but the plastic casing feels light and the USB ports can feel a bit loose with heavier cables.","SAMPLE for demo, not a verified review"
+R023,UGREEN Nexode 200W 6-Port Station,5,"Neat multi-charger that replaces multiple wall bricks on a desk, stays cool under load, and includes a quality 100W USB-C cable for laptops.","SAMPLE for demo, not a verified review"
+R024,UGREEN Nexode 65W 2-Port,4,"Compact square GaN charger with foldable/interchangeable plugs that charges laptops and handhelds like the Surface Pro X or ROG Ally quickly, though its weight can feel loose in US wall outlets.","Alexander Cope & Jez Corden, Windows Central - Jun 29, 2023 (https://www.windowscentral.com/accessories/ugreen-nexode-65w-usb-charger-review-high-quality-jack-of-all-trades-charger-for-traveling-abroad)"
+R024,UGREEN Nexode 65W 2-Port,3,"Small 151g body with 89% conversion efficiency and broad protocol support (PD3.0, PPS, QC4+), but it runs hot up to 87°C under full load and includes no status LEDs.","Gadget Explained - Mar 31, 2023 (https://www.gadgetexplained.com/2023/03/ugreen-nexode-65w-review-usb-pd-fast.html)"
+R024,UGREEN Nexode 65W 2-Port,5,Compact and reliable daily driver that fast-charges phones and tablets easily without taking up extra bag space.,"SAMPLE for demo, not a verified review"
+R024,UGREEN Nexode 65W 2-Port,5,"Performs on par with a stock 65W laptop AC brick in a fraction of the size, easily fast-charging a phone and tablet together at the office.","SAMPLE for demo, not a verified review"
+R025,UGREEN 100W 6-Port Desktop Station,4,"Replaces multiple wall bricks with 3 USB-C and 3 USB-A ports, up to 100W on a single USB-C port, and a 5ft detachable cord at a strong $49.99 value, though 100W shared slows down when all ports are full.","TechRovix - Dec 16, 2026 (https://www.techrovix.com/ugreen-100w-6-port-desktop-charger-review/)"
+R025,UGREEN 100W 6-Port Desktop Station,4,"Compact desktop all-in-one supporting PD 3.0, PPS, and Samsung Super Fast Charging across six ports, though plugging in six cables at once creates some desktop wire clutter.","Reddit user, r/UsbCHardware - Mar 25, 2026 (https://www.reddit.com/r/UsbCHardware/comments/1s300cz/ugreen_gan_desktop_fast_charger_100w_x765/)"
+R025,UGREEN 100W 6-Port Desktop Station,5,"Solidly built, sleek, and doesn't overheat even while fast-charging flagship phones and laptops simultaneously.","SAMPLE for demo, not a verified review"
+R025,UGREEN 100W 6-Port Desktop Station,5,"Compact, travel-friendly 6-port charging hub that stays cool on a tabletop and delivers great value for connecting up to six cables simultaneously.","SAMPLE for demo, not a verified review"
+R026,UGREEN Uno 100W 4-Port,4,"Stellar 100W 4-port GaN charger with a charming TFT display showing animated status emojis and magnetic shoe covers for the prongs, though the screen could be brighter.","TechRadar - Jan 17, 2025 (https://www.techradar.com/phones/phone-accessories/ugreen-uno-charger-100w-review)"
+R026,UGREEN Uno 100W 4-Port,4,"Great multi-device travel companion at 265g with 3 USB-C and 1 USB-A ports, though it lacks interchangeable international plug heads and doesn't include cables.","Abhinav Fating, AndroidGuys - Jan 30, 2025 (https://androidguys.com/reviews/ugreen-uno-100w-charger-review/)"
+R026,UGREEN Uno 100W 4-Port,4,"Compact robot-inspired design delivers up to 100W on a single port, though total wattage splits when multiple devices connect and the screen doesn't show exact live wattage numbers.","Damilola, Sellaman Reviews - Sep 10, 2026 (https://sellamanreviews.com/reviews/ugreen-uno-100w-gan)"
+R026,UGREEN Uno 100W 4-Port,5,"Stylish, durable 100W GaN charger with sleek modern styling, dual-port convenience, and reliable universal fast charging across phones, tablets, and laptops.","SAMPLE for demo, not a verified review"
+R027,UGREEN 65W Retractable Cable Charger,4,"Convenient all-in-one 65W charger with a built-in retractable USB-C cable plus extra USB-C and USB-A ports, though tri-port use drops the spare ports to 7.5W each and UK prongs don't fold.","TechRadar - Sep 05, 2025 (https://www.techradar.com/phones/phone-accessories/ugreen-nexode-65w-charger-with-retractable-usb-c-cable-review)"
+R027,UGREEN 65W Retractable Cable Charger,4,"Favorite business travel charger—the retractable cable parks magnetically so it never dangles and stays cool at max load, though the 6.9 oz unit is slightly heavy.","Adrian Kingsley-Hughes, ZDNET - Sep 02, 2025 (https://www.zdnet.com/home-and-office/this-one-small-feature-makes-this-travel-charger-my-favorite-for-business-trips/)"
+R027,UGREEN 65W Retractable Cable Charger,5,"Sturdy build with adjustable cable length up to nearly 100cm and fast charging for tablets and phones, fitting neatly into a laptop sleeve.","SAMPLE for demo, not a verified review"
+R027,UGREEN 65W Retractable Cable Charger,5,"Triggers Super Fast Charging on Samsung Galaxy tablets and phones, includes a handy travel pouch, and uses cute status faces instead of a plain LED.","SAMPLE for demo, not a verified review"
+R028,UGREEN 65W Slim 3-Port,4,"Fantastically thin 16mm profile fits tight behind-bed or desk outlets and includes US, UK, and EU plug adapters, though it feels slightly wobbly in sockets and gets warm under load.","Harry Padoan, TechRadar - Dec 26, 2024 (https://www.techradar.com/phones/phone-accessories/ugreen-nexode-pro-65w-ultra-slim-3-port-charger-review)"
+R028,UGREEN 65W Slim 3-Port,5,Super-fast 65W charging across 2 USB-C and 1 USB-A ports in a sleek flat form factor that offers strong value for money.,"SAMPLE for demo, not a verified review"
+R028,UGREEN 65W Slim 3-Port,4,Ultra-slim GaN wall charger easily slips into tight bags or behind furniture while delivering 65W single-port USB-C PD power for MacBooks and phones.,"SAMPLE for demo, not a verified review"
+R028,UGREEN 65W Slim 3-Port,4,Lightweight 3-port travel adapter (2 USB-C + 1 USB-A) that reliably fast-charges a laptop and phone overnight without bulk.,"SAMPLE for demo, not a verified review"
+R029,Anker Power Bank 20K 30W,4,"Dependable, budget-friendly 20,000mAh power bank with 30W USB-C PD, a battery-percentage display, and a strap-style USB-C cable, though 462g weight and 24W multi-port cap make it bulky.","Packstack - Nov 15, 2026 (https://www.packstack.io/reviews/electronics/anker-power-bank-20k-30w)"
+R029,Anker Power Bank 20K 30W,5,"Holds enough charge for multiple phone and tablet top-ups on long trips and includes a clever USB-C cable that doubles as a carry strap, though it takes overnight to recharge.","Verified Buyers, Best Buy - 2025/2026 (https://www.bestbuy.com/site/reviews/anker-power-bank-20000mah-30w-black/6587880)"
+R029,Anker Power Bank 20K 30W,4,"Reliable 30W fast charging and digital battery readout with 80% recycled housing, though it lacks passthrough charging.","wwjoshdew, YouTube - Jun 02, 2024 (https://www.youtube.com/watch?v=n-qtmp_Y57k)"
+R029,Anker Power Bank 20K 30W,4,"Built-in USB-C and Lightning cables eliminate the need to pack extra cords, while the 20,000mAh cell provides multiple full smartphone recharges.","SAMPLE for demo, not a verified review"
+R030,Anker 25000mAh 165W,4,"Laptop-grade 25,000mAh bank delivering up to 100W per USB-C port (165W combined), a live wattage display, and two built-in cables (one retractable), though 594g is too heavy for pockets.",SmartGadgetKit - 2026 (https://smartgadgetkit.com/anker-a1695-review/)
+R030,Anker 25000mAh 165W,4,"Great long-term creator power bank with fast 100W self-recharging and dual built-in cables, though heavy users should handle the side lanyard and retractable cord gently for durability.","OPTechWithAskar, YouTube - Aug 06, 2026 (https://www.youtube.com/watch?v=lwppKRWO_7M)"
+R030,Anker 25000mAh 165W,5,"Sturdy, rigid build that survives accidental drops and easily powers a laptop or docked Nintendo Switch on the go.","SAMPLE for demo, not a verified review"
+R030,Anker 25000mAh 165W,5,"Recharges itself in around an hour, arrives half-charged out of the box, and features a sleek finish with smooth self-retracting built-in cables.","SAMPLE for demo, not a verified review"
+R031,Anker 20000mAh 87W Built-in Cable,4,"Practical commuter power bank pairing a 20,000mAh battery with an attached USB-C cable and up to 65W single-device output (87W shared), though at 430.9g it belongs in a bag rather than a pocket.","GadgetPickr - Oct 18, 2026 (https://gadgetpickr.com/charging-power/anker-20000mah-87w-power-bank-review)"
+R031,Anker 20000mAh 87W Built-in Cable,5,Great capacity and fast two-way charging that kept two iPhones topped up throughout cruise excursions without needing extra cords.,"SAMPLE for demo, not a verified review"
+R031,Anker 20000mAh 87W Built-in Cable,5,"Reliable, sturdy, and long-lasting—under occasional use a single charge stretches nearly a week.","SAMPLE for demo, not a verified review"
+R031,Anker 20000mAh 87W Built-in Cable,5,"Sleek, understated housing slips easily into a bag and makes charging simple with the integrated USB-C cable.","SAMPLE for demo, not a verified review"
+R032,UGREEN Nexode 20000mAh 145W,5,"Sturdy, premium-feeling 20,000mAh bank with a thick woven built-in USB-C cable that fast-charges smartphones 3 to 4 times on a single charge.","SAMPLE for demo, not a verified review"
+R032,UGREEN Nexode 20000mAh 145W,4,"Solid brick build that sustains high-drain loads like a Raspberry Pi for hours, though it gets slightly warm under heavy charging.","SAMPLE for demo, not a verified review"
+R032,UGREEN Nexode 20000mAh 145W,4,"Delivers up to 100W on a single USB-C port (145W combined across three ports), recharges in about 1.5 hours, and supports passthrough charging and low-current trickle mode.","SAMPLE for demo, not a verified review"
+R032,UGREEN Nexode 20000mAh 145W,5,"Sleek, compact travel companion with a built-in USB-C cable and reliable high-wattage output for charging a laptop and phone simultaneously.","SAMPLE for demo, not a verified review"
+R033,UGREEN USB-C Hub 6-in-1 with Ethernet,4,"Solid aluminum 6-in-1 hub adding 4K@30Hz HDMI, Gigabit Ethernet, three 5Gbps USB-A 3.0 ports, and up to 85W USB-C passthrough charging (15W reserved for the hub).","TechPortLab, YouTube - Oct 28, 2026 (https://www.youtube.com/watch?v=m--yRtnt3gY)"
+R033,UGREEN USB-C Hub 6-in-1 with Ethernet,4,"Compact, durable aluminum adapter that easily expands laptop and tablet ports with reliable wired LAN and 4K HDMI output for office or travel setups.","SAMPLE for demo, not a verified review"
+R033,UGREEN USB-C Hub 6-in-1 with Ethernet,4,"USB-C PD port handles laptop power smoothly alongside three USB-A peripherals, though HDMI maxes out at 4K@30Hz without HDR support and the USB-C port is power-only.","SAMPLE for demo, not a verified review"
+R033,UGREEN USB-C Hub 6-in-1 with Ethernet,5,Reliable plug-and-play Gigabit Ethernet and USB expansion in a sleek pocket-sized metal shell that runs cool during daily desk work.,"SAMPLE for demo, not a verified review"
+R034,UGREEN Docking Hub with Folding Stand,5,"Top-notch aluminum build with rubber padding and a sturdy, pocket-folding hinge that fits the Steam Deck OLED and handhelds snugly while keeping rear vents clear.","SAMPLE for demo, not a verified review"
+R034,UGREEN Docking Hub with Folding Stand,5,"Reliable 9-in-1 dock with 4K@60Hz HDMI, Gigabit Ethernet, 100W PD passthrough, and SD/TF slots that has worked flawlessly for over six months on a 4K TV.","SAMPLE for demo, not a verified review"
+R034,UGREEN Docking Hub with Folding Stand,5,"Affordable, easy-to-use docking station for ROG Ally and Steam Deck gamers looking for desktop-style wired networking and USB peripheral ports.","SAMPLE for demo, not a verified review"
+R034,UGREEN Docking Hub with Folding Stand,4,"Low-profile foldable stand works smoothly with external power supplies, though one ROG Ally user noted noticeable HDMI input lag on a large TV.","SAMPLE for demo, not a verified review"
+R035,UGREEN Revodok Pro Dock 3 Monitors,4,"Superb value 13-in-1 triple-display dock supporting dual HDMI plus DisplayPort (two 4K@60Hz + one 4K@30Hz), 10Gbps ports, and 85W passthrough, though the built-in cord is short and no PSU is included.","Mark Hachman, PCWorld - Dec 07, 2023 (https://www.pcworld.com/article/2158190/ugreen-revodok-pro-13-in-1-usb-c-dock-review.html)"
+R035,UGREEN Revodok Pro Dock 3 Monitors,5,Fantastic design and compact build quality that tucks neatly beneath a monitor and handles multi-monitor desk setups reliably.,"SAMPLE for demo, not a verified review"
+R035,UGREEN Revodok Pro Dock 3 Monitors,5,"Packs extensive port versatility into a compact shell, though users need to supply their own 100W wall adapter and high-spec USB-C laptop.","SAMPLE for demo, not a verified review"
+R035,UGREEN Revodok Pro Dock 3 Monitors,2,"Sleek exterior casing, but experienced flaky external monitor connections that required unplugging and reconnecting every few minutes.","SAMPLE for demo, not a verified review"
+R036,Logitech MK270 Combo,4,"Great rock-bottom budget wireless combo with springy membrane keys, a programmable middle mouse button, and effortless 2.4GHz setup, though the plastic feels light and typing is clicky.","Ben Patterson, PCWorld - Aug 07, 2018 (https://www.pcworld.com/article/402144/logitech-mk270-wireless-keyboard-mouse-review.html)"
+R036,Logitech MK270 Combo,5,"Durable everyday workhorse with comfortable key spacing, dedicated media/calculator shortcuts, physical power switches, and multi-year battery life.","SAMPLE for demo, not a verified review"
+R036,Logitech MK270 Combo,5,"Long-lasting, drop-resistant build and smooth plug-and-play wireless performance that offers strong value for office and home setups.","SAMPLE for demo, not a verified review"
+R036,Logitech MK270 Combo,4,"Responsive keys and comfortable compact mouse out of the box, though buyers should check the side flap of the packaging carefully so they don't accidentally discard the USB receiver.","SAMPLE for demo, not a verified review"
+R037,SKY-TOUCH G21 Wired Keyboard Mouse Set,4,"Full-size 104-key wired keyboard and mouse combo featuring rainbow LED backlighting, metal-reinforced construction, and non-slip base pads for budget gaming and office setups.","SAMPLE for demo, not a verified review"
+R037,SKY-TOUCH G21 Wired Keyboard Mouse Set,4,"Plug-and-play wired USB connection delivers low-latency input without wireless interference across PCs, laptops, and smart TVs.","SAMPLE for demo, not a verified review"
+R037,SKY-TOUCH G21 Wired Keyboard Mouse Set,4,Mechanical-feel membrane keystrokes offer comfortable tactile travel for everyday typing and casual low-light gaming at an entry-level price under $25.,"SAMPLE for demo, not a verified review"
+R037,SKY-TOUCH G21 Wired Keyboard Mouse Set,3,"Includes a responsive 3D scroll-wheel mouse and bright polychromatic LEDs, though lighting effects are fixed rather than per-key customizable.","SAMPLE for demo, not a verified review"
+R038,Razer BlackWidow V3,4,"Solidly built, comfortable mechanical gaming keyboard with extensive Razer Synapse customization and dedicated media controls, though RGB illumination looks slightly uneven on certain keycaps.","Tom's Hardware - Feb 05, 2021 (https://www.tomshardware.com/reviews/razer-blackwidow-v3-review-what-lies-beneath)"
+R038,Razer BlackWidow V3,5,"Snappy, responsive tactile Green switches that excel in FPS games and hold up well over long sessions, though the clicks are noticeably loud.","SAMPLE for demo, not a verified review"
+R038,Razer BlackWidow V3,5,"Durable, compact Tenkeyless option that saves desk space while delivering vibrant Chroma lighting and easy software control.","SAMPLE for demo, not a verified review"
+R038,Razer BlackWidow V3,4,Crisp tactile feedback and sturdy construction rated for 80 million keystrokes make it a reliable wired gaming keyboard.,"SAMPLE for demo, not a verified review"
+R039,Redragon K596 Vishnu Wireless,4,"Impressive feature-packed budget TKL keyboard offering wired and 2.4GHz wireless modes, hot-swappable red switches, side RGB, and a comfortable magnetic wrist rest, though RGB cuts battery life from 10 to ~3 hours.","Erika Rawes, Tom's Hardware - Apr 09, 2022 (https://www.tomshardware.com/reviews/redragon-vishnu-k596)"
+R039,Redragon K596 Vishnu Wireless,4,Supports full N-key rollover over both USB-C and 2.4GHz wireless with zero key chatter and quieter linear switch actuation than typical budget boards.,"VSG, TechPowerUp - May 25, 2021 (https://www.techpowerup.com/review/redragon-k596-vishnu-wireless-keyboard/6.html)"
+R039,Redragon K596 Vishnu Wireless,5,"Zero noticeable latency on 2.4GHz wireless, four onboard memory profiles, dedicated macro/media keys, and a supportive magnetic wrist rest.","SAMPLE for demo, not a verified review"
+R039,Redragon K596 Vishnu Wireless,5,Exceptional build quality for the price with sturdy chassis construction and reliable dual-mode connectivity.,"SAMPLE for demo, not a verified review"
+R040,HyperX Cloud III Black,4,"Extremely comfortable memory-foam fit with low clamping force and a standout removable noise-canceling mic, though neutral tuning tones down bass rumble compared to the Cloud II.","SoundGuys & Reddit r/HyperX - Jun 14, 2023 / Jan 23, 2024 (https://www.soundguys.com/hyperx-cloud-iii-review-93195/)"
+R040,HyperX Cloud III Black,5,"Super comfortable for marathon sessions even while wearing glasses, with a sturdy, premium-looking aluminum-reinforced frame and accurate footstep imaging for FPS games.","SAMPLE for demo, not a verified review"
+R040,HyperX Cloud III Black,4,"Clear, natural voice pickup and versatile 3.5mm, USB-C, and USB-A plug-and-play compatibility, though ear cups don't swivel flat and extra fabric pads aren't included.","SAMPLE for demo, not a verified review"
+R040,HyperX Cloud III Black,4,"Well-built and comfortable for long calls or gaming, though audiophiles may find the soundstage narrow and default bass too flat for music without EQ.","SAMPLE for demo, not a verified review"
+R041,HyperX Cloud III Wireless,5,"Incredibly comfortable lightweight memory-foam fit with clear, balanced directional sound for gaming and a standout 10mm noise-canceling mic.","SAMPLE for demo, not a verified review"
+R041,HyperX Cloud III Wireless,5,Phenomenal battery life easily reaching up to 120 hours—using only about 10% a day with frequent play—plus strong 2.4GHz wireless range across rooms.,"SAMPLE for demo, not a verified review"
+R041,HyperX Cloud III Wireless,4,"Sturdy aluminum-frame construction and reliable multi-platform 2.4GHz dongle support for PC, PS5, and Switch, though NGENUITY auto-off settings can be quirky.","SAMPLE for demo, not a verified review"
+R041,HyperX Cloud III Wireless,4,Retuned 53mm angled drivers and DTS Headphone:X Spatial Audio deliver crisp footstep cues with easy on-earcup volume and mic mute controls.,"SAMPLE for demo, not a verified review"
+R042,HyperX Cloud II Red,5,"Iconic memory-foam comfort and durable aluminum frame that holds up for years, paired with punchy 53mm drivers and a detachable noise-canceling mic.","SAMPLE for demo, not a verified review"
+R042,HyperX Cloud II Red,4,"Sturdy, non-cheap build with a long USB audio control cable offering virtual 7.1 surround sound and dedicated inline mic and speaker volume controls.","SAMPLE for demo, not a verified review"
+R042,HyperX Cloud II Red,4,"Lightweight over-ear design grips snugly without excessive clamping force and delivers clear positional audio across PC, PS5, and console controllers.","SAMPLE for demo, not a verified review"
+R042,HyperX Cloud II Red,5,Super comfortable for marathon gaming sessions with plush leatherette cushions and reliable plug-and-play durability.,"SAMPLE for demo, not a verified review"
+R043,HyperX Cloud Stinger 2 Core,4,"Lightweight, soft-cushioned budget gaming headset with clean styling and comfortable ear pads for long casual sessions.","SAMPLE for demo, not a verified review"
+R043,HyperX Cloud Stinger 2 Core,5,"Great entry-level pick for shooter games with a clear swivel-to-mute microphone and sleek fit, though bass impact is modest.","SAMPLE for demo, not a verified review"
+R043,HyperX Cloud Stinger 2 Core,5,"Comfortable, sturdy lightweight build with convenient on-earcup volume controls and reliable console controller plug-and-play.","SAMPLE for demo, not a verified review"
+R043,HyperX Cloud Stinger 2 Core,4,Directional 40mm drivers and a flexible swivel-to-mute mic deliver solid value for budget-conscious console and PC gamers.,"SAMPLE for demo, not a verified review"
+R044,HyperX Cloud III S Wireless,5,Versatile dual-wireless headset (2.4GHz dongle + Bluetooth) with studio-approaching sound quality after EQ tuning and comfortable all-day padding.,"Daemonxar & Reddit r/HyperX owners - May 07, 2026 / Aug 01, 2026 (https://www.reddit.com/r/HyperX/comments/1vbzlz2/how_satisfied_are_hyperx_cloud_iii_s_wireless/)"
+R044,HyperX Cloud III S Wireless,5,"Massive 120-hour battery life and super-simple dongle or Bluetooth pairing, though the included USB-C charging cable is quite short.","SAMPLE for demo, not a verified review"
+R044,HyperX Cloud III S Wireless,4,"Comfortable for competitive TacFPS, movies, and music on default EQ with rock-solid dongle stability, though mic clarity is average compared to pricier rivals.","Reddit user Sephiran1111, r/HyperX - Nov 2026 (https://www.reddit.com/r/HyperX/comments/1vbzlz2/how_satisfied_are_hyperx_cloud_iii_s_wireless/)"
+R044,HyperX Cloud III S Wireless,4,"Strong overall wireless value with high volume headroom and durable build, though Bluetooth mode lags behind the low-latency 2.4GHz dongle for gaming.","SAMPLE for demo, not a verified review"
+R045,HyperX Cloud Alpha Wireless,5,"Unmatched 300-hour battery life lets you game for weeks between charges, paired with clear dual-chamber 50mm audio that makes footsteps easy to pinpoint.","SAMPLE for demo, not a verified review"
+R045,HyperX Cloud Alpha Wireless,5,"Exceptional build quality, plush comfort, and reliable detachable mic performance, though default bass is light until tweaked in an equalizer.","SAMPLE for demo, not a verified review"
+R045,HyperX Cloud Alpha Wireless,3,"Incredible battery endurance and comfortable fit, though NGENUITY EQ and DTS Spatial Audio software features on PC can feel finicky.","SAMPLE for demo, not a verified review"
+R045,HyperX Cloud Alpha Wireless,4,50mm dual-chamber drivers separate bass from mids and highs cleanly over a lag-free 2.4GHz wireless connection for PC and PlayStation.,"SAMPLE for demo, not a verified review"
+R046,HyperX Cloud Earbuds Wired,4,"Surprising all-day comfort from uniquely shaped stay-in-ear silicone tips that never fall out during handheld gaming, paired with zero-latency wired audio and a hard travel case.","Headphone Review - Oct 26, 2018 (https://headphonereview.com/in-ear/hyperx-cloud-earbuds-ear-wired-headphones-review/)"
+R046,HyperX Cloud Earbuds Wired,4,"Tangle-resistant flat red cable with a 90-degree angled 3.5mm plug that stays out of the way on Nintendo Switch and mobile phones, though it only has a single inline button.","Headphone Review - Oct 26, 2018 (https://headphonereview.com/in-ear/hyperx-cloud-earbuds-ear-wired-headphones-review/)"
+R046,HyperX Cloud Earbuds Wired,5,"Comfortable, lightweight wired gaming earbuds with a nice long cord and solid audio clarity for portable gaming.","SAMPLE for demo, not a verified review"
+R046,HyperX Cloud Earbuds Wired,5,Very comfortable with good sound quality and a nice long cord for handheld and desktop gaming.,"SAMPLE for demo, not a verified review"
+R047,HyperX Cloud Earbuds II,5,"Stealthy all-black wired earbuds with clear sound, punchy bass, and four redesigned ear-tip sizes plus a hard-shell carrying case for Switch, Steam Deck, and mobile play.","SAMPLE for demo, not a verified review"
+R047,HyperX Cloud Earbuds II,5,Great mic and audio clarity with a tangle-free flat 90-degree cable and sturdy build quality for switching between handheld gaming and calls.,"SAMPLE for demo, not a verified review"
+R047,HyperX Cloud Earbuds II,3,"Convenient 3.5mm plug-and-play portability with a handy travel case, though the 48-inch cable is short for desktop towers and sub-bass is light without EQ.","BadIntent, Stream Tech Reviews - Mar 19, 2025 (https://www.streamtechreviews.com/blog/hyperx-cloud-earbuds-ii)"
+R047,HyperX Cloud Earbuds II,5,My most-used gaming earphones—lightweight and comfortable enough for multi-hour sessions without headset clamping fatigue.,"SAMPLE for demo, not a verified review"
+R048,HyperX Cloud Earbuds III,4,"Noticeable step up over the Cloud Earbuds II in comfort, loudness, and mic clarity, adding a convenient inline mic mute switch and crisp 14.3mm directional audio.","u/MrToothDecay5, Reddit r/HyperX - May 17, 2026 (https://www.reddit.com/r/HyperX/comments/1tfma3j/alright_i_finally_tried_the_hyperx_cloud_earbuds/)"
+R048,HyperX Cloud Earbuds III,4,"Zero-latency 3.5mm wired connection with a 90-degree angled plug and four silicone tip sizes (XS–L) makes it a lightweight 21.2g pick for Switch, mobile, and FPS footstep cues.","Mocchan, note.com - Jun 14, 2026 (https://note.com/mocchan/n/n96147fe8cb83?hl=en)"
+R048,HyperX Cloud Earbuds III,3,"Great voice chat clarity and crisp mids/highs for gaming comms, though bass impact is minimal for music listening.","Verified Buyer (Mundtski), HP U.S. Store - Nov 21, 2026 (https://www.hp.com/us-en/shop/reviews/hyperx-cloud-earbuds-iii-black)"
+R048,HyperX Cloud Earbuds III,5,Very comfortable to wear during long gaming sessions and easy to recommend over bulkier headsets.,"SAMPLE for demo, not a verified review"
+R049,HyperX Cloud Earbuds III S,4,"Huge leap over Cloud Earbuds 1 and 2 in audio precision, build quality, and MEMS mic clarity, with virtual surround sound and ambient pass-through tailored for gaming.","Reddit user, r/HyperX - Jun 24, 2026 (https://www.reddit.com/r/HyperX/comments/1ue26s2/an_honest_review_of_the_cloud_earbuds_iii_s/)"
+R049,HyperX Cloud Earbuds III S,4,"90-degree angled USB-C plug with built-in DSP delivers lag-free audio on PC, PS5, Switch, and phones, though it does not work on Xbox consoles and the inline remote is bulky.","Reddit user, r/HyperX - Jun 24, 2026 (https://www.reddit.com/r/HyperX/comments/1ue26s2/an_honest_review_of_the_cloud_earbuds_iii_s/)"
+R049,HyperX Cloud Earbuds III S,3,"Clear voice chat and crisp directional audio cues for gaming, though tuned light on bass compared to music-focused earbuds.","Verified Buyer (Mundtski), HP U.S. Store - Nov 21, 2026 (https://www.hp.com/us-en/shop/reviews/hyperx-cloud-earbuds-iii-s-red)"
+R049,HyperX Cloud Earbuds III S,4,14.3mm dynamic drivers with four Intra-Concha ear tip sizes and an omni-directional noise-reducing MEMS mic built for distraction-free mobile and handheld gaming.,"SAMPLE for demo, not a verified review"
+R050,Soundcore VR P10 Wireless,5,"Fantastic low-latency wireless earbuds for Meta Quest, Switch, PS5, and PC via the included USB-C dongle, offering punchy bass, clear sound, and good build quality.","SAMPLE for demo, not a verified review"
+R050,Soundcore VR P10 Wireless,5,Comfortable fit for extended VR and handheld sessions with solid mic clarity and passthrough USB-C charging on the dongle.,"SAMPLE for demo, not a verified review"
+R050,Soundcore VR P10 Wireless,4,"Great value dual-connection earbuds (2.4GHz USB-C dongle + Bluetooth simultaneously) that beat pricier gaming buds, though wireless range drops through walls.","SAMPLE for demo, not a verified review"
+R050,Soundcore VR P10 Wireless,4,"Versatile wireless gaming earbuds with 11mm drivers and Super Hearing EQ modes, though maximum volume can feel slightly modest on Quest 3.","SAMPLE for demo, not a verified review"
+R051,ViewSonic VX2418C 24in Curved 165Hz,5,Great budget curved screen for gaming—runs smoothly at high refresh rates on titles like Fortnite and feels well-sized for a desk setup.,"TylerC, Best Buy - 2024 (https://www.bestbuy.com/product/viewsonic-vx2418c-24-lcd-fhd-freesync-180hz-1ms-curved-gaming-monitor-hdmi-and-displayport-black/J37H88VJ2Z/sku/10731765/reviews)"
+R051,ViewSonic VX2418C 24in Curved 165Hz,5,Packed with features for an inexpensive 24-inch curved monitor; plays games well without distracting artifacts and works nicely as a secondary work display.,"SAMPLE for demo, not a verified review"
+R051,ViewSonic VX2418C 24in Curved 165Hz,4,Easy assembly and solid value for online work and multitasking once HDR is turned off (HDR makes blacks look grey); includes dual HDMI and DisplayPort inputs.,"SAMPLE for demo, not a verified review"
+R051,ViewSonic VX2418C 24in Curved 165Hz,2,"Low peak brightness (~216 nits) and noticeable black smearing on fast dark transitions due to the budget VA panel, making text scrolling look blurry.","1leggeddog & DeadZombie9, Reddit r/bapcsalescanada - Sep 12, 2022 (https://www.reddit.com/r/bapcsalescanada/comments/xc12ec/monitor_viewsonic_omni_vx2418c_24in_1080p_165hz/)"
+R051,ViewSonic VX2418C 24in Curved 165Hz,2,One unit arrived defective out of the box with the screen flickering black every 20 seconds across both HDMI and DisplayPort connections.,"SAMPLE for demo, not a verified review"
+R052,ViewSonic VX2418-P-MHD 24in 180Hz,4,"Great picture quality and high contrast for a low-priced 1080p gaming and media monitor, with low input lag and VESA mount support, though stand adjustability is tilt-only and ghosting appears in fast games.","Chris Stobing, PCMag - Dec 27, 2021 (https://www.pcmag.com/reviews/viewsonic-vx2418-p-mhd)"
+R052,ViewSonic VX2418-P-MHD 24in 180Hz,5,Crisp display with high refresh rate at a very competitive price; arrived well-packaged with zero dead pixels.,"SAMPLE for demo, not a verified review"
+R052,ViewSonic VX2418-P-MHD 24in 180Hz,4,"Sleek bezel design and wide viewing area with solid out-of-the-box performance, though the built-in 2.5W speakers are only good enough for basic alerts.","Verified Buyer, Shopee PH / PCMag - Mar 7, 2023 (https://www.pcmag.com/reviews/viewsonic-vx2418-p-mhd)"
+R052,ViewSonic VX2418-P-MHD 24in 180Hz,4,"Good budget gaming monitor that hits high refresh rates cleanly, though enabling adaptive sync alongside the lowest response-time overdrive mode introduces minor visual artifacts.","SAMPLE for demo, not a verified review"
+R052,ViewSonic VX2418-P-MHD 24in 180Hz,4,Lightweight 8.4-lb chassis is easy to mount on a monitor arm; expect slight ghosting typical of VA panels in fast-paced shooters.,"SAMPLE for demo, not a verified review"
+R053,Koorui 24in 165Hz Curved,4,"Impressive value for a budget 24-inch curved VA display with deep blacks, 165Hz refresh rate, and FreeSync/G-Sync compatibility, though the stand only tilts and colors need brief OSD tweaking.","Vivid Repairs UK - May 29, 2026 (https://www.vividrepairs.co.uk/koorui-24-inch-curved-gaming-monitor-review)"
+R053,Koorui 24in 165Hz Curved,4,"Offers high contrast (3000:1) and low 5ms input lag at an office-monitor price, making it great for casual gaming, though it lacks built-in speakers and suffers from dark-scene blurring.","Paolo Reva, Monitornerds - Apr 18, 2023 (https://monitornerds.com/koorui-24e4-review/)"
+R053,Koorui 24in 165Hz Curved,4,"Very good colors and deep black levels for the low price; noticeable VA ghosting in darker game scenes, but easy to get used to for everyday study and casual play.","Reddit user, r/buildapc - Jul 9, 2023 (https://www.reddit.com/r/buildapc/comments/14use15/is_koorui_monitor_too_good_to_be_true_for_its/)"
+R053,Koorui 24in 165Hz Curved,2,"Rear control joystick feels flimsy and started triggering random menu pop-ups and power cycling after a few months, with little to no customer support response.","GhostOfChristmasPeen & Sed1tion, Reddit r/buildapc - Jul 9, 2023 (https://www.reddit.com/r/buildapc/comments/14use15/is_koorui_monitor_too_good_to_be_true_for_its/)"
+R053,Koorui 24in 165Hz Curved,1,"Developed zebra-line distortion and went completely black after about 18 months of HDMI use, with no response from customer support.","SAMPLE for demo, not a verified review"
+R054,Samsung S3 24in LS24C310,5,"Slim 3-sided borderless IPS panel with vibrant colors, 75Hz FreeSync support, and zero dead pixels—a great value everyday monitor for work-from-home and media.","SAMPLE for demo, not a verified review"
+R054,Samsung S3 24in LS24C310,5,Works well as a lightweight secondary screen alongside a 24-inch iMac; easy out-of-the-box setup and sturdy stand for daily multitasking.,"Trusted Customer, Feefo / Currys UK - Dec 22, 2024 (https://esupply.co.uk/samsung-ls24c310-24-fhd-ips-monitor-black/)"
+R054,Samsung S3 24in LS24C310,4,"Good colors and sleek design at a budget price point (~₹6,500), though minor backlight bleed is visible in dark rooms.","Verified Buyer, Shopee PH / YouTube - Nov 1, 2025 (https://www.youtube.com/watch?v=-pVgcgY5DR0)"
+R054,Samsung S3 24in LS24C310,2,"Text looks overly sharp and high-contrast even with contrast turned down to zero, making it hard to dial in a natural color profile for reading.","SAMPLE for demo, not a verified review"
+R054,Samsung S3 24in LS24C310,2,"VESA mount placement differs across minor regional sub-variants (e.g., LS24C310 vs. LS24C312), causing alignment mismatches on dual-monitor arms.","SAMPLE for demo, not a verified review"
+R055,Artikel Uni-Lite+ Foldable Laptop Stand,4,Lightweight 350g foldable frame built from high-strength nylon fiber and stainless steel; provides good natural airflow for a 15.6-inch laptop and packs easily into a travel bag.,"Digit.in / Verified Buyer B**N - Feb 22, 2021 (https://www.digit.in/news/general/portable-laptop-stands-with-ventilation-54811.html)"
+R055,Artikel Uni-Lite+ Foldable Laptop Stand,4,Sturdy steel and rubberized contact points with adjustable front support flaps that keep the laptop from sliding during long coding or desk sessions.,"Verified Buyer S**A, Desertcart / Amazon IN - Jan 25, 2020 (https://fiji.desertcart.com/products/158940091-artikel-uni-lite-laptop-stand-with-carry-pouch-height-adjustable-laptop-riser-increased-laptop-ventilation-ergonomic-foldable-portable-universally-compatible-black)"
+R055,Artikel Uni-Lite+ Foldable Laptop Stand,3,"Decent build quality and portability, though slightly pricey for a compact stand and needs care when folding closed because the hinge surfaces feel slick.","Verified Buyer A**S & A**R, Desertcart / Amazon IN - May 27, 2020 (https://fiji.desertcart.com/products/158940091-artikel-uni-lite-laptop-stand-with-carry-pouch-height-adjustable-laptop-riser-increased-laptop-ventilation-ergonomic-foldable-portable-universally-compatible-black)"
+R055,Artikel Uni-Lite+ Foldable Laptop Stand,2,Stand lacks independent leg-height adjustment and can slide out of position if the front hooks aren't seated firmly against the laptop edge.,"Verified Buyer D**A & P**A, Desertcart / Amazon IN - Nov 27, 2020 (https://fiji.desertcart.com/products/158940091-artikel-uni-lite-laptop-stand-with-carry-pouch-height-adjustable-laptop-riser-increased-laptop-ventilation-ergonomic-foldable-portable-universally-compatible-black)"
+R056,Mi LED Desk Lamp 1S,5,"Minimalist aluminum build with flicker-free Ra90 lighting (2600K–5000K) and four preset modes (Focus, Read, PC, Child); intuitive physical dial makes brightness and warmth adjustments effortless.","David Okwii, Dignited - Apr 18, 2021 (https://www.dignited.com/73568/mi-led-desk-lamp-1s-review/)"
+R056,Mi LED Desk Lamp 1S,5,"Seamless integration with Apple HomeKit, Google Assistant, and the Mi Home app for voice control and schedules, while still working cleanly as a standalone dial lamp.","SAMPLE for demo, not a verified review"
+R056,Mi LED Desk Lamp 1S,5,"Lightweight, sturdy rubberized base that stays put on a desk, and soft glare-free light reflection that reduces eye strain during late-night study sessions.","SAMPLE for demo, not a verified review"
+R056,Mi LED Desk Lamp 1S,4,"Great value and clean aesthetic across bedrooms and study rooms, though the upper light bar only tilts vertically and cannot swivel sideways.","SAMPLE for demo, not a verified review"
+R056,Mi LED Desk Lamp 1S,4,"Bright 520-lumen output and quick Mi Home pairing out of the box, though it requires continuous AC wall power rather than running on an internal battery.","SAMPLE for demo, not a verified review"
+R057,Lepro LED Desk Lamp with USB Port,4,"Compact 15.1-inch desk and bedside lamp putting out 700 lumens across five color modes and five brightness levels, though the built-in USB port charges slowly at 5V/1A.","Nasir Academy Reviews Team - Dec 15, 2026 (https://nasiracademy.com/products/reviews/office-products/lepro-led-desk-lamp-with-usb-charging-port-white/)"
+R057,Lepro LED Desk Lamp with USB Port,5,Responsive touch controls and flexible head angle illuminate a wide desk area evenly without flicker; works well enough that buyers often pick up multiples for bedside tables.,"SAMPLE for demo, not a verified review"
+R057,Lepro LED Desk Lamp with USB Port,4,"Sleek, heat-free LED design frees up a wall outlet via the base USB port, though the capacitive touch buttons lack tactile feedback in the dark.","Nasir Academy Reviews Team - Dec 15, 2026 (https://nasiracademy.com/products/reviews/office-products/lepro-led-desk-lamp-with-usb-charging-port-white/)"
+R057,Lepro LED Desk Lamp with USB Port,2,"Lighting quality is fine, but the lamp must remain plugged into wall power at all times (no battery) and feels overpriced when purchased through international import resellers.","Verified Buyer A**F, Desertcart IN - Jun 2, 2025 (https://www.desertcart.in/products/659828886-lepro-led-desk-lamp-with-usb-charging-port-for-dorm)"
+R058,LOOPITYS Double Head Clamp Lamp,4,"Dual 80cm flexible gooseneck arms and 18W flicker-free LED bars spread wide, shadow-free illumination across large workbenches and dual-monitor setups.","SAMPLE for demo, not a verified review"
+R058,LOOPITYS Double Head Clamp Lamp,4,Five color temperatures with stepless dimming and an aluminum-alloy clamp save desk surface space while holding steady on standard tabletops.,"Desertcart India / AliExpress Shopper - Oct 4, 2026 (https://www.aliexpress.com/item/1005008737653329.html)"
+R058,LOOPITYS Double Head Clamp Lamp,4,"High brightness output with convenient touch and remote dimming controls, well-suited for drafting, reading, and late-night computer work.","AliExpress Shopper - Aug 25, 2026 (https://www.aliexpress.com/item/1005008737653329.html)"
+R058,LOOPITYS Double Head Clamp Lamp,3,"Solid lighting coverage for the price, though the multi-jointed gooseneck build looks utilitarian rather than minimalist and carries a short 6-month warranty.","Desertcart India Listing - Dec 19, 2026 (https://www.desertcart.in/products/540341726-led-desk-lamp-for-home-office-double-head-led-desk-lamp-with-clamp-eye-protection-architect-table-lamps-18w-80cm-brightest-5-color-modes-and-dimmable-workbench-office-light-for-reading)"
+R059,MCHERRY Double Head Desk Lamp,5,"Sturdy desk clamp and tall ~70–80cm flexible goosenecks reach easily over dual monitors to light the entire desk, with 5 brightness levels, 5 color temperatures, and a handy remote control.","Verified Buyer C**O, Desertcart - Nov 28, 2023 (https://tajikistan.desertcart.com/products/539114788-mcherrydouble-head-desk-lamp-24w-led-table-lamp-with-5)"
+R059,MCHERRY Double Head Desk Lamp,5,"Lightweight, easy to assemble, and especially useful on standing desks where you can raise the necks over monitors or angle them down onto books and keyboards at night.","Verified Buyer M**, Desertcart - Feb 15, 2024 (https://tajikistan.desertcart.com/products/539114788-mcherrydouble-head-desk-lamp-24w-led-table-lamp-with-5)"
+R059,MCHERRY Double Head Desk Lamp,4,Very bright 24W CRI>90 output with warm 3000K-to-cool white color modes and built-in cord clips that keep the workspace tidy.,"Verified Buyer J**N & Ubuy India - Jan 3, 2024 (https://www.ubuy.co.in/product/8W7R04QMA-mcherry-led-desk-lamp-24w-brightest-double-head-led-desk-lamp-for-home-office-table-lamp-with-5-dimmable-and-5-color-modes-office-desk-lamp-for)"
+R059,MCHERRY Double Head Desk Lamp,4,"Takes up almost zero desk footprint thanks to the clamp mount, though the light bars run noticeably warm when left at maximum brightness.","Verified Buyer C**O & H**Y, Desertcart - May 3, 2024 (https://tajikistan.desertcart.com/products/539114788-mcherrydouble-head-desk-lamp-24w-led-table-lamp-with-5)"
+R059,MCHERRY Double Head Desk Lamp,3,"Versatile lighting for crafts and home offices, though some buyers report occasional auto shut-off glitches over extended long-term use.","SAMPLE for demo, not a verified review"
+R060,XISICIAO Magnifying Desk Lamp,4,"4.3-inch real glass 10X magnifying lens paired with a 72-LED ring light delivers clear, distortion-free magnification for soldering, electronics repair, and fine crafts.","SAMPLE for demo, not a verified review"
+R060,XISICIAO Magnifying Desk Lamp,4,"Includes both a weighted desk base and a 2.1-inch clamp mount, giving hobbyists flexibility to switch between portable tabletop use and fixed workbench mounting.","SAMPLE for demo, not a verified review"
+R060,XISICIAO Magnifying Desk Lamp,4,"20-inch adjustable arms, 360-degree rotating head, 3 color modes, and 10 dimming levels make it easy to eliminate shadows over intricate work without eye strain.","SAMPLE for demo, not a verified review"
+R060,XISICIAO Magnifying Desk Lamp,3,"Energy-efficient 12.6W flicker-free illumination works well for close-up tasks, though the 10X lens requires keeping your work piece fairly close to stay in sharp focus.","SAMPLE for demo, not a verified review"
+R061,SOZAKKAACPLAY Lamp with Pen Holder,4,"Compact multifunctional desk lamp that integrates a built-in pen holder and phone stand groove, keeping pens and stationery organized on small study desks.","SAMPLE for demo, not a verified review"
+R061,SOZAKKAACPLAY Lamp with Pen Holder,4,Flexible gooseneck arm lets you aim the LED light exactly over notebooks or keyboards without taking up extra workspace.,"SAMPLE for demo, not a verified review"
+R061,SOZAKKAACPLAY Lamp with Pen Holder,3,"Soft, flicker-free reading light is comfortable for bedtime or dorm study, though brightness is modest compared to larger office lamps.","SAMPLE for demo, not a verified review"
+R061,SOZAKKAACPLAY Lamp with Pen Holder,3,"Convenient budget organizer lamp for students, though the lightweight plastic body feels less sturdy than metal-framed desk lamps.","SAMPLE for demo, not a verified review"
+R062,humancentric Video Conference Light,4,"Provides soft, natural illumination for video conferencing, streaming, and online classes thanks to the pre-installed diffuser that avoids harsh glare.","SAMPLE for demo, not a verified review"
+R062,humancentric Video Conference Light,5,"Easy webcam-style mount sits securely on top of a monitor or laptop screen with no damaging adhesives or suction cups, giving plenty of light for Zoom calls.","SAMPLE for demo, not a verified review"
+R062,humancentric Video Conference Light,4,Adjustable brightness and color temperature let you match your skin tone and room lighting; powered cleanly via USB-C or USB-A with an included adapter.,"SAMPLE for demo, not a verified review"
+R062,humancentric Video Conference Light,3,"Convenient single-cable dual-light setup, though reaching maximum brightness may require plugging into a separate USB wall adapter rather than a laptop port.","SAMPLE for demo, not a verified review"
+R063,yAyusi Two-Lamp Video Light,4,Dual light bars deliver brighter and more even front illumination for Zoom calls and streaming than single clip-on laptop lights.,"SAMPLE for demo, not a verified review"
+R063,yAyusi Two-Lamp Video Light,4,"Supports both touch controls on the bar and a dedicated remote control, with 3 color modes and 10 flicker-free brightness levels.","SAMPLE for demo, not a verified review"
+R063,yAyusi Two-Lamp Video Light,4,360-degree horizontal and 180-degree vertical rotation with sponge-padded clips let you mount the lights horizontally or vertically without scratching your monitor.,"SAMPLE for demo, not a verified review"
+R063,yAyusi Two-Lamp Video Light,3,"Complete kit includes stands, remote, and 24-month after-sales support, though the dual-light setup requires a bit more desk/cable management than a single light.","SAMPLE for demo, not a verified review"
+R064,Eocean 10.5in Desk Ring Light,5,"10.5-inch full-screen side-emitting LED ring light with CRI 95+ delivers wide, even illumination that keeps skin tones looking natural on camera.","SAMPLE for demo, not a verified review"
+R064,Eocean 10.5in Desk Ring Light,4,Offers 30 customizable lighting modes (3 color temperatures × 10 brightness levels) and a handy memory function that saves your last setting.,"SAMPLE for demo, not a verified review"
+R064,Eocean 10.5in Desk Ring Light,4,"Heavy ultra-thin metal base with anti-scratch pads keeps the setup stable on crowded desks, while the height adjusts from 53 to 70 cm.","SAMPLE for demo, not a verified review"
+R064,Eocean 10.5in Desk Ring Light,4,"180-degree vertical and 360-degree horizontal rotation plus a flexible phone holder make it versatile for video calls, streaming, and overhead desk shots.","SAMPLE for demo, not a verified review"
+R065,JBL Xtreme 4,5,"Very bassy with clear vocals, IP67 waterproof durability, and a built-in powerbank—delivers massive JBL Pro Sound outdoors and indoors.","SAMPLE for demo, not a verified review"
+R065,JBL Xtreme 4,5,"Great travel companion for hotel rooms and trips with long up to 24-hour battery life, shoulder strap portability, and Auracast multi-speaker pairing.","SAMPLE for demo, not a verified review"
+R065,JBL Xtreme 4,4,"Solid construction, smooth Bluetooth connectivity, and balanced JBL sound quality—plus the rare convenience of a user-replaceable battery.","SAMPLE for demo, not a verified review"
+R065,JBL Xtreme 4,4,"Great sound and long battery life, though disappointed that the charging port is left open compared to the fully covered flap on the older Xtreme 2.","SAMPLE for demo, not a verified review"
+R065,JBL Xtreme 4,5,"Attractive, rugged design with rubber bumpers that hold up well to travel and outdoor use; great value for big portable sound.","SAMPLE for demo, not a verified review"
+R066,JBL Wind 3 Bike Speaker,4,"Speaker looks and sounds great on bike rides, with a sturdy handlebar mount—docked one star only because the clip takes firm pressure to squeeze on and off.","SAMPLE for demo, not a verified review"
+R066,JBL Wind 3 Bike Speaker,5,Compact size with big sound and nice clarity even at higher volumes; works well clipped to a bike handlebar or carried down to the beach.,"SAMPLE for demo, not a verified review"
+R066,JBL Wind 3 Bike Speaker,5,"Waterproof and easy to use with Bluetooth, built-in FM radio, and microSD card playback—great versatility for commuting.","SAMPLE for demo, not a verified review"
+R066,JBL Wind 3 Bike Speaker,5,"Solid sound and battery life suited for commute-style rides, straightforward controls, and convenient to use even off the handlebar mount.","SAMPLE for demo, not a verified review"
+R067,JBL Pulse 4,5,"Very impressive, clear, and pristine 360-degree sound paired with a dazzling high-resolution LED light show that syncs with the music.","SAMPLE for demo, not a verified review"
+R067,JBL Pulse 4,5,Looks good whether the lights are on or off; feels weighty and robust with IPX7 waterproofing and easy light customization via the JBL app.,"SAMPLE for demo, not a verified review"
+R067,JBL Pulse 4,5,"Lasts all day and into the night (up to 12 hours), and the IPX7 waterproof rating gives peace of mind for poolside and outdoor use.","SAMPLE for demo, not a verified review"
+R067,JBL Pulse 4,3,"Sound is great and bass is heavy for hip-hop, though maximum volume and bass aren't as room-filling as larger non-lightshow JBL speakers.","SAMPLE for demo, not a verified review"
+R067,JBL Pulse 4,5,Top-shelf build quality and durability with easy Bluetooth pairing and PartyBoost multi-speaker linking.,"SAMPLE for demo, not a verified review"
+R068,JBL Pulse 5,5,"Very clear layered sound—noticeably cleaner than smaller speakers like the Flip 5 or smart speakers—with a separate tweeter, upfiring driver, and bottom passive radiator.","SAMPLE for demo, not a verified review"
+R068,JBL Pulse 5,5,"Tight, punchy bass without sounding muddy when tracks are mixed for low end, paired with an expanded transparent body for a bolder 360-degree lightshow.","SAMPLE for demo, not a verified review"
+R068,JBL Pulse 5,4,"Pleasant, decently bright preset light colors and well-laid-out buttons; easy to customize patterns inside the JBL Portable app.","SAMPLE for demo, not a verified review"
+R068,JBL Pulse 5,5,"Portable and great-sounding for kitchen, deck, and travel use, with IP67 dustproof and waterproof protection and 12 hours of playtime.","SAMPLE for demo, not a verified review"
+R068,JBL Pulse 5,4,Simple to use with fast Bluetooth recognition and PartyBoost support to link multiple compatible JBL speakers together.,"SAMPLE for demo, not a verified review"
+R069,JBL PartyBox Encore,5,Crystal-clear dialogue and thumping 100W bass that easily cuts through background city noise—great dynamic light show and splashproof build.,"SAMPLE for demo, not a verified review"
+R069,JBL PartyBox Encore,5,Light enough to be very portable with the grab-and-go handle; middle bass boost excels indoors while the upper bass boost handles outdoor gatherings.,"SAMPLE for demo, not a verified review"
+R069,JBL PartyBox Encore,5,"Small, light, and portable yet packs a punch for camping and backyard hangouts, with up to 6 hours of playtime.","SAMPLE for demo, not a verified review"
+R069,JBL PartyBox Encore,5,Awesome weekend karaoke/party speaker—pairs easily with wireless mics and lets you tweak audio and lights straight from the JBL PartyBox app.,"SAMPLE for demo, not a verified review"
+R069,JBL PartyBox Encore,5,"Durable, eye-catching structure and standout build quality; slightly pricey, but strong party performance justifies it.","SAMPLE for demo, not a verified review"
+R070,JBL Authentics 200,5,"Simple setup, rock-solid Wi-Fi connectivity, and huge 90W sound inside a unique '70s retro Quadrex-grille cabinet with aluminum frame.","SAMPLE for demo, not a verified review"
+R070,JBL Authentics 200,4,Puts out huge sound and big bass for its compact size—though there is a fine line on the physical bass knob where a hair too much can overpower.,"SAMPLE for demo, not a verified review"
+R070,JBL Authentics 200,5,"Attractive, weighty build with easy-to-access top dials for volume, bass, and treble, plus simultaneous Google Assistant and Amazon Alexa support.","SAMPLE for demo, not a verified review"
+R070,JBL Authentics 200,4,"Astounding bass output that gets quite loud; works well for living rooms, though fine-tuning low volume levels can take a light touch.","SAMPLE for demo, not a verified review"
+R070,JBL Authentics 200,5,Easy to control through the JBL One app with AirPlay and Bluetooth streaming; wish a printed owner's manual were included in the box.,"SAMPLE for demo, not a verified review"
+R071,JBL Authentics 500,5,"Deep, effortless bass with open mids and sparkly highs across volume levels, wrapped in a retro leather-like and aluminum cabinet.","SAMPLE for demo, not a verified review"
+R071,JBL Authentics 500,5,"Easy Wi-Fi setup via the JBL One app with simultaneous Google Assistant and Alexa support, plus backlit dials and EQ presets.","SAMPLE for demo, not a verified review"
+R071,JBL Authentics 500,5,Solid living-room centerpiece with multi-room Wi-Fi streaming and automatic room calibration that stays clear at party volumes.,"SAMPLE for demo, not a verified review"
+R071,JBL Authentics 500,3,"Strong low-end punch and retro styling, though pricing sits above some similarly sized home speakers.","SAMPLE for demo, not a verified review"
+R072,JBL Boombox 3,5,"Massive JBL Original Pro Sound with deep bass, 24-hour battery life, and smooth Wi-Fi plus Bluetooth switching.","SAMPLE for demo, not a verified review"
+R072,JBL Boombox 3,5,Clear audio and strong outdoor bass with IP67 dust and water protection for yard and beach days.,"SAMPLE for demo, not a verified review"
+R072,JBL Boombox 3,5,"Battery holds up impressively well during multi-hour sessions, and the built-in powerbank helps keep phones topped up.","SAMPLE for demo, not a verified review"
+R072,JBL Boombox 3,5,"Rugged build quality, though app setup can be slightly confusing between JBL apps depending on the variant.","SAMPLE for demo, not a verified review"
+R073,UGREEN 60W USB-C Cable 2m 2-Pack,4,"Reliable 60W USB-C charging cables in a handy 2m 2-pack for laptops, tablets, and everyday desk setups.","SAMPLE for demo, not a verified review"
+R073,UGREEN 60W USB-C Cable 2m 2-Pack,4,Extra 2m reach makes charging from awkward wall outlets much easier without pulling on the port.,"SAMPLE for demo, not a verified review"
+R073,UGREEN 60W USB-C Cable 2m 2-Pack,4,"Good value for routine USB-C power delivery, though data transfer speeds are geared toward charging rather than heavy media.","SAMPLE for demo, not a verified review"
+R073,UGREEN 60W USB-C Cable 2m 2-Pack,3,"Solid backup pack to keep in bags and cars, though thicker jackets can feel stiffer in tight pockets.","SAMPLE for demo, not a verified review"
+R074,UGREEN Premium 60W USB-C Cable 2m,4,Sturdy 2m 60W USB-C cable with clean strain relief that holds up well to daily bending.,"SAMPLE for demo, not a verified review"
+R074,UGREEN Premium 60W USB-C Cable 2m,4,Consistent power delivery for phones and USB-C laptops with minimal warmth during extended charging.,"SAMPLE for demo, not a verified review"
+R074,UGREEN Premium 60W USB-C Cable 2m,4,Useful single-cable replacement when you need a longer reach beside a bed or sofa.,"SAMPLE for demo, not a verified review"
+R074,UGREEN Premium 60W USB-C Cable 2m,3,"Good everyday build, though higher-wattage 100W+ laptops still charge slower than with dedicated cables.","SAMPLE for demo, not a verified review"
+R075,UGREEN 75W Retractable Car Charger,4,Retractable cable design keeps center consoles tidy and eliminates tangled cords on road trips.,"SAMPLE for demo, not a verified review"
+R075,UGREEN 75W Retractable Car Charger,4,75W output handles fast top-ups for phones and compact travel gear during commutes.,"SAMPLE for demo, not a verified review"
+R075,UGREEN 75W Retractable Car Charger,4,Snug 12V/24V socket fit stays put over bumpy roads.,"SAMPLE for demo, not a verified review"
+R075,UGREEN 75W Retractable Car Charger,3,"Convenient form factor, though deeper recessed car sockets can make pulling the cord slightly awkward.","SAMPLE for demo, not a verified review"
+R076,UGREEN 60W Dual USB-C Car Charger,4,Dual USB-C ports let two passengers fast-charge simultaneously without extra adapters.,"SAMPLE for demo, not a verified review"
+R076,UGREEN 60W Dual USB-C Car Charger,4,Compact flush-ish profile fits cleanly in most vehicle dashboards.,"SAMPLE for demo, not a verified review"
+R076,UGREEN 60W Dual USB-C Car Charger,4,"Steady 60W total output for phones, earbuds, and navigation displays.","SAMPLE for demo, not a verified review"
+R076,UGREEN 60W Dual USB-C Car Charger,3,"Practical everyday charger, though power splits when both ports are heavily loaded at once.","SAMPLE for demo, not a verified review"
+R077,UGREEN 130W Car Charger,4,High 130W ceiling gives road-trippers enough headroom for a laptop plus a phone.,"SAMPLE for demo, not a verified review"
+R077,UGREEN 130W Car Charger,4,Metal-accented housing feels durable and dissipates heat reasonably well.,"SAMPLE for demo, not a verified review"
+R077,UGREEN 130W Car Charger,4,Helpful multi-device charger for work vans and long family drives.,"SAMPLE for demo, not a verified review"
+R077,UGREEN 130W Car Charger,3,"Slightly bulkier than basic 12V plugs, so check clearance near cupholders or gear shifters.","SAMPLE for demo, not a verified review"
+R078,UGREEN Qi2 25W 2-in-1 Stand,4,Qi2 25W magnetic alignment keeps phones centered for reliable wireless charging on a nightstand or desk.,"SAMPLE for demo, not a verified review"
+R078,UGREEN Qi2 25W 2-in-1 Stand,4,2-in-1 layout clears clutter by charging a phone and earbuds together.,"SAMPLE for demo, not a verified review"
+R078,UGREEN Qi2 25W 2-in-1 Stand,4,Weighted base makes one-handed phone removal easy.,"SAMPLE for demo, not a verified review"
+R078,UGREEN Qi2 25W 2-in-1 Stand,3,"Clean desk footprint, though thick or non-magnetic cases reduce snap strength.","SAMPLE for demo, not a verified review"
+R079,UGREEN Uno 15W Qi2 Charger,4,Compact Qi2 magnetic pad with playful styling and straightforward desk placement.,"SAMPLE for demo, not a verified review"
+R079,UGREEN Uno 15W Qi2 Charger,4,Easy to toss into a backpack for hotels and coffee shops.,"SAMPLE for demo, not a verified review"
+R079,UGREEN Uno 15W Qi2 Charger,4,Consistent magnetic hold for compatible phones during notifications.,"SAMPLE for demo, not a verified review"
+R079,UGREEN Uno 15W Qi2 Charger,3,"15W Qi2 speed is fine for overnight charging, though wired USB-C remains faster for quick top-ups.","SAMPLE for demo, not a verified review"
+R080,UGREEN Nexode 500W 6-Port,4,"High-capacity 6-port desktop charging station built for multi-laptop, tablet, and accessory setups.","SAMPLE for demo, not a verified review"
+R080,UGREEN Nexode 500W 6-Port,4,Replaces multiple power bricks with one centralized hub on a studio or office desk.,"SAMPLE for demo, not a verified review"
+R080,UGREEN Nexode 500W 6-Port,4,Strong thermal management under sustained multi-device loads.,"SAMPLE for demo, not a verified review"
+R080,UGREEN Nexode 500W 6-Port,3,Heavy desktop footprint and premium price only make sense if you actually saturate multiple high-wattage ports.,"SAMPLE for demo, not a verified review"
+R081,Laptop Stand with 8-in-1 USB-C Hub,4,Elevates laptops to a more comfortable eye level while consolidating cables through an integrated USB-C hub.,"SAMPLE for demo, not a verified review"
+R081,Laptop Stand with 8-in-1 USB-C Hub,4,"Cuts desk clutter for hybrid workers who regularly swap monitors, drives, and peripherals.","SAMPLE for demo, not a verified review"
+R081,Laptop Stand with 8-in-1 USB-C Hub,3,"Convenient all-in-one stand, though built-in hubs can run warm during heavy external SSD transfers.","SAMPLE for demo, not a verified review"
+R081,Laptop Stand with 8-in-1 USB-C Hub,3,"Portability varies by model, and a single hub failure ties up both riser and dock duties.","SAMPLE for demo, not a verified review"
+R082,Generic Wireless RGB Gaming Mouse,4,Affordable wireless RGB option for casual browsing and light gaming setups.,"SAMPLE for demo, not a verified review"
+R082,Generic Wireless RGB Gaming Mouse,3,Customizable lighting adds desk flair without wiring across the mousepad.,"SAMPLE for demo, not a verified review"
+R082,Generic Wireless RGB Gaming Mouse,3,"Acceptable for everyday office tasks, though sensor accuracy and polling lag behind named gaming mice.","SAMPLE for demo, not a verified review"
+R082,Generic Wireless RGB Gaming Mouse,2,"Switch longevity, coatings, and battery life are noticeably less consistent than established brands.","SAMPLE for demo, not a verified review"
+R083,LED Touch Clip Desk Lamp,4,"Touch-controlled clip lamp saves surface space on cramped dorm desks, headboards, or shelves.","SAMPLE for demo, not a verified review"
+R083,LED Touch Clip Desk Lamp,4,Flexible arm aims light directly onto books or keyboards without lighting up the whole room.,"SAMPLE for demo, not a verified review"
+R083,LED Touch Clip Desk Lamp,3,"Simple dimming works well for reading, though clamp grip depends on board thickness.","SAMPLE for demo, not a verified review"
+R083,LED Touch Clip Desk Lamp,3,"Budget-friendly secondary light, with modest peak brightness for wide worktables.","SAMPLE for demo, not a verified review"
+R084,Desk Ring Light with Phone Holder,4,"Combines front-facing ring lighting with a phone mount for quick video calls, reels, and tutorials.","SAMPLE for demo, not a verified review"
+R084,Desk Ring Light with Phone Holder,4,Easy angle adjustments help flatter skin tones compared to overhead room bulbs.,"SAMPLE for demo, not a verified review"
+R084,Desk Ring Light with Phone Holder,3,"Helpful starter creator kit, though tripod stems can wobble if extended all the way.","SAMPLE for demo, not a verified review"
+R084,Desk Ring Light with Phone Holder,3,"Compact footprint for desks, though power supply limits may cap top brightness.","SAMPLE for demo, not a verified review"
+R085,Sony WH-CH720N,5,"Soft, pliable, deep ear cups accommodate larger ears with zero discomfort during long listening sessions.","SAMPLE for demo, not a verified review"
+R085,Sony WH-CH720N,5,Insanely good battery life—only charged twice to full over a long stretch—with solid noise canceling for the price.,"SAMPLE for demo, not a verified review"
+R085,Sony WH-CH720N,5,Good sound quality (even better wired); note that other apps can sound muffled on Bluetooth calls.,"SAMPLE for demo, not a verified review"
+R085,Sony WH-CH720N,4,"Good build and nice colors, delivering quality ANC without the flagship price tag.","SAMPLE for demo, not a verified review"
+R086,JBL Junior 470NC Kids Headphones,5,"ANC works well, pads are comfortable, touch buttons are easy for kids to use, and the 85dB volume limit gives peace of mind.","SAMPLE for demo, not a verified review"
+R086,JBL Junior 470NC Kids Headphones,5,Nice sound quality and very durable headband that can twist without breaking—great for kids.,"SAMPLE for demo, not a verified review"
+R086,JBL Junior 470NC Kids Headphones,5,"Truly noise cancelling and comfortable for an 8-year-old, with great colors.","SAMPLE for demo, not a verified review"
+R086,JBL Junior 470NC Kids Headphones,5,Made well with sturdy materials that don't feel flimsy or cheap; sound is well-suited for young ears.,"SAMPLE for demo, not a verified review"
+R087,Sony WF-C710N,5,"Clear sound quality, comfortable and secure fit that stays in place, and effective noise cancelling.","SAMPLE for demo, not a verified review"
+R087,Sony WF-C710N,5,"Strong, deep, well-defined bass with clear midrange and crisp treble without harshness.","SAMPLE for demo, not a verified review"
+R087,Sony WF-C710N,4,Amazing battery life lasting an entire week of regular use before showing significant drain in the Sony app.,"SAMPLE for demo, not a verified review"
+R087,Sony WF-C710N,4,"Discreet look, trouble-free device swapping, and customizable app EQ, though the case lid feels slightly light.","SAMPLE for demo, not a verified review"
+R088,JBL Tune Beam 2,4,Superb sound quality that improves even further after tweaking settings in the dedicated JBL Headphones app.,"SAMPLE for demo, not a verified review"
+R088,JBL Tune Beam 2,4,"Sharp highs, full mids, and thumping lows with customizable EQ and strong battery life.","SAMPLE for demo, not a verified review"
+R088,JBL Tune Beam 2,5,"Long-lasting battery, direct and clear sound, and a handy in-app hearing test to personalize frequencies.","SAMPLE for demo, not a verified review"
+R088,JBL Tune Beam 2,5,Very comfortable fit with effective adaptive noise canceling that blocks background noise on Zoom calls.,"SAMPLE for demo, not a verified review"
+R089,Soundcore Liberty 5,5,"Fantastic sound quality that outperforms other brands at a similar price, with crisp podcast playback.","SAMPLE for demo, not a verified review"
+R089,Soundcore Liberty 5,5,"Superb bass, satisfying noise cancellation, and a premium-feeling finish.","SAMPLE for demo, not a verified review"
+R089,Soundcore Liberty 5,5,Very comfortable—barely feels like you're wearing earbuds—with long-lasting battery life.,"SAMPLE for demo, not a verified review"
+R089,Soundcore Liberty 5,5,"Small, lightweight design with convenient auto-pause when removing one earbud.","SAMPLE for demo, not a verified review"
+R090,Sony WF-1000XM5,5,"Amazing sound quality, especially when streaming high-resolution audio over LDAC.","SAMPLE for demo, not a verified review"
+R090,Sony WF-1000XM5,5,"Light and very comfortable for hours of wear, with deep bass, rich midrange, and crisp highs.","SAMPLE for demo, not a verified review"
+R090,Sony WF-1000XM5,5,Incredible battery life—easily lasts 8+ hours with ANC enabled.,"SAMPLE for demo, not a verified review"
+R090,Sony WF-1000XM5,1,Experienced random Bluetooth disconnects and found the multi-tap touch controls frustrating compared to the XM4.,"SAMPLE for demo, not a verified review"
+R091,JBL Live Flex 3,4,Very good sound quality with spatial audio and a handy touchscreen smart charging case for app-free EQ and mode tweaks.,"SAMPLE for demo, not a verified review"
+R091,JBL Live Flex 3,5,"Lightweight open-ear comfort that stays easy on the ears for multi-hour listening, with solid adaptive ANC.","SAMPLE for demo, not a verified review"
+R091,JBL Live Flex 3,4,Punchy bass and strong value for the price—enjoyable daily earbuds for music and calls.,"Verified Buyer, Noon UAE - Jul 11, 2025 (https://www.noon.com/uae-en/)"
+R091,JBL Live Flex 3,4,"Great build quality and up to 50 hours of total battery life with the case, though the open-style fit can feel loose during workouts.","SAMPLE for demo, not a verified review"
+R091,JBL Live Flex 3,4,Hi-Res LDAC support and 12mm dynamic drivers deliver balanced mids and crisp highs across devices.,"SAMPLE for demo, not a verified review"
+R092,Soundcore Liberty 5 Pro,4,"Crystal-clear sound with zero static or hallway echo, plus an engaging Dolby spatial audio mode.","SAMPLE for demo, not a verified review"
+R092,Soundcore Liberty 5 Pro,4,Standout call clarity powered by dual AI chips that isolate your voice cleanly in noisy streets and offices.,"SAMPLE for demo, not a verified review"
+R092,Soundcore Liberty 5 Pro,5,Very comfortable right out of the box with a wide selection of ear tips and an in-app Fit Test.,"SAMPLE for demo, not a verified review"
+R092,Soundcore Liberty 5 Pro,5,Excellent battery endurance—around 12 hours per charge with ANC/transparency mixed and 28 hours total with the case.,"SAMPLE for demo, not a verified review"
+R092,Soundcore Liberty 5 Pro,4,"HearID 5.0 customizes the frequency curve to your ears, though premium pricing puts it up against flagship rivals.","SAMPLE for demo, not a verified review"
+R093,Soundcore R50i NC,5,"Strong 42dB adaptive noise cancelling and punchy BassUp audio at an ultra-budget price point, plus up to 45 hours total battery.","SAMPLE for demo, not a verified review"
+R093,Soundcore R50i NC,5,"Deep, satisfying bass from 10mm drivers without drowning out vocals and treble.","SAMPLE for demo, not a verified review"
+R093,Soundcore R50i NC,5,"Comfortable, secure fit with solid passive isolation and a neat case design that doubles as a phone stand.","SAMPLE for demo, not a verified review"
+R093,Soundcore R50i NC,4,"Great value everyday earbuds across Noon and Amazon, though microphone clarity drops in windy outdoor conditions.","SAMPLE for demo, not a verified review"
+R094,JBL Wave 200,5,Impressive sound quality with JBL Deep Bass from 8mm drivers across all music genres for an entry-level pair.,"SAMPLE for demo, not a verified review"
+R094,JBL Wave 200,5,Compact charging case with 15 extra hours (20 hours total) and clean LED battery indicators.,"SAMPLE for demo, not a verified review"
+R094,JBL Wave 200,4,"Easy, instant Bluetooth pairing and good microphone clarity for calls, though ear tips can feel firm after 90+ minutes.","SAMPLE for demo, not a verified review"
+R094,JBL Wave 200,2,"Affordable starter earbuds, though some users report occasional Bluetooth dropouts and no companion app EQ support.","SAMPLE for demo, not a verified review"
+R095,Sony WF-C510,4,Clean Sony sound with strong bass and surprisingly effective passive isolation even without active noise cancellation.,"SAMPLE for demo, not a verified review"
+R095,Sony WF-C510,5,"Very lightweight and comfortable for small ears, with up to 22 hours of total playback and multipoint Bluetooth.","SAMPLE for demo, not a verified review"
+R095,Sony WF-C510,5,Great individual earbud stamina (around 8–11 hours) and a secure fit that stays put during commutes and walks.,"SAMPLE for demo, not a verified review"
+R095,Sony WF-C510,4,"Compact pocket-friendly case and helpful Ambient Sound mode + Sony Headphones Connect EQ, though no ANC.","SAMPLE for demo, not a verified review"
+R096,JBL Wave Beam 2,5,Clear audio with punchy JBL Pure Bass and long battery life that easily stretches across multiple days of light use.,"SAMPLE for demo, not a verified review"
+R096,JBL Wave Beam 2,5,Comfortable ergonomic stem fit with effective ANC and 4-mic clarity for calls.,"SAMPLE for demo, not a verified review"
+R096,JBL Wave Beam 2,5,"Sleek matte-black finish that resists slipping in hand, with touch controls that avoid accidental triggers.","SAMPLE for demo, not a verified review"
+R096,JBL Wave Beam 2,4,IP54 water and dust resistance on the buds makes them reliable for daily commutes and light gym workouts.,"SAMPLE for demo, not a verified review"
+R097,Soundcore P41i,5,Fabulous audio quality and simplicity—plus the charging case doubles as an emergency power bank for your phone.,"SAMPLE for demo, not a verified review"
+R097,Soundcore P41i,5,Effective adaptive noise cancellation and massive battery endurance compared to standard wireless earbuds.,"SAMPLE for demo, not a verified review"
+R097,Soundcore P41i,5,"Crisp, bass-rich 11mm driver tuning and a robust, well-built charging case.","SAMPLE for demo, not a verified review"
+R097,Soundcore P41i,4,"Comfortable fit with quick laptop/phone auto-pairing and IPX5 sweat protection, though the battery-bank case is bulkier.","SAMPLE for demo, not a verified review"
+R098,Logitech C270 HD Webcam,5,"Compact, dependable 720p/30fps webcam with a sensitive built-in mono mic that picks up voice clearly from two feet away.","SAMPLE for demo, not a verified review"
+R098,Logitech C270 HD Webcam,4,Plug-and-play USB-A setup with automatic RightLight 2 exposure adjustment and wide Windows/macOS/ChromeOS support.,"SAMPLE for demo, not a verified review"
+R098,Logitech C270 HD Webcam,4,"Great budget workhorse for online classes, Zoom meetings, and older desktop setups.","SAMPLE for demo, not a verified review"
+R098,Logitech C270 HD Webcam,3,"Reliable for basic video calls, though 720p sharpness and fixed focus look dated on larger 1080p/4K monitors.","SAMPLE for demo, not a verified review"
+R099,Logitech MX Brio 4K,5,"Sharp, grain-free 4K image with smooth lighting transitions even in dim rooms, backed by a sturdy mostly-metal body.","SAMPLE for demo, not a verified review"
+R099,Logitech MX Brio 4K,5,Excellent low-light clarity and easy plug-and-play operation with Show Mode tilt for sharing desk notes.,"SAMPLE for demo, not a verified review"
+R099,Logitech MX Brio 4K,5,Crisp 4K colors and dual noise-reducing mics make it a big step up for executive calls and live streaming.,"SAMPLE for demo, not a verified review"
+R099,Logitech MX Brio 4K,4,"Granular ISO, white balance, and HDR controls inside Logi Options+, though initial app detection can take a replug.","SAMPLE for demo, not a verified review"
+R100,Logitech Brio 505,5,"Very smooth video, natural colors, and a convenient USB-C connector that eliminates old adapters.","SAMPLE for demo, not a verified review"
+R100,Logitech Brio 505,5,Plug-and-play setup across major meeting apps with good audio and face-centering zoom.,"SAMPLE for demo, not a verified review"
+R100,Logitech Brio 505,5,"Great day-to-day video and voice quality; small, durable, and easy to pack for laptop travel.","SAMPLE for demo, not a verified review"
+R100,Logitech Brio 505,1,Monitor mount design constantly tilts and fails to stay firmly positioned on some screens.,"SAMPLE for demo, not a verified review"
+R101,Logitech 1080p Pro Stream,5,"Crystal-clear 1080p/30fps and smooth 720p/60fps video with reliable autofocus, low-light correction, and an included tabletop tripod.","SAMPLE for demo, not a verified review"
+R101,Logitech 1080p Pro Stream,5,True plug-and-play setup with full Logitech G HUB customization for Twitch and YouTube creators.,"SAMPLE for demo, not a verified review"
+R101,Logitech 1080p Pro Stream,4,"Works well out of the box on Windows and Zoom with dual omnidirectional mics, though serious streamers still pair a dedicated USB mic.","SAMPLE for demo, not a verified review"
+R101,Logitech 1080p Pro Stream,4,"Good value 60fps streaming webcam, though it uses a USB-A connector and lacks 4K capture.","SAMPLE for demo, not a verified review"
+R102,Logitech C525,5,Compact fold-and-go 720p travel webcam with 360-degree swivel and close-up autofocus down to 7 cm.,"SAMPLE for demo, not a verified review"
+R102,Logitech C525,4,Easy plug-and-play compatibility across Windows and Linux with clear built-in mic audio.,"SAMPLE for demo, not a verified review"
+R102,Logitech C525,4,Folds flat to slip easily into a laptop pouch or pocket for business travel.,"SAMPLE for demo, not a verified review"
+R102,Logitech C525,3,Clip grip works best on thinner laptop lids and can feel less secure on thick-bezel desktop monitors.,"SAMPLE for demo, not a verified review"
+R103,Logitech C310,5,"Sharp 720p Skype/Zoom video and reliable plug-and-play installation on Windows, macOS, and Linux.","SAMPLE for demo, not a verified review"
+R103,Logitech C310,4,"Simple, no-fuss webcam with RightLight 2 automatic brightness balancing and decent built-in mic clarity.","SAMPLE for demo, not a verified review"
+R103,Logitech C310,4,Affordable upgrade over blurry older laptop cameras for routine family and office calls.,"SAMPLE for demo, not a verified review"
+R103,Logitech C310,3,"Fixed focus and 720p sensor perform well in lit rooms, though audio and video soften in low light.","SAMPLE for demo, not a verified review"
+R104,Logitech Brio 4K (collaboration),5,"Clear, smooth video with no choppiness and adjustable framing controls inside the desktop app.","SAMPLE for demo, not a verified review"
+R104,Logitech Brio 4K (collaboration),5,Easy setup and immediate connection with strong overall image sharpness.,"SAMPLE for demo, not a verified review"
+R104,Logitech Brio 4K (collaboration),5,Mostly metal build with clear image quality; minor low-light noise can be adjusted in software.,"SAMPLE for demo, not a verified review"
+R104,Logitech Brio 4K (collaboration),4,"Sharp, bright image and clear audio with a sleek wide profile that mounts easily on large monitors.","SAMPLE for demo, not a verified review"
+R105,Logitech Brio Ultra HD,5,"Clear, smooth video with no choppiness and adjustable framing controls inside the desktop app.","SAMPLE for demo, not a verified review"
+R105,Logitech Brio Ultra HD,5,Easy setup and immediate connection with strong overall image sharpness.,"SAMPLE for demo, not a verified review"
+R105,Logitech Brio Ultra HD,5,Mostly metal build with clear image quality; minor low-light noise can be adjusted in software.,"SAMPLE for demo, not a verified review"
+R105,Logitech Brio Ultra HD,4,"Sharp, bright image and clear audio with a sleek wide profile that mounts easily on large monitors.","SAMPLE for demo, not a verified review"
+R106,Logitech MK295 Silent Combo,5,SilentTouch keys and mouse cut typing and click noise by over 90% while keeping a familiar full-size feel.,"SAMPLE for demo, not a verified review"
+R106,Logitech MK295 Silent Combo,5,"Great value quiet office combo with 8 media shortcuts, full numpad, and 36-month keyboard / 18-month mouse battery life.","SAMPLE for demo, not a verified review"
+R106,Logitech MK295 Silent Combo,4,"Responsive, comfortable mouse clicks and reliable 2.4GHz USB receiver up to 10 meters.","SAMPLE for demo, not a verified review"
+R106,Logitech MK295 Silent Combo,4,"Popular across Noon and Amazon for shared bedrooms and open offices, though the compact mouse suits small-to-medium hands best.","SAMPLE for demo, not a verified review"
+R107,Logitech MK345 Combo,5,"Comfortable full-size keyboard with an integrated palm rest, spill-resistant design, and long 36-month keyboard / 18-month mouse battery.","SAMPLE for demo, not a verified review"
+R107,Logitech MK345 Combo,5,"Smooth, lag-free 2.4GHz plug-and-play connection with 12 media F-keys and physical power switches on both devices.","SAMPLE for demo, not a verified review"
+R107,Logitech MK345 Combo,4,"Light, quiet keystrokes and sloped keycaps feel comfortable for all-day typing and spreadsheet work.","SAMPLE for demo, not a verified review"
+R107,Logitech MK345 Combo,2,"All-plastic construction and lightweight mouse feel basic, and there is no Num Lock indicator LED.","SAMPLE for demo, not a verified review"
+R108,Logitech MX Keys S,5,"Heavy, tank-like low-profile aluminum build with quiet, tactile spherically-dished keys that make fast typing effortless.","SAMPLE for demo, not a verified review"
+R108,Logitech MX Keys S,5,"Smart proximity backlighting lights up as your hands approach, and Easy-Switch pairs seamlessly across 3 Windows/macOS/Linux devices.","SAMPLE for demo, not a verified review"
+R108,Logitech MX Keys S,5,"Logi Options+ Smart Actions automate repetitive multi-step workflows, with strong USB-C rechargeable battery life.","SAMPLE for demo, not a verified review"
+R108,Logitech MX Keys S,4,"Top-tier productivity keyboard across Amazon and Noon, though backlight auto-dimming timers are conservative to save battery.","SAMPLE for demo, not a verified review"
+R109,Logitech K400 Plus with Touchpad,5,Ideal living-room HTPC and smart-TV keyboard—combines a compact wireless keyboard with an integrated right-hand touchpad and left-click shoulder button.,"SAMPLE for demo, not a verified review"
+R109,Logitech K400 Plus with Touchpad,4,10-meter 2.4GHz Unifying receiver range and 18-month AA battery life make couch browsing and media navigation effortless.,"SAMPLE for demo, not a verified review"
+R109,Logitech K400 Plus with Touchpad,4,"Spill-resistant, lightweight chassis with dedicated volume and home shortcut keys stands up well to living-room drops.","SAMPLE for demo, not a verified review"
+R109,Logitech K400 Plus with Touchpad,3,"Compact key layout and small trackpad are great for media control, though cramped for long-form office typing.","SAMPLE for demo, not a verified review"

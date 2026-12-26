@@ -1,0 +1,11 @@
+{
+ "iPhone 15": "usb-c",
+ "iPhone 16": "usb-c",
+ "iPhone 14": "lightning",
+ "iPhone 13": "lightning",
+ "Samsung Galaxy S23": "usb-c",
+ "Samsung Galaxy S24": "usb-c",
+ "iPad (10th generation)": "usb-c",
+ "iPad (9th generation)": "lightning",
+ "MacBook Air M2": "usb-c"
+}

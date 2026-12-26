@@ -1,65 +1,110 @@
 product_id,name,product_type,price_aed,avg_rating,rating_count,description,image_path,url,updated,features,connector
-P001,TuffLink Braided Cable 2m,braided charging cable,35,4.57,14,TuffLink Braided Cable 2m. braided charging cable. reinforced cable nylon cable.,,,2026-12-22,,usb-c
-P002,NyloCharge Braid 1m,braided charging cable,28,3.93,14,NyloCharge Braid 1m. braided charging cable. reinforced cable nylon cable.,,,2026-12-22,,lightning
-P003,ArmorWire Heavy Cable,braided charging cable,49,4.57,14,ArmorWire Heavy Cable. braided charging cable. reinforced cable nylon cable.,,,2026-12-22,,usb-c;lightning
-P004,SpringGuard 6-pack,cable protector,12,4.0,14,SpringGuard 6-pack. cable protector. spring protector cable guard.,,,2026-12-22,,
-P005,FlexSleeve Set,cable protector,9,4.18,17,FlexSleeve Set. cable protector. spring protector cable guard.,,,2026-12-22,,
-P006,BendSafe Protectors,cable protector,15,4.14,14,BendSafe Protectors. cable protector. spring protector cable guard.,,,2026-12-22,,
-P007,ErgoPro 400,ergonomic chair,650,4.86,14,ErgoPro 400. ergonomic chair. office chair lumbar support chair.,,,2026-12-22,,
-P008,DeskComfort Mesh,ergonomic chair,480,4.5,14,DeskComfort Mesh. ergonomic chair. office chair lumbar support chair.,,,2026-12-22,,
-P009,PostureMax Plus,ergonomic chair,890,4.93,14,PostureMax Plus. ergonomic chair. office chair lumbar support chair.,,,2026-12-22,,
-P010,LumbarLux Foam,lumbar cushion,75,4.41,17,LumbarLux Foam. lumbar cushion. back support pillow.,,,2026-12-22,,
-P011,BackBuddy Mesh,lumbar cushion,55,4.43,14,BackBuddy Mesh. lumbar cushion. back support pillow.,,,2026-12-22,,
-P012,CloudSpine Pillow,lumbar cushion,95,4.0,14,CloudSpine Pillow. lumbar cushion. back support pillow.,,,2026-12-22,,
-P013,FootNest Adjustable,footrest,70,4.21,14,FootNest Adjustable. footrest. under desk foot stool.,,,2026-12-22,,
-P014,LegRest Pro,footrest,90,4.86,14,LegRest Pro. footrest. under desk foot stool.,,,2026-12-22,,
-P015,SimpleStep Footrest,footrest,45,3.82,17,SimpleStep Footrest. footrest. under desk foot stool.,,,2026-12-22,,
-P016,PowerPulse 10000,power bank,90,4.86,14,PowerPulse 10000. power bank. portable charger external battery.,,,2026-12-22,,
-P017,VoltGo 20000,power bank,140,4.21,14,VoltGo 20000. power bank. portable charger external battery.,,,2026-12-22,,
-P018,SlimCharge 5000,power bank,60,3.79,14,SlimCharge 5000. power bank. portable charger external battery.,,,2026-12-22,,
-P019,JuiceShell Case,phone battery case,150,3.86,14,JuiceShell Case. phone battery case. charging case.,,,2026-12-22,,lightning
-P020,PowerSkin Case,phone battery case,180,4.53,17,PowerSkin Case. phone battery case. charging case.,,,2026-12-22,,usb-c
-P021,BatteryHug Case,phone battery case,120,3.79,14,BatteryHug Case. phone battery case. charging case.,,,2026-12-22,,usb-c
-P022,BrightStudy LED,desk lamp,85,4.14,14,BrightStudy LED. desk lamp. led lamp study light.,,,2026-12-22,,
-P023,EyeCare Lamp,desk lamp,120,4.93,14,EyeCare Lamp. desk lamp. led lamp study light.,,,2026-12-22,,
-P024,BasicDesk Light,desk lamp,40,4.07,14,BasicDesk Light. desk lamp. led lamp study light.,,,2026-12-22,,
-P025,QuietZone ANC,noise cancelling headphones,450,4.88,17,QuietZone ANC. noise cancelling headphones. anc headphones.,,,2026-12-22,,
-P026,FocusPods Over-Ear,noise cancelling headphones,320,3.64,14,FocusPods Over-Ear. noise cancelling headphones. anc headphones.,,,2026-12-22,,
-P027,SilentMax Pro,noise cancelling headphones,780,4.29,14,SilentMax Pro. noise cancelling headphones. anc headphones.,,,2026-12-22,,
-P028,RiserLite Aluminium,laptop stand,110,4.64,14,RiserLite Aluminium. laptop stand. notebook riser.,,,2026-12-22,,
-P029,FoldStand Portable,laptop stand,80,4.29,14,FoldStand Portable. laptop stand. notebook riser.,,,2026-12-22,,
-P030,HeightPro Stand,laptop stand,150,4.76,17,HeightPro Stand. laptop stand. notebook riser.,,,2026-12-22,,
-P031,ColdKeep 750ml,insulated water bottle,65,4.14,14,ColdKeep 750ml. insulated water bottle. thermos bottle.,,,2026-12-22,,
-P032,ThermoSip 500ml,insulated water bottle,45,4.14,14,ThermoSip 500ml. insulated water bottle. thermos bottle.,,,2026-12-22,,
-P033,IceVault 1L,insulated water bottle,95,4.36,14,IceVault 1L. insulated water bottle. thermos bottle.,,,2026-12-22,,
-P034,SpineSafe Backpack,school backpack,160,4.57,14,SpineSafe Backpack. school backpack. ergonomic backpack.,,,2026-12-22,,
-P035,CampusCarry 25L,school backpack,130,3.76,17,CampusCarry 25L. school backpack. ergonomic backpack.,,,2026-12-22,,
-P036,LightLoad Pack,school backpack,95,3.57,14,LightLoad Pack. school backpack. ergonomic backpack.,,,2026-12-22,,
-P037,SlimBook 14 16GB,slim laptop,2900,4.71,14,SlimBook 14 16GB. slim laptop. ultrabook.,,,2026-12-22,,
-P038,LiteBook 8GB,slim laptop,2100,3.57,14,LiteBook 8GB. slim laptop. ultrabook.,,,2026-12-22,,
-P039,AirCode 15 16GB,slim laptop,3300,4.64,14,AirCode 15 16GB. slim laptop. ultrabook.,,,2026-12-22,,
-P040,PortMax 7-in-1,usb hub,120,4.65,17,PortMax 7-in-1. usb hub. multiport adapter.,,,2026-12-22,,
-P041,HubLite 4-port,usb hub,55,3.5,14,HubLite 4-port. usb hub. multiport adapter.,,,2026-12-22,,
-P042,DockPro 10-in-1,usb hub,210,4.14,14,DockPro 10-in-1. usb hub. multiport adapter.,,,2026-12-22,,
-P043,PlainTop Desk 100cm,study desk,220,3.79,14,PlainTop Desk 100cm. study desk. computer desk writing table.,,,2026-12-22,,
-P044,StudyMate Desk,study desk,390,4.57,14,StudyMate Desk. study desk. computer desk writing table.,,,2026-12-22,,
-P045,SolidOak Work Desk,study desk,750,4.94,17,SolidOak Work Desk. study desk. computer desk writing table.,,,2026-12-22,,
-P046,Vivid 24in 100Hz,gaming monitor,420,3.29,14,Vivid 24in 100Hz. gaming monitor. 144hz screen.,,,2026-12-22,1080p;100Hz,
-P047,Vivid 24in 165Hz,gaming monitor,650,4.36,14,Vivid 24in 165Hz. gaming monitor. 144hz screen.,,,2026-12-22,1080p;100Hz;165Hz,
-P048,UltraView 27in QHD,gaming monitor,1150,4.86,14,UltraView 27in QHD. gaming monitor. 144hz screen.,,,2026-12-22,1080p;100Hz;165Hz;1440p;27 inch,
-P049,ClickLite TKL,mechanical keyboard,110,3.93,14,ClickLite TKL. mechanical keyboard. gaming keyboard.,,,2026-12-22,,
-P050,KeyForge 75,mechanical keyboard,240,4.29,17,KeyForge 75. mechanical keyboard. gaming keyboard.,,,2026-12-22,,
-P051,TypeKing Pro,mechanical keyboard,480,4.93,14,TypeKing Pro. mechanical keyboard. gaming keyboard.,,,2026-12-22,,
-P052,SwiftClick,gaming mouse,60,3.93,14,SwiftClick. gaming mouse. high dpi mouse.,,,2026-12-22,wired,
-P053,AimEdge Wireless,gaming mouse,180,4.86,14,AimEdge Wireless. gaming mouse. high dpi mouse.,,,2026-12-22,wired;wireless,
-P054,Apex Glide,gaming mouse,320,4.93,14,Apex Glide. gaming mouse. high dpi mouse.,,,2026-12-22,wired;wireless;extra buttons,
-P055,SquadTalk,gaming headset,90,4.0,17,SquadTalk. gaming headset. headset with mic.,,,2026-12-22,,
-P056,ClanVoice 7.1,gaming headset,220,4.29,14,ClanVoice 7.1. gaming headset. headset with mic.,,,2026-12-22,,
-P057,ProArena Headset,gaming headset,450,4.64,14,ProArena Headset. gaming headset. headset with mic.,,,2026-12-22,,
-P058,QuickPlug 20W USB-C,wall charger,45,4.79,14,QuickPlug 20W USB-C. wall charger. phone charger power adapter.,,,2026-12-22,,usb-c
-P059,BasicCharge 5W Lightning Kit,wall charger,30,3.71,14,BasicCharge 5W Lightning Kit. wall charger. phone charger power adapter.,,,2026-12-22,,lightning
-P060,DuoVolt 65W,wall charger,130,5.0,17,DuoVolt 65W. wall charger. phone charger power adapter.,,,2026-12-22,,usb-c
-P061,AuraWrap Premium 6-in-1,hair styler,1599,4.64,14,AuraWrap Premium 6-in-1. hair styler. multi styler airwrap dyson airwrap hot air brush.,,,2026-12-22,drying;curling;smoothing brush;volumising;low heat control;storage case,
-P062,CurlAir 5-in-1,hair styler,449,4.21,14,CurlAir 5-in-1. hair styler. multi styler airwrap dyson airwrap hot air brush.,,,2026-12-22,drying;curling;smoothing brush;volumising,
-P063,BreezeBrush 3-in-1,hair styler,219,4.36,14,BreezeBrush 3-in-1. hair styler. multi styler airwrap dyson airwrap hot air brush.,,,2026-12-22,drying;smoothing brush;volumising,
-P064,StyleLite Hot Brush,hair styler,99,4.07,14,StyleLite Hot Brush. hair styler. multi styler airwrap dyson airwrap hot air brush.,,,2026-12-22,smoothing brush,
+R001,Logitech G102 Lightsync Black,gaming mouse,116,4.4,11532,"Logitech G102 Lightsync Black, a gaming mouse.",,https://www.amazon.ae/Logitech-Light-Sync-Gaming-Mouse/dp/B08LT9BMPP,2026-12-25,wired;RGB;6 buttons,
+R002,Logitech G305 Lightspeed White,gaming mouse,140,4.6,7958,"Logitech G305 Lightspeed White, a gaming mouse.",,https://www.amazon.ae/Logitech-Lightspeed-Wireless-Gaming-Mouse/dp/B07CMS5Q6N,2026-12-25,wireless;lightweight,
+R003,Logitech G102 Lightsync (value listing),gaming mouse,69,4.5,3000,"Logitech G102 Lightsync (value listing), a gaming mouse.",,https://www.amazon.ae/logitech-gaming-mouse/s?k=logitech+gaming+mouse,2026-12-25,wired;RGB,
+R004,Logitech G305 X Superlight,gaming mouse,343,4.1,75,"Logitech G305 X Superlight, a gaming mouse.",,https://www.amazon.ae/logitech-gaming-mouse/s?k=logitech+gaming+mouse,2026-12-25,wireless;lightweight;bluetooth,
+R005,Logitech G305 Lightspeed Black,gaming mouse,215,4.2,22300,"Logitech G305 Lightspeed Black, a gaming mouse.",,https://www.amazon.ae/g305/s?k=g305,2026-12-25,wireless;lightweight,
+R006,JBL Go 4,bluetooth speaker,140,4.5,23700,"JBL Go 4, a bluetooth speaker.",,https://www.amazon.ae/bluetooth-speakers/s?k=bluetooth+speakers,2026-12-25,portable;compact,
+R007,JBL Flip Essential 2,bluetooth speaker,249,4.7,9700,"JBL Flip Essential 2, a bluetooth speaker.",,https://www.amazon.ae/bluetooth-speakers/s?k=bluetooth+speakers,2026-12-25,portable;waterproof,
+R008,JBL Go Essential 2,bluetooth speaker,118.12,4.6,1700,"JBL Go Essential 2, a bluetooth speaker.",,https://www.amazon.ae/bluetooth-speakers/s?k=bluetooth+speakers,2026-12-25,portable;waterproof,
+R009,JBL Clip 5,bluetooth speaker,189,4.7,5300,"JBL Clip 5, a bluetooth speaker.",,https://www.amazon.ae/bluetooth-speakers/s?k=bluetooth+speakers,2026-12-25,portable;waterproof;clip,
+R010,JBL Grip,bluetooth speaker,341,4.6,989,"JBL Grip, a bluetooth speaker.",,https://www.amazon.ae/bluetooth-speakers/s?k=bluetooth+speakers,2026-12-25,waterproof;light,
+R011,JBL Charge 6,bluetooth speaker,414.05,4.7,1900,"JBL Charge 6, a bluetooth speaker.",,https://www.amazon.ae/Installments-Shop-now-pay-later-JBL/s?rh=n%3A21516005031%2Cp_89%3AJBL,2026-12-25,waterproof;power bank,usb-c
+R012,JBL Flip 6,bluetooth speaker,316.99,4.4,24700,"JBL Flip 6, a bluetooth speaker.",,https://www.amazon.ae/top-5-best-bluetooth-speaker/s?k=top+5+best+bluetooth+speaker,2026-12-25,waterproof,usb-c
+R013,JBL Go 3,bluetooth speaker,120,4.7,89100,"JBL Go 3, a bluetooth speaker.",,https://www.amazon.ae/top-5-best-bluetooth-speaker/s?k=top+5+best+bluetooth+speaker,2026-12-25,compact;waterproof,
+R014,JBL Charge 5,bluetooth speaker,479,4.6,32186,"JBL Charge 5, a bluetooth speaker.",,https://www.amazon.ae/JBL-Charge-Portable-Speaker-JBLCHARGE5BLU/dp/B08VD5DC5L,2026-12-25,waterproof;long battery,
+R015,UGREEN 100W USB-C Cable 1m,braided charging cable,26,4.7,26938,"UGREEN 100W USB-C Cable 1m, a braided charging cable.",,https://www.amazon.ae/UGREEN-Cable-Laptop-Compatible-Charging/dp/B07Z8QGV4H,2026-12-25,100W;braided;1m,usb-c
+R016,UGREEN 60W USB-C Cable 2m,braided charging cable,35,4.6,44278,"UGREEN 60W USB-C Cable 2m, a braided charging cable.",,https://www.amazon.ae/UGREEN-Cable-Laptop-Compatible-Charging/dp/B07PLP4K3R,2026-12-25,60W;braided;2m,usb-c
+R017,UGREEN 240W USB-C Cable 0.5m,braided charging cable,34.39,4.6,2106,"UGREEN 240W USB-C Cable 0.5m, a braided charging cable.",,https://www.amazon.ae/UGREEN-Charging-Laptops-Tablets-Phones/dp/B0D1VMZQY4,2026-12-25,240W;0.5m,usb-c
+R018,UGREEN 100W USB-C Cable 2m 2-Pack,braided charging cable,59,4.7,27300,"UGREEN 100W USB-C Cable 2m 2-Pack, a braided charging cable.",,https://www.amazon.ae/stores/UGREEN/USBCHub_USBHUB/page/2F459003-A665-4939-94E4-6D1BB71DCEE1,2026-12-25,100W;braided;2 pack,usb-c
+R019,UGREEN 60W USB-C Cable 1m,braided charging cable,21.34,4.6,45200,"UGREEN 60W USB-C Cable 1m, a braided charging cable.",,https://www.amazon.ae/laptop-with-usb-c-charging/s?k=laptop+with+usb+c+charging,2026-12-25,60W;braided;1m,usb-c
+R020,UGREEN 100W USB-C Cable 3m,braided charging cable,55,4.7,27400,"UGREEN 100W USB-C Cable 3m, a braided charging cable.",,https://www.amazon.ae/laptop-with-usb-c-charging/s?k=laptop+with+usb+c+charging,2026-12-25,100W;3m,usb-c
+R021,UGREEN Nexode 65W 4-Port with Cable,wall charger,159,4.5,27,"UGREEN Nexode 65W 4-Port with Cable, a wall charger.",,https://www.amazon.ae/charger-hub/s?k=charger+hub,2026-12-25,65W;4 ports;cable included,usb-c
+R022,UGREEN Nexode 100W 5-Port,wall charger,219,4.5,956,"UGREEN Nexode 100W 5-Port, a wall charger.",,https://www.amazon.ae/charger-hub/s?k=charger+hub,2026-12-25,100W;5 ports;GaN,usb-c
+R023,UGREEN Nexode 200W 6-Port Station,wall charger,334.98,4.5,572,"UGREEN Nexode 200W 6-Port Station, a wall charger.",,https://www.amazon.ae/charger-hub/s?k=charger+hub,2026-12-25,200W;6 ports,usb-c
+R024,UGREEN Nexode 65W 2-Port,wall charger,131.66,4.3,3000,"UGREEN Nexode 65W 2-Port, a wall charger.",,https://www.amazon.ae/ugreen-charger/s?k=ugreen+charger,2026-12-25,65W;GaN;foldable,usb-c
+R025,UGREEN 100W 6-Port Desktop Station,wall charger,197.65,4.7,736,"UGREEN 100W 6-Port Desktop Station, a wall charger.",,https://www.amazon.ae/ugreen-charging-station/s?k=ugreen+charging+station,2026-12-25,100W;6 ports,usb-c
+R026,UGREEN Uno 100W 4-Port,wall charger,193.44,4.7,329,"UGREEN Uno 100W 4-Port, a wall charger.",,https://www.amazon.ae/ugreen-charging-station/s?k=ugreen+charging+station,2026-12-25,100W;4 ports;display,usb-c
+R027,UGREEN 65W Retractable Cable Charger,wall charger,159,4.2,391,"UGREEN 65W Retractable Cable Charger, a wall charger.",,https://www.amazon.ae/ugreen-charging-station/s?k=ugreen+charging+station,2026-12-25,65W;retractable cable,usb-c
+R028,UGREEN 65W Slim 3-Port,wall charger,188.55,4.6,234,"UGREEN 65W Slim 3-Port, a wall charger.",,https://www.amazon.ae/ugreen-charging-station/s?k=ugreen+charging+station,2026-12-25,65W;slim;foldable,usb-c
+R029,Anker Power Bank 20K 30W,power bank,199,4.4,10977,"Anker Power Bank 20K 30W, a power bank.",,https://www.amazon.ae/Anker-Power-Bank-20K-30W/dp/B0CVX3Y12N,2026-12-25,20000mAh;30W,
+R030,Anker 25000mAh 165W,power bank,289,4.2,14053,"Anker 25000mAh 165W, a power bank.",,https://www.amazon.ae/Anker-Portable-Charger-Laptops-Flight-Ready/dp/B0DCBB2YTR,2026-12-25,25000mAh;165W,usb-c
+R031,Anker 20000mAh 87W Built-in Cable,power bank,178.90,4.5,8595,"Anker 20000mAh 87W Built-in Cable, a power bank.",,https://www.amazon.ae/Anker-Portable-Charger-Charging-Battery/dp/B0CXDXP8VR,2026-12-25,20000mAh;87W,usb-c
+R032,UGREEN Nexode 20000mAh 145W,power bank,289,4.6,581,"UGREEN Nexode 20000mAh 145W, a power bank.",,https://www.amazon.ae/laptop-with-usb-c-charging/s?k=laptop+with+usb+c+charging,2026-12-25,20000mAh;145W;built-in cable,usb-c
+R033,UGREEN USB-C Hub 6-in-1 with Ethernet,usb hub,119,4.4,1700,"UGREEN USB-C Hub 6-in-1 with Ethernet, a usb hub.",,https://www.amazon.ae/ugreen-docking-station/s?k=ugreen+docking+station,2026-12-25,HDMI 4K;ethernet;PD,usb-c
+R034,UGREEN Docking Hub with Folding Stand,usb hub,199,4.4,1200,"UGREEN Docking Hub with Folding Stand, a usb hub.",,https://www.amazon.ae/ugreen-docking-station/s?k=ugreen+docking+station,2026-12-25,stand;ethernet;100W PD,usb-c
+R035,UGREEN Revodok Pro Dock 3 Monitors,usb hub,448.21,3.8,245,"UGREEN Revodok Pro Dock 3 Monitors, a usb hub.",,https://www.amazon.ae/ugreen-docking-station/s?k=ugreen+docking+station,2026-12-25,3 monitors;100W,usb-c
+R036,Logitech MK270 Combo,keyboard mouse combo,81.05,4.5,83959,"Logitech MK270 Combo, a keyboard mouse combo.",,https://www.amazon.ae/Logitech-MK270-Wireless-Keyboard-Mouse/dp/B079JLY5M5,2026-12-25,wireless,
+R037,SKY-TOUCH G21 Wired Keyboard Mouse Set,keyboard mouse combo,21.66,3.5,376,"SKY-TOUCH G21 Wired Keyboard Mouse Set, a keyboard mouse combo.",,https://www.amazon.ae/computer-light/s?k=computer+light,2026-12-25,wired;backlit,
+R038,Razer BlackWidow V3,mechanical keyboard,580,4.5,3097,"Razer BlackWidow V3, a mechanical keyboard.",,https://www.amazon.ae/gaming-keyboard-red-dragon/s?k=gaming+keyboard+red+dragon&page=2,2026-12-25,wired;compact;RGB,
+R039,Redragon K596 Vishnu Wireless,mechanical keyboard,379.99,4.4,798,"Redragon K596 Vishnu Wireless, a mechanical keyboard.",,https://www.amazon.ae/gaming-keyboard-red-dragon/s?k=gaming+keyboard+red+dragon&page=2,2026-12-25,wireless;TKL,
+R040,HyperX Cloud III Black,gaming headset,245,4.4,5100,"HyperX Cloud III Black, a gaming headset.",,https://www.amazon.ae/best-sound-quality-headphones/s?k=best+sound+quality+headphones,2026-12-25,wired;mic,
+R041,HyperX Cloud III Wireless,gaming headset,318,4.3,6336,"HyperX Cloud III Wireless, a gaming headset.",,https://www.amazon.ae/gaming-headphones/s?k=gaming+headphones,2026-12-25,wireless;mic,
+R042,HyperX Cloud II Red,gaming headset,185,4.4,65443,"HyperX Cloud II Red, a gaming headset.",,https://www.amazon.ae/gaming-headphones/s?k=gaming+headphones,2026-12-25,wired;mic;7.1,
+R043,HyperX Cloud Stinger 2 Core,gaming headset,120.50,4.4,2147,"HyperX Cloud Stinger 2 Core, a gaming headset.",,https://www.amazon.ae/gaming-headphones/s?k=gaming+headphones,2026-12-25,wired;light,
+R044,HyperX Cloud III S Wireless,gaming headset,390.35,4.4,538,"HyperX Cloud III S Wireless, a gaming headset.",,https://www.amazon.ae/audio-headphones/s?k=audio+headphones,2026-12-25,wireless;bluetooth,
+R045,HyperX Cloud Alpha Wireless,gaming headset,379.99,4.3,4393,"HyperX Cloud Alpha Wireless, a gaming headset.",,"https://www.amazon.ae/Headphones-Earbuds-Video-Game-Accessories/s?rh=n:12303875031,p_n_feature_thirteen_browse-bin:27297603031",2026-12-25,wireless;long battery,
+R046,HyperX Cloud Earbuds Wired,gaming earbuds,74,4.1,11425,"HyperX Cloud Earbuds Wired, a gaming earbuds.",,https://www.amazon.ae/gaming-earbuds/s?k=gaming+earbuds,2026-12-25,wired;mic,
+R047,HyperX Cloud Earbuds II,gaming earbuds,106,4.2,2600,"HyperX Cloud Earbuds II, a gaming earbuds.",,https://www.amazon.ae/gaming-earbud/s?k=gaming+earbud,2026-12-25,wired;mic;case,
+R048,HyperX Cloud Earbuds III,gaming earbuds,121,3.9,58,"HyperX Cloud Earbuds III, a gaming earbuds.",,https://www.amazon.ae/best-gaming-earbuds/s?k=best+gaming+earbuds,2026-12-25,wired;mic,
+R049,HyperX Cloud Earbuds III S,gaming earbuds,169,3.6,38,"HyperX Cloud Earbuds III S, a gaming earbuds.",,https://www.amazon.ae/best-gaming-earbuds/s?k=best+gaming+earbuds,2026-12-25,wired;mic,usb-c
+R050,Soundcore VR P10 Wireless,gaming earbuds,452.50,4.1,2178,"Soundcore VR P10 Wireless, a gaming earbuds.",,https://www.amazon.ae/gaming-earbuds/s?k=gaming+earbuds,2026-12-25,wireless;low latency,usb-c
+R051,ViewSonic VX2418C 24in Curved 165Hz,gaming monitor,299,4.3,883,"ViewSonic VX2418C 24in Curved 165Hz, a gaming monitor.",,https://www.amazon.ae/gaming-monitor-165hz/s?k=gaming+monitor+165hz,2026-12-25,165Hz;curved;1080p,
+R052,ViewSonic VX2418-P-MHD 24in 180Hz,gaming monitor,349,4.3,1700,"ViewSonic VX2418-P-MHD 24in 180Hz, a gaming monitor.",,https://www.amazon.ae/24-inch-gaming-monitor/s?k=24+inch+gaming+monitor,2026-12-25,180Hz;1080p,
+R053,Koorui 24in 165Hz Curved,gaming monitor,339,4.4,524,"Koorui 24in 165Hz Curved, a gaming monitor.",,https://www.amazon.ae/gaming-monitor-24-inch/s?k=gaming+monitor+24+inch,2026-12-25,165Hz;curved;1080p,
+R054,Samsung S3 24in LS24C310,gaming monitor,334,4.6,216,"Samsung S3 24in LS24C310, a gaming monitor.",,https://www.amazon.ae/computer-monitor-24-inch/s?k=computer+monitor+24+inch,2026-12-25,24 inch,
+R055,Artikel Uni-Lite+ Foldable Laptop Stand,laptop stand,39.99,4.6,422,"Artikel Uni-Lite+ Foldable Laptop Stand, a laptop stand.",,https://www.amazon.ae/laptop-light/s?k=laptop+light,2026-12-25,foldable;adjustable;6 heights,
+R056,Mi LED Desk Lamp 1S,desk lamp,195,4.6,1943,"Mi LED Desk Lamp 1S, a desk lamp.",,https://www.amazon.ae/gp/bestsellers/office-products/12422623031,2026-12-25,dimmable,
+R057,Lepro LED Desk Lamp with USB Port,desk lamp,95,4.6,1718,"Lepro LED Desk Lamp with USB Port, a desk lamp.",,https://www.amazon.ae/gp/bestsellers/office-products/12422623031,2026-12-25,dimmable;USB port;touch,
+R058,LOOPITYS Double Head Clamp Lamp,desk lamp,199,4.4,155,"LOOPITYS Double Head Clamp Lamp, a desk lamp.",,https://www.amazon.ae/gp/bestsellers/office-products/12422623031,2026-12-25,clamp;18W,
+R059,MCHERRY Double Head Desk Lamp,desk lamp,85,4.6,159,"MCHERRY Double Head Desk Lamp, a desk lamp.",,https://www.amazon.ae/gp/bestsellers/office-products/12422623031,2026-12-25,24W;dimmable,
+R060,XISICIAO Magnifying Desk Lamp,desk lamp,88.11,4.0,13,"XISICIAO Magnifying Desk Lamp, a desk lamp.",,https://www.amazon.ae/gp/bestsellers/office-products/12422623031,2026-12-25,magnifier;clamp,
+R061,SOZAKKAACPLAY Lamp with Pen Holder,desk lamp,49.05,4.2,16,"SOZAKKAACPLAY Lamp with Pen Holder, a desk lamp.",,https://www.amazon.ae/computer-light/s?k=computer+light,2026-12-25,rechargeable;pen holder,
+R062,humancentric Video Conference Light,video call light,276.96,4.1,915,"humancentric Video Conference Light, a video call light.",,https://www.amazon.ae/light-for-video-conference/s?k=light+for+video+conference,2026-12-25,webcam light;2 pack,
+R063,yAyusi Two-Lamp Video Light,video call light,169.94,4.2,305,"yAyusi Two-Lamp Video Light, a video call light.",,https://www.amazon.ae/light-for-video-conference/s?k=light+for+video+conference,2026-12-25,remote;touch,
+R064,Eocean 10.5in Desk Ring Light,video call light,99.25,4.5,48,"Eocean 10.5in Desk Ring Light, a video call light.",,https://www.amazon.ae/light-for-video-conference/s?k=light+for+video+conference,2026-12-25,ring light;stand,
+R065,JBL Xtreme 4,bluetooth speaker,828,4.6,325,"JBL Xtreme 4, a bluetooth speaker.",,https://www.amazon.ae/Installments-Shop-now-pay-later-JBL/s?rh=n%3A21516005031%2Cp_89%3AJBL,2026-12-25,waterproof;shoulder strap,
+R066,JBL Wind 3 Bike Speaker,bluetooth speaker,157.90,4.3,187,"JBL Wind 3 Bike Speaker, a bluetooth speaker.",,https://www.amazon.ae/jbl-bluetooth/s?k=jbl+bluetooth,2026-12-25,bike;FM radio,
+R067,JBL Pulse 4,bluetooth speaker,529,4.7,2173,"JBL Pulse 4, a bluetooth speaker.",,https://www.amazon.ae/jbl-bluetooth/s?k=jbl+bluetooth,2026-12-25,light show;waterproof,
+R068,JBL Pulse 5,bluetooth speaker,998.95,4.6,725,"JBL Pulse 5, a bluetooth speaker.",,https://www.amazon.ae/jbl-bluetooth/s?k=jbl+bluetooth,2026-12-25,light show;waterproof,
+R069,JBL PartyBox Encore,bluetooth speaker,1399,4.5,1290,"JBL PartyBox Encore, a bluetooth speaker.",,https://www.amazon.ae/jbl-mini-bluetooth-speaker/s?k=jbl+mini+bluetooth+speaker,2026-12-25,party;100W;mic,
+R070,JBL Authentics 200,bluetooth speaker,841.70,4.1,52,"JBL Authentics 200, a bluetooth speaker.",,https://www.amazon.ae/Speakers-jbl-Hi-Fi-Home-Audio/s?rh=n%3A12303788031%2Cp_89%3Ajbl,2026-12-25,wifi;retro,
+R071,JBL Authentics 500,bluetooth speaker,1613.44,4.6,30,"JBL Authentics 500, a bluetooth speaker.",,https://www.amazon.ae/Speakers-jbl-Hi-Fi-Home-Audio/s?rh=n%3A12303788031%2Cp_89%3Ajbl,2026-12-25,wifi;retro;Dolby,
+R072,JBL Boombox 3,bluetooth speaker,1168,4.7,3000,"JBL Boombox 3, a bluetooth speaker.",,https://www.amazon.ae/Speakers-jbl-Hi-Fi-Home-Audio/s?rh=n%3A12303788031%2Cp_89%3Ajbl,2026-12-25,waterproof;big,
+R073,UGREEN 60W USB-C Cable 2m 2-Pack,braided charging cable,42.98,4.6,45300,"UGREEN 60W USB-C Cable 2m 2-Pack, a braided charging cable.",,https://www.amazon.ae/laptop-with-usb-c-charging/s?k=laptop+with+usb+c+charging,2026-12-25,60W;braided;2 pack,usb-c
+R074,UGREEN Premium 60W USB-C Cable 2m,braided charging cable,41,4.6,45300,"UGREEN Premium 60W USB-C Cable 2m, a braided charging cable.",,https://www.amazon.ae/laptop-with-usb-c-charging/s?k=laptop+with+usb+c+charging,2026-12-25,60W;braided;2m,usb-c
+R075,UGREEN 75W Retractable Car Charger,car charger,79,4.6,916,"UGREEN 75W Retractable Car Charger, a car charger.",,https://www.amazon.ae/ugreen-charger/s?k=ugreen+charger,2026-12-25,75W;3 ports,
+R076,UGREEN 60W Dual USB-C Car Charger,car charger,69.89,4.7,558,"UGREEN 60W Dual USB-C Car Charger, a car charger.",,https://www.amazon.ae/ugreen-charger/s?k=ugreen+charger,2026-12-25,60W;2 ports,usb-c
+R077,UGREEN 130W Car Charger,car charger,149.89,4.6,6900,"UGREEN 130W Car Charger, a car charger.",,https://www.amazon.ae/ugreen-charger/s?k=ugreen+charger,2026-12-25,130W;3 ports;laptop,
+R078,UGREEN Qi2 25W 2-in-1 Stand,wireless charger,179,4.2,451,"UGREEN Qi2 25W 2-in-1 Stand, a wireless charger.",,https://www.amazon.ae/ugreen-charging-station/s?k=ugreen+charging+station,2026-12-25,magnetic;25W;stand,
+R079,UGREEN Uno 15W Qi2 Charger,wireless charger,199,4.4,1000,"UGREEN Uno 15W Qi2 Charger, a wireless charger.",,https://www.amazon.ae/ugreen-charging-station/s?k=ugreen+charging+station,2026-12-25,magnetic;15W;foldable,
+R080,UGREEN Nexode 500W 6-Port,wall charger,766.94,4.4,194,"UGREEN Nexode 500W 6-Port, a wall charger.",,https://www.amazon.ae/ugreen-docking-station/s?k=ugreen+docking+station,2026-12-25,500W;6 ports,usb-c
+R081,Laptop Stand with 8-in-1 USB-C Hub,laptop stand,159.18,3.8,6,"Laptop Stand with 8-in-1 USB-C Hub, a laptop stand.",,https://www.amazon.ae/ugreen-docking-station/s?k=ugreen+docking+station,2026-12-25,aluminium;hub;HDMI,usb-c
+R082,Generic Wireless RGB Gaming Mouse,gaming mouse,44.99,4.1,159,"Generic Wireless RGB Gaming Mouse, a gaming mouse.",,https://www.amazon.ae/logitech-mouse-g305/s?k=logitech+gaming+mouse,2026-12-25,wireless;RGB;rechargeable,
+R083,LED Touch Clip Desk Lamp,desk lamp,49.99,4.3,39,"LED Touch Clip Desk Lamp, a desk lamp.",,https://www.amazon.ae/laptop-light/s?k=laptop+light,2026-12-25,clip;rechargeable,
+R084,Desk Ring Light with Phone Holder,video call light,277.23,4.7,44,"Desk Ring Light with Phone Holder, a video call light.",,https://www.amazon.ae/light-for-video-conference/s?k=light+for+video+conference,2026-12-25,ring light;stand,
+R085,Sony WH-CH720N,noise cancelling headphones,248,4.3,17400,"Sony WH-CH720N, a noise cancelling headphones.",,https://www.amazon.ae/noise-cancelling-Headphones-Earbuds-Accessories/s?k=noise+cancelling&rh=n%3A12303875031%2Cp_36%3A15662783031,2026-12-25,noise cancelling;35h battery;over-ear,
+R086,JBL Junior 470NC Kids Headphones,noise cancelling headphones,239,4.5,1600,"JBL Junior 470NC Kids Headphones, a noise cancelling headphones.",,https://www.amazon.ae/noise-cancelling-Headphones-Earbuds-Accessories/s?k=noise+cancelling&rh=n%3A12303875031%2Cp_36%3A15662783031,2026-12-25,noise cancelling;kids;50h,
+R087,Sony WF-C710N,wireless earbuds,299,4.2,116,"Sony WF-C710N, a wireless earbuds.",,https://www.amazon.ae/noise-cancelling-Headphones-Earbuds-Accessories/s?k=noise+cancelling&rh=n%3A12303875031%2Cp_36%3A15662783031,2026-12-25,noise cancelling,
+R088,JBL Tune Beam 2,wireless earbuds,294,4.3,1600,"JBL Tune Beam 2, a wireless earbuds.",,https://www.amazon.ae/noise-cancelling-Headphones-Earbuds-Accessories/s?k=noise+cancelling&rh=n%3A12303875031%2Cp_36%3A15662783031,2026-12-25,noise cancelling;48h,
+R089,Soundcore Liberty 5,wireless earbuds,249,4.3,3300,"Soundcore Liberty 5, a wireless earbuds.",,https://www.amazon.ae/best-noise-cancelling-earbuds/s?k=best+noise+cancelling+earbuds,2026-12-25,noise cancelling,
+R090,Sony WF-1000XM5,wireless earbuds,672,3.6,5800,"Sony WF-1000XM5, a wireless earbuds.",,https://www.amazon.ae/best-noise-cancelling-earbuds/s?k=best+noise+cancelling+earbuds,2026-12-25,noise cancelling;premium,
+R091,JBL Live Flex 3,wireless earbuds,373.50,3.6,90,"JBL Live Flex 3, a wireless earbuds.",,https://www.amazon.ae/best-noise-cancelling-earbuds/s?k=best+noise+cancelling+earbuds,2026-12-25,noise cancelling;open stick,
+R092,Soundcore Liberty 5 Pro,wireless earbuds,699,4.3,1000,"Soundcore Liberty 5 Pro, a wireless earbuds.",,https://www.amazon.ae/wireless-Headphones-Earbuds-Accessories/s?k=wireless&rh=n%3A12303875031&page=2,2026-12-25,noise cancelling;call quality,
+R093,Soundcore R50i NC,wireless earbuds,85.10,4.0,325,"Soundcore R50i NC, a wireless earbuds.",,https://www.amazon.ae/wireless-Headphones-Earbuds-Accessories/s?k=wireless&rh=n%3A12303875031&page=2,2026-12-25,noise cancelling;budget,
+R094,JBL Wave 200,wireless earbuds,100,3.0,21300,"JBL Wave 200, a wireless earbuds.",,https://www.amazon.ae/wireless-Headphones-Earbuds-Accessories/s?k=wireless&rh=n%3A12303875031&page=2,2026-12-25,compact,
+R095,Sony WF-C510,wireless earbuds,126,4.2,3800,"Sony WF-C510, a wireless earbuds.",,https://www.amazon.ae/wireless-earbuds/s?k=wireless+earbuds,2026-12-25,ambient mode;22h,
+R096,JBL Wave Beam 2,wireless earbuds,220.20,4.2,1000,"JBL Wave Beam 2, a wireless earbuds.",,https://www.amazon.ae/wireless-earbuds/s?k=wireless+earbuds,2026-12-25,noise cancelling;40h,
+R097,Soundcore P41i,wireless earbuds,139,4.4,895,"Soundcore P41i, a wireless earbuds.",,https://www.amazon.ae/wireless-earbuds/s?k=wireless+earbuds,2026-12-25,noise cancelling;case charges phone,
+R098,Logitech C270 HD Webcam,webcam,65,4.6,125,"Logitech C270 HD Webcam, a webcam.",,https://www.amazon.ae/Logitech-960-000694-Webcam-C270/dp/B00DWYHQK8,2026-12-25,720p,
+R099,Logitech MX Brio 4K,webcam,668.98,4.6,908,"Logitech MX Brio 4K, a webcam.",,https://www.amazon.ae/logitech-wireless-webcam/s?k=logitech+wireless+webcam,2026-12-25,4K;dual mic,
+R100,Logitech Brio 505,webcam,355,4.2,167,"Logitech Brio 505, a webcam.",,https://www.amazon.ae/logitech-wireless-webcam/s?k=logitech+wireless+webcam,2026-12-25,1080p;privacy shutter,
+R101,Logitech 1080p Pro Stream,webcam,199,4.5,1105,"Logitech 1080p Pro Stream, a webcam.",,https://www.amazon.ae/Logitech-Stream-Webcam-Streaming-Recording/dp/B07661NX9M,2026-12-25,1080p;streaming,
+R102,Logitech C525,webcam,275,4.5,1658,"Logitech C525, a webcam.",,https://www.amazon.ae/Logitech-960-000721-C525-HD-Webcam/dp/B0050FBISI,2026-12-25,720p;autofocus,
+R103,Logitech C310,webcam,101,4.2,2400,"Logitech C310, a webcam.",,https://www.amazon.ae/webcam-logitech/s?k=webcam+logitech,2026-12-25,720p;noise reducing mic,
+R104,Logitech Brio 4K (collaboration),webcam,485,4.7,44,"Logitech Brio 4K (collaboration), a webcam.",,https://www.amazon.ae/logitech-streamcam/s?k=logitech+streamcam,2026-12-25,4K,
+R105,Logitech Brio Ultra HD,webcam,467.70,4.6,16800,"Logitech Brio Ultra HD, a webcam.",,https://www.amazon.ae/logitech-streamcam/s?k=logitech+streamcam,2026-12-25,4K;HDR,
+R106,Logitech MK295 Silent Combo,keyboard mouse combo,99,4.4,617,"Logitech MK295 Silent Combo, a keyboard mouse combo.",,"https://www.amazon.ae/Computers-Logitech/s?rh=n:11497745031,p_89:Logitech",2026-12-25,wireless;silent,
+R107,Logitech MK345 Combo,keyboard mouse combo,111,4.2,40200,"Logitech MK345 Combo, a keyboard mouse combo.",,"https://www.amazon.ae/Computers-Logitech/s?rh=n:11497745031,p_89:Logitech",2026-12-25,wireless;palm rest,
+R108,Logitech MX Keys S,wireless keyboard,365,4.4,1000,"Logitech MX Keys S, a wireless keyboard.",,"https://www.amazon.ae/Computers-Logitech/s?rh=n:11497745031,p_89:Logitech",2026-12-25,bluetooth;backlit,
+R109,Logitech K400 Plus with Touchpad,wireless keyboard,109,4.2,1500,"Logitech K400 Plus with Touchpad, a wireless keyboard.",,"https://www.amazon.ae/Computers-Logitech/s?rh=n:11497745031,p_89:Logitech",2026-12-25,wireless;touchpad,
